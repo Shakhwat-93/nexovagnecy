@@ -50,7 +50,7 @@
   );
   --color-glass-border: rgba(146, 92, 255, 0.2);
   --color-glass-border-strong: rgba(115, 40, 232, 0.32);
-  --glass-blur: 24px;
+  --glass-blur: 14px;
   --glass-inset-shine: inset 0 1px 0 rgba(255, 255, 255, 0.88),
     inset 0 -1px 0 rgba(115, 40, 232, 0.1);
 

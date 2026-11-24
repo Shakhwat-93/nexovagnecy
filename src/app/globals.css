@@ -19,8 +19,13 @@
 html {
   background-color: var(--color-bg-base);
   color: var(--color-text-main);
-  scroll-behavior: auto;
+  scroll-behavior: smooth;
   overflow-x: clip;
+}
+
+.cv-section {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 720px;
 }
 
 body {

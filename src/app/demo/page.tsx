@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { getCmsContent } from '@/lib/cms/repository';
 import DemoShowcase from '@/components/demo/DemoShowcase';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: 'Demo Showreel — Nexova Hub | Motion Graphics & Promo Video Vault',

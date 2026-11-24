@@ -43,6 +43,7 @@ export async function PUT(request: Request) {
 
     const result = await replaceCmsTab(body.tab, body.rows);
     revalidatePath('/');
+    revalidatePath('/demo');
     return NextResponse.json({ ok: true, mode: result.mode, updatedAt: new Date().toISOString() });
   } catch (err) {
     return NextResponse.json(
