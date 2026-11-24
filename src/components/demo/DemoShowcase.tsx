@@ -157,7 +157,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                         : 'text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)] hover:bg-[var(--color-violet-subtle)]'
                     }`}
                   >
-                    {sec.title.split(' ')[0]} ({sec.videos.length})
+                    {sec.shortLabel} ({sec.videos.length})
                   </button>
                 );
               })}
