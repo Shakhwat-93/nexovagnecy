@@ -1,8 +1,9 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Play, Pause, Volume2, VolumeX, Film } from 'lucide-react';
+import { Play, Pause, Volume2, VolumeX, Film, ArrowUpRight } from 'lucide-react';
 import CornerFrame from '@/components/ui/CornerFrame';
+import MagneticButton from '@/components/ui/MagneticButton';
 import { useReducedMotion } from '@/lib/motion/useReducedMotion';
 
 interface ShowreelSectionProps {
@@ -87,9 +88,13 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
               {settings.showreel_title || 'Motion That Stops The Scroll'}
             </h2>
           </CornerFrame>
-          <p className="text-sm md:text-base text-[var(--color-text-muted)]">
+          <p className="text-sm md:text-base text-[var(--color-text-muted)] mb-6">
             {settings.showreel_subtitle}
           </p>
+          <MagneticButton href="/demo" variant="primary">
+            Explore All 44 Video Demos
+            <ArrowUpRight className="w-4 h-4" />
+          </MagneticButton>
         </div>
 
         {/* 3D-Tilted Glossy Studio Screen */}

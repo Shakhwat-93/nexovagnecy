@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import MagneticButton from './MagneticButton';
 import NexovaLogo from './NexovaLogo';
@@ -11,12 +12,12 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
-  { label: 'Services', href: '#services' },
-  { label: 'Showreel', href: '#showreel' },
-  { label: 'Work', href: '#work' },
-  { label: 'Process', href: '#process' },
-  { label: 'Packages', href: '#packages' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Services', href: '/#services' },
+  { label: 'Demo', href: '/demo' },
+  { label: 'Work', href: '/#work' },
+  { label: 'Process', href: '/#process' },
+  { label: 'Packages', href: '/#packages' },
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export default function Navbar({ brandName, ctaLabel }: NavbarProps) {
@@ -54,31 +55,31 @@ export default function Navbar({ brandName, ctaLabel }: NavbarProps) {
         }`}
       >
         {/* Brand */}
-        <a
-          href="#hero"
+        <Link
+          href="/"
           className="flex items-center group"
           aria-label={`${brandName} Hub Home`}
         >
           <NexovaLogo size="sm" />
-        </a>
+        </Link>
 
         {/* Desktop Links */}
         <ul className="hidden lg:flex items-center gap-7 text-sm font-medium text-[var(--color-text-muted)]">
           {NAV_LINKS.map((item) => (
             <li key={item.href}>
-              <a
+              <Link
                 href={item.href}
                 className="hover:text-[var(--color-violet-hero)] transition-colors py-1"
               >
                 {item.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
 
         {/* Actions */}
         <div className="hidden lg:flex items-center gap-3">
-          <MagneticButton href="#contact" variant="primary" className="!px-5 !py-2.5 !text-xs">
+          <MagneticButton href="/#contact" variant="primary" className="!px-5 !py-2.5 !text-xs">
             {ctaLabel}
             <ArrowUpRight className="w-3.5 h-3.5" />
           </MagneticButton>
