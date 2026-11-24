@@ -1,28 +1,31 @@
 /* ============================================================================
-   NEXOVA DESIGN SYSTEM TOKENS — "LUMINOUS WHITE + ROYAL VIOLET"
-   Single source of truth for all colors, surfaces, shadows, radii, and motion.
+   NEXOVA DESIGN SYSTEM TOKENS — "LUMINOUS WHITE + LIQUID AMETHYST GLASS"
+   Single source of truth for all colors, glass surfaces, shadows, and motion.
    Never hardcode hex/rgba colors inside components.
    ============================================================================ */
 
 :root {
-  /* Core Palette */
-  --color-bg-base: #F7F6FB;
-  --color-surface: #EEEBF6;
+  /* Core Liquid Amethyst Palette (inspired by crystal-glass royal purple) */
+  --color-bg-base: #F8F6FC;
+  --color-surface: #EFEAF9;
   --color-surface-elevated: #FFFFFF;
-  --color-violet-hero: #7B2FF2;
-  --color-violet-deep: #3B0F8C;
-  --color-violet-hover: #6720DB;
-  --color-lavender-accent: #B79CFF;
-  --color-lavender-soft: rgba(183, 156, 255, 0.22);
-  --color-violet-subtle: rgba(123, 47, 242, 0.08);
-  --color-violet-ring: rgba(123, 47, 242, 0.13);
-  --color-violet-grid: rgba(123, 47, 242, 0.07);
 
-  /* Text Hierarchy (WCAG AA+ Verified on #F7F6FB and Glass) */
-  --color-text-main: #1A1033;
-  --color-text-muted: #5C5575;
-  --color-text-subtle: #6B6485;
-  --color-text-inverse: #F7F6FB;
+  --color-violet-light: #B884FF;
+  --color-violet-hero: #7328E8;
+  --color-violet-mid: #5A18C9;
+  --color-violet-deep: #340B7E;
+  --color-violet-hover: #621ED6;
+  --color-lavender-accent: #C79BFF;
+  --color-lavender-soft: rgba(184, 132, 255, 0.26);
+  --color-violet-subtle: rgba(115, 40, 232, 0.09);
+  --color-violet-ring: rgba(115, 40, 232, 0.15);
+  --color-violet-grid: rgba(115, 40, 232, 0.065);
+
+  /* Text Hierarchy (WCAG AA+ Verified on #F8F6FC and Frosted Glass) */
+  --color-text-main: #180E30;
+  --color-text-muted: #584F73;
+  --color-text-subtle: #696085;
+  --color-text-inverse: #FAF8FF;
 
   /* Status & Feedback */
   --color-success: #0E8A5F;
@@ -32,25 +35,82 @@
   --color-danger: #C81E4A;
   --color-danger-bg: rgba(200, 30, 74, 0.1);
 
-  /* Frosted Glass Surface */
-  --color-glass-bg: rgba(255, 255, 255, 0.55);
-  --color-glass-bg-strong: rgba(255, 255, 255, 0.78);
-  --color-glass-border: rgba(123, 47, 242, 0.15);
-  --color-glass-border-strong: rgba(123, 47, 242, 0.32);
-  --glass-blur: 20px;
+  /* True Liquid Frosted Glass Surfaces */
+  --color-glass-bg: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.68) 0%,
+    rgba(244, 238, 255, 0.46) 55%,
+    rgba(255, 255, 255, 0.58) 100%
+  );
+  --color-glass-bg-strong: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(242, 234, 255, 0.62) 55%,
+    rgba(255, 255, 255, 0.74) 100%
+  );
+  --color-glass-border: rgba(146, 92, 255, 0.2);
+  --color-glass-border-strong: rgba(115, 40, 232, 0.32);
+  --glass-blur: 24px;
+  --glass-inset-shine: inset 0 1px 0 rgba(255, 255, 255, 0.88),
+    inset 0 -1px 0 rgba(115, 40, 232, 0.1);
 
-  /* Signature Gradients */
-  --gradient-signature: linear-gradient(135deg, var(--color-violet-hero) 0%, var(--color-violet-deep) 100%);
-  --gradient-signature-soft: linear-gradient(135deg, rgba(123, 47, 242, 0.12) 0%, rgba(183, 156, 255, 0.18) 100%);
-  --gradient-studio-pool: radial-gradient(60% 50% at 50% 0%, rgba(183, 156, 255, 0.24) 0%, rgba(247, 246, 251, 0) 70%);
-  --gradient-violet-disk: radial-gradient(circle at 32% 28%, #9855FF 0%, var(--color-violet-hero) 52%, var(--color-violet-deep) 100%);
+  /* Signature Liquid-Crystal Amethyst Gradients */
+  --gradient-signature: radial-gradient(
+      ellipse 75% 65% at 18% 22%,
+      rgba(218, 184, 255, 0.72) 0%,
+      rgba(167, 107, 255, 0.2) 38%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 65% 60% at 84% 78%,
+      rgba(184, 132, 255, 0.55) 0%,
+      transparent 65%
+    ),
+    linear-gradient(
+      135deg,
+      #A464FF 0%,
+      #7328E8 34%,
+      #3D0D91 68%,
+      #7B31EB 100%
+    );
 
-  /* Violet-Tinted Diffused Shadows (Zero harsh black shadows) */
-  --shadow-xs: 0 2px 8px -2px rgba(59, 15, 140, 0.06);
-  --shadow-sm: 0 8px 24px -6px rgba(59, 15, 140, 0.08), 0 2px 6px -2px rgba(123, 47, 242, 0.05);
-  --shadow-md: 0 18px 42px -12px rgba(59, 15, 140, 0.12), 0 4px 12px -4px rgba(123, 47, 242, 0.08);
-  --shadow-lg: 0 32px 72px -18px rgba(59, 15, 140, 0.16), 0 8px 24px -8px rgba(123, 47, 242, 0.12);
-  --shadow-violet-glow: 0 16px 40px -8px rgba(123, 47, 242, 0.38);
+  --gradient-signature-soft: linear-gradient(
+    135deg,
+    rgba(164, 100, 255, 0.18) 0%,
+    rgba(115, 40, 232, 0.12) 50%,
+    rgba(199, 155, 255, 0.22) 100%
+  );
+
+  --gradient-studio-pool: radial-gradient(
+      62% 52% at 50% 0%,
+      rgba(184, 132, 255, 0.3) 0%,
+      rgba(115, 40, 232, 0.08) 45%,
+      rgba(248, 246, 252, 0) 75%
+    );
+
+  --gradient-violet-disk: radial-gradient(
+      circle at 26% 24%,
+      rgba(230, 206, 255, 0.85) 0%,
+      rgba(166, 104, 255, 0.45) 26%,
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 78% 76%,
+      rgba(184, 132, 255, 0.5) 0%,
+      transparent 52%
+    ),
+    linear-gradient(145deg, #9C5BFF 0%, #6D22DF 44%, #31097A 100%);
+
+  /* Amethyst-Tinted Diffused Shadows */
+  --shadow-xs: 0 2px 10px -2px rgba(52, 11, 126, 0.07);
+  --shadow-sm: 0 10px 28px -8px rgba(52, 11, 126, 0.1),
+    0 3px 10px -3px rgba(115, 40, 232, 0.07);
+  --shadow-md: 0 20px 46px -14px rgba(52, 11, 126, 0.14),
+    0 6px 16px -4px rgba(115, 40, 232, 0.1);
+  --shadow-lg: 0 34px 76px -20px rgba(52, 11, 126, 0.2),
+    0 10px 28px -8px rgba(115, 40, 232, 0.14);
+  --shadow-violet-glow: 0 16px 40px -8px rgba(115, 40, 232, 0.44),
+    inset 0 1px 1px rgba(255, 255, 255, 0.45);
 
   /* Radii */
   --radius-sm: 8px;
@@ -59,7 +119,7 @@
   --radius-xl: 32px;
   --radius-pill: 9999px;
 
-  /* Motion Tokens (Site Motion Excellence + Motion Director) */
+  /* Motion Tokens */
   --duration-micro: 180ms;
   --duration-base: 280ms;
   --duration-enter: 420ms;

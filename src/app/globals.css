@@ -32,35 +32,37 @@ body {
   overflow-x: clip;
 }
 
-/* Signature Gradient Text */
+/* Signature Liquid-Glass Amethyst Text */
 .text-gradient-nova {
   background-image: var(--gradient-signature);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  filter: drop-shadow(0 6px 18px rgba(115, 40, 232, 0.22));
 }
 
-/* Frosted Glass Panel */
+/* Frosted Liquid Glass Panel */
 .glass-panel {
   background: var(--color-glass-bg);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur)) saturate(185%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(185%);
   border: 1px solid var(--color-glass-border);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-sm), var(--glass-inset-shine);
 }
 
 .glass-panel-strong {
   background: var(--color-glass-bg-strong);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur)) saturate(195%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(195%);
   border: 1px solid var(--color-glass-border);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-md), var(--glass-inset-shine);
 }
 
-/* Primary Signature Button */
+/* Primary Liquid-Glass Amethyst Button */
 .btn-nova-primary {
   background-image: var(--gradient-signature);
   color: var(--color-text-inverse);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   box-shadow: var(--shadow-violet-glow);
   transition: transform var(--duration-micro) var(--ease-standard),
     box-shadow var(--duration-micro) var(--ease-standard),
@@ -69,22 +71,23 @@ body {
 
 .btn-nova-primary:hover {
   transform: translateY(-2px);
-  filter: brightness(1.06);
-  box-shadow: 0 20px 44px -8px rgba(123, 47, 242, 0.48);
+  filter: brightness(1.07);
+  box-shadow: 0 22px 48px -8px rgba(115, 40, 232, 0.54),
+    inset 0 1px 1px rgba(255, 255, 255, 0.6);
 }
 
 .btn-nova-primary:active {
   transform: scale(0.97);
 }
 
-/* Secondary Glass Button */
+/* Secondary Frosted Glass Button */
 .btn-nova-glass {
   background: var(--color-glass-bg-strong);
   color: var(--color-text-main);
   border: 1px solid var(--color-glass-border-strong);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
-  box-shadow: var(--shadow-xs);
+  backdrop-filter: blur(var(--glass-blur)) saturate(185%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(185%);
+  box-shadow: var(--shadow-xs), var(--glass-inset-shine);
   transition: transform var(--duration-micro) var(--ease-standard),
     border-color var(--duration-micro) var(--ease-standard),
     box-shadow var(--duration-micro) var(--ease-standard);

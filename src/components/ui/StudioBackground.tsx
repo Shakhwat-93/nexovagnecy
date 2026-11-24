@@ -14,18 +14,27 @@ export default function StudioBackground() {
       className="fixed inset-0 pointer-events-none overflow-hidden"
       style={{ zIndex: 'var(--z-bg-decor)' }}
     >
-      {/* Top Radial Light Pool */}
+      {/* Top Radial Amethyst Light Pool */}
       <div
-        className="absolute inset-x-0 top-0 h-[75vh]"
+        className="absolute inset-x-0 top-0 h-[78vh]"
         style={{ background: 'var(--gradient-studio-pool)' }}
+      />
+
+      {/* Luminous Amethyst Glass Glow (Top-Right) */}
+      <div
+        className="absolute -right-[8%] top-[8%] w-[46vw] h-[46vw] max-w-[620px] max-h-[620px] rounded-full blur-3xl opacity-55"
+        style={{
+          background:
+            'radial-gradient(circle, rgba(164, 100, 255, 0.34) 0%, rgba(115, 40, 232, 0.14) 42%, rgba(248, 246, 252, 0) 72%)',
+        }}
       />
 
       {/* Secondary Ambient Light Pool (Bottom-Left) */}
       <div
-        className="absolute -left-[12%] bottom-[8%] w-[52vw] h-[52vw] max-w-[680px] max-h-[680px] rounded-full blur-3xl opacity-45"
+        className="absolute -left-[10%] bottom-[6%] w-[54vw] h-[54vw] max-w-[700px] max-h-[700px] rounded-full blur-3xl opacity-55"
         style={{
           background:
-            'radial-gradient(circle, rgba(183, 156, 255, 0.28) 0%, rgba(247, 246, 251, 0) 70%)',
+            'radial-gradient(circle, rgba(199, 155, 255, 0.36) 0%, rgba(115, 40, 232, 0.1) 46%, rgba(248, 246, 252, 0) 72%)',
         }}
       />
 
