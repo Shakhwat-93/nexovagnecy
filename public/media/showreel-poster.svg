@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <radialGradient id="srPool" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#9B5CFF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#7B2FF2" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#F7F6FB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="srOrb" x1="460" y1="180" x2="820" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B79CFF"/>
+      <stop offset="48%" stop-color="#7B2FF2"/>
+      <stop offset="100%" stop-color="#3B0F8C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F6FB"/>
+  <rect width="1280" height="720" fill="url(#srPool)"/>
+  <circle cx="640" cy="360" r="290" stroke="#7B2FF2" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="640" cy="360" r="210" stroke="#7B2FF2" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="8 8"/>
+  <circle cx="640" cy="360" r="145" fill="url(#srOrb)"/>
+  <circle cx="595" cy="315" r="38" fill="#FFFFFF" fill-opacity="0.24"/>
+  <rect x="64" y="54" width="230" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.72" stroke="#7B2FF2" stroke-opacity="0.2"/>
+  <text x="90" y="77" fill="#3B0F8C" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="2">NEXOVA SHOWREEL</text>
+  <text x="64" y="646" fill="#1A1033" font-family="system-ui, sans-serif" font-size="28" font-weight="700">SHOWREEL SLOT · /public/media/showreel.mp4</text>
+  <text x="64" y="676" fill="#5C5575" font-family="system-ui, sans-serif" font-size="16">Drop your MP4 reel into public/media/showreel.mp4 or paste a video URL in /admin</text>
+</svg>

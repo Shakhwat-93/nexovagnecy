@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="nl" x1="16" y1="22" x2="40" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A12B0"/>
+      <stop offset="52%" stop-color="#7B2FF2"/>
+      <stop offset="100%" stop-color="#5D1CD6"/>
+    </linearGradient>
+    <linearGradient id="nr" x1="82" y1="16" x2="104" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5A18CE"/>
+      <stop offset="55%" stop-color="#8A3FFC"/>
+      <stop offset="100%" stop-color="#4B12B5"/>
+    </linearGradient>
+    <linearGradient id="nd" x1="18" y1="20" x2="102" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A66BFF"/>
+      <stop offset="48%" stop-color="#7B2FF2"/>
+      <stop offset="100%" stop-color="#5A17CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="#F7F6FB"/>
+  <path d="M16 32 C16 20 26 16 34 22 L40 27 L40 94 C40 100 35 104 29 104 L23 104 C18 104 16 100 16 94 Z" fill="url(#nl)"/>
+  <path d="M80 24 C80 18 84 16 90 16 L97 16 C102 16 104 20 104 26 L104 88 C104 100 94 105 84 98 L80 94 Z" fill="url(#nr)"/>
+  <path d="M16 34 C16 20 29 13 40 22 L95 74 C101 80 104 84 104 90 C104 101 91 108 80 99 L26 47 C20 41 16 39 16 34 Z" fill="url(#nd)"/>
+  <path d="M17 36 C19 25 29 21 38 29 L88 76 C95 82 101 81 103 75" stroke="#E5DAFF" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.78"/>
+</svg>

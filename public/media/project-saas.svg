@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="ps" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F6FB"/>
+      <stop offset="100%" stop-color="#E5DDF9"/>
+    </linearGradient>
+    <linearGradient id="ps2" x1="160" y1="120" x2="640" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B2FF2"/>
+      <stop offset="100%" stop-color="#3B0F8C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#ps)"/>
+  <rect x="104" y="84" width="150" height="330" rx="18" fill="#FFFFFF" fill-opacity="0.78" stroke="#7B2FF2" stroke-opacity="0.18"/>
+  <rect x="276" y="84" width="420" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.86" stroke="#7B2FF2" stroke-opacity="0.2"/>
+  <path d="M310 198 C370 130, 440 215, 510 148 C565 100, 615 162, 662 122" stroke="url(#ps2)" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <rect x="276" y="256" width="198" height="158" rx="18" fill="url(#ps2)"/>
+  <rect x="498" y="256" width="198" height="158" rx="18" fill="#FFFFFF" fill-opacity="0.82" stroke="#7B2FF2" stroke-opacity="0.2"/>
+  <text x="48" y="472" fill="#3B0F8C" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="2">SAAS PRODUCT PLACEHOLDER</text>
+</svg>

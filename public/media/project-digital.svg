@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="pd" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F6FB"/>
+      <stop offset="100%" stop-color="#EBE5FA"/>
+    </linearGradient>
+    <linearGradient id="pd2" x1="200" y1="100" x2="600" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9B5CFF"/>
+      <stop offset="100%" stop-color="#3B0F8C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#pd)"/>
+  <rect x="180" y="96" width="220" height="290" rx="24" transform="rotate(-6 180 96)" fill="url(#pd2)"/>
+  <rect x="370" y="120" width="240" height="280" rx="24" transform="rotate(5 370 120)" fill="#FFFFFF" fill-opacity="0.84" stroke="#7B2FF2" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="490" cy="240" r="56" fill="#7B2FF2" fill-opacity="0.16"/>
+  <text x="48" y="472" fill="#3B0F8C" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="2">DIGITAL BRANDING PLACEHOLDER</text>
+</svg>

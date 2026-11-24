@@ -1,0 +1,81 @@
+/* ============================================================================
+   NEXOVA DESIGN SYSTEM TOKENS — "LUMINOUS WHITE + ROYAL VIOLET"
+   Single source of truth for all colors, surfaces, shadows, radii, and motion.
+   Never hardcode hex/rgba colors inside components.
+   ============================================================================ */
+
+:root {
+  /* Core Palette */
+  --color-bg-base: #F7F6FB;
+  --color-surface: #EEEBF6;
+  --color-surface-elevated: #FFFFFF;
+  --color-violet-hero: #7B2FF2;
+  --color-violet-deep: #3B0F8C;
+  --color-violet-hover: #6720DB;
+  --color-lavender-accent: #B79CFF;
+  --color-lavender-soft: rgba(183, 156, 255, 0.22);
+  --color-violet-subtle: rgba(123, 47, 242, 0.08);
+  --color-violet-ring: rgba(123, 47, 242, 0.13);
+  --color-violet-grid: rgba(123, 47, 242, 0.07);
+
+  /* Text Hierarchy (WCAG AA+ Verified on #F7F6FB and Glass) */
+  --color-text-main: #1A1033;
+  --color-text-muted: #5C5575;
+  --color-text-subtle: #6B6485;
+  --color-text-inverse: #F7F6FB;
+
+  /* Status & Feedback */
+  --color-success: #0E8A5F;
+  --color-success-bg: rgba(14, 138, 95, 0.1);
+  --color-warning: #B45309;
+  --color-warning-bg: rgba(180, 83, 9, 0.1);
+  --color-danger: #C81E4A;
+  --color-danger-bg: rgba(200, 30, 74, 0.1);
+
+  /* Frosted Glass Surface */
+  --color-glass-bg: rgba(255, 255, 255, 0.55);
+  --color-glass-bg-strong: rgba(255, 255, 255, 0.78);
+  --color-glass-border: rgba(123, 47, 242, 0.15);
+  --color-glass-border-strong: rgba(123, 47, 242, 0.32);
+  --glass-blur: 20px;
+
+  /* Signature Gradients */
+  --gradient-signature: linear-gradient(135deg, var(--color-violet-hero) 0%, var(--color-violet-deep) 100%);
+  --gradient-signature-soft: linear-gradient(135deg, rgba(123, 47, 242, 0.12) 0%, rgba(183, 156, 255, 0.18) 100%);
+  --gradient-studio-pool: radial-gradient(60% 50% at 50% 0%, rgba(183, 156, 255, 0.24) 0%, rgba(247, 246, 251, 0) 70%);
+  --gradient-violet-disk: radial-gradient(circle at 32% 28%, #9855FF 0%, var(--color-violet-hero) 52%, var(--color-violet-deep) 100%);
+
+  /* Violet-Tinted Diffused Shadows (Zero harsh black shadows) */
+  --shadow-xs: 0 2px 8px -2px rgba(59, 15, 140, 0.06);
+  --shadow-sm: 0 8px 24px -6px rgba(59, 15, 140, 0.08), 0 2px 6px -2px rgba(123, 47, 242, 0.05);
+  --shadow-md: 0 18px 42px -12px rgba(59, 15, 140, 0.12), 0 4px 12px -4px rgba(123, 47, 242, 0.08);
+  --shadow-lg: 0 32px 72px -18px rgba(59, 15, 140, 0.16), 0 8px 24px -8px rgba(123, 47, 242, 0.12);
+  --shadow-violet-glow: 0 16px 40px -8px rgba(123, 47, 242, 0.38);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* Motion Tokens (Site Motion Excellence + Motion Director) */
+  --duration-micro: 180ms;
+  --duration-base: 280ms;
+  --duration-enter: 420ms;
+  --duration-choreo: 760ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-enter: cubic-bezier(0.0, 0.0, 0.2, 1.0);
+  --ease-exit: cubic-bezier(0.4, 0.0, 1.0, 1.0);
+  --ease-magnetic: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-Index Scale */
+  --z-bg-canvas: 0;
+  --z-bg-decor: 1;
+  --z-content: 10;
+  --z-navbar: 100;
+  --z-floating: 150;
+  --z-modal: 200;
+  --z-cursor: 300;
+  --z-preloader: 400;
+}

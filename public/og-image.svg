@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="pool" cx="72%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#7B2FF2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F6FB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disk" x1="680" y1="115" x2="1080" y2="515" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9855FF"/>
+      <stop offset="55%" stop-color="#7B2FF2"/>
+      <stop offset="100%" stop-color="#3B0F8C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#F7F6FB"/>
+  <rect width="1200" height="630" fill="url(#pool)"/>
+  <circle cx="880" cy="315" r="260" stroke="#7B2FF2" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="880" cy="315" r="185" fill="url(#disk)"/>
+  <circle cx="880" cy="315" r="330" stroke="#7B2FF2" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="6 8"/>
+  <text x="90" y="185" fill="#7B2FF2" font-family="system-ui, sans-serif" font-size="20" font-weight="700" letter-spacing="4">CREATIVE DIGITAL AGENCY</text>
+  <text x="90" y="295" fill="#1A1033" font-family="system-ui, sans-serif" font-size="88" font-weight="700">NEXOVA</text>
+  <text x="90" y="365" fill="#3B0F8C" font-family="system-ui, sans-serif" font-size="38" font-weight="500">Where ideas go nova.</text>
+  <text x="90" y="455" fill="#5C5575" font-family="system-ui, sans-serif" font-size="24">Motion Graphics · Web Design · SaaS Products · Digital Branding</text>
+  <text x="90" y="540" fill="#6B6485" font-family="system-ui, sans-serif" font-size="20">shakhwat.rasel989@gmail.com  ·  +880 1540-400247</text>
+</svg>

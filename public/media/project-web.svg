@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="pw" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F6FB"/>
+      <stop offset="100%" stop-color="#EAE4FA"/>
+    </linearGradient>
+    <linearGradient id="pw2" x1="140" y1="90" x2="660" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B2FF2"/>
+      <stop offset="100%" stop-color="#3B0F8C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#pw)"/>
+  <rect x="110" y="76" width="580" height="340" rx="22" fill="#FFFFFF" fill-opacity="0.82" stroke="#7B2FF2" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="146" cy="106" r="6" fill="#B79CFF"/>
+  <circle cx="168" cy="106" r="6" fill="#7B2FF2"/>
+  <circle cx="190" cy="106" r="6" fill="#3B0F8C"/>
+  <rect x="144" y="144" width="230" height="28" rx="8" fill="url(#pw2)"/>
+  <rect x="144" y="188" width="180" height="14" rx="7" fill="#D8CCF6"/>
+  <rect x="144" y="214" width="140" height="14" rx="7" fill="#E6DFFA"/>
+  <rect x="420" y="140" width="236" height="236" rx="18" fill="url(#pw2)" fill-opacity="0.9"/>
+  <circle cx="538" cy="258" r="64" fill="#F7F6FB" fill-opacity="0.22"/>
+  <text x="48" y="472" fill="#3B0F8C" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="2">WEBSITE PROJECT PLACEHOLDER</text>
+</svg>
