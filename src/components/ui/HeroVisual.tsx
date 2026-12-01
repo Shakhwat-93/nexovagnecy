@@ -3,11 +3,12 @@
 import { useEffect, useRef } from 'react';
 import { Film, Globe, LayoutDashboard, Sparkles } from 'lucide-react';
 import { useReducedMotion } from '@/lib/motion/useReducedMotion';
+import ViewportVideo from './ViewportVideo';
 
 /**
  * Ultra-lightweight, 120fps GPU-composited Hero Studio Visual.
- * Features the official Nexova Hub Logo Animation framed inside a frosted-glass
- * studio showcase card over the Royal Violet focal disk + floating service badges.
+ * Plays a seamless 1:1 looping highlight scene from Nexova's official showreel
+ * framed inside a frosted-glass studio card over the Liquid Amethyst focal disk.
  */
 export default function HeroVisual() {
   const reducedMotion = useReducedMotion();
@@ -30,7 +31,7 @@ export default function HeroVisual() {
   }, [reducedMotion]);
 
   return (
-    <div className="relative w-full max-w-[480px] aspect-square mx-auto flex items-center justify-center select-none">
+    <div className="relative w-full max-w-[490px] aspect-square mx-auto flex items-center justify-center select-none">
       {/* Rotating Concentric Orbit Rings */}
       <svg
         aria-hidden="true"
@@ -44,46 +45,38 @@ export default function HeroVisual() {
         <circle cx="46" cy="230" r="3.5" fill="var(--color-lavender-accent)" />
       </svg>
 
-      {/* Main Focal Royal Violet Disk */}
+      {/* Main Focal Liquid Amethyst Disk */}
       <div
         ref={stageRef}
-        className="relative w-[76%] h-[76%] rounded-full transition-transform duration-300 ease-out will-change-transform flex items-center justify-center"
+        className="relative w-[80%] h-[80%] rounded-full transition-transform duration-300 ease-out will-change-transform flex items-center justify-center"
         style={{
           background: 'var(--gradient-violet-disk)',
-          boxShadow: '0 28px 70px -16px rgba(123, 47, 242, 0.42)',
+          boxShadow: '0 28px 70px -16px rgba(115, 40, 232, 0.44)',
         }}
       >
-        {/* Center Studio Showcase Card playing the official Nexova Hub Logo Animation */}
+        {/* Center Square Studio Showcase Card playing Nexova Showreel Scene in seamless loop */}
         <div
-          className="relative w-[88%] aspect-video rounded-[24px] p-2 bg-white/95 border border-[var(--color-glass-border-strong)] overflow-hidden"
+          className="relative w-[78%] aspect-square rounded-[26px] p-2 bg-white/90 border border-[var(--color-glass-border-strong)] overflow-hidden"
           style={{ boxShadow: 'var(--shadow-lg)' }}
         >
-          <div className="w-full h-full rounded-[16px] overflow-hidden bg-white">
-            {reducedMotion ? (
-              /* eslint-disable-next-line @next/next/no-img-element */
-              <img
-                src="/media/nexova-logo.jpg"
-                alt="Nexova Hub Studio Logo"
-                className="w-full h-full object-contain"
-              />
-            ) : (
-              <video
-                src="/media/nexova-logo-loop.mp4"
-                poster="/media/nexova-logo.jpg"
-                autoPlay
-                loop
-                muted
-                playsInline
-                preload="auto"
-                className="w-full h-full object-contain"
-              />
-            )}
+          <div className="relative w-full h-full rounded-[19px] overflow-hidden bg-[#140B29]">
+            <ViewportVideo
+              src="/media/scenes/hero-scene.mp4"
+              poster="/media/scenes/hero-poster.jpg"
+              alt="Nexova Hub Showreel Highlight"
+              eager
+              className="w-full h-full object-cover"
+            />
+            <span className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-white/85 backdrop-blur-md text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--color-violet-deep)] flex items-center gap-1.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-violet-hero)] animate-pulse" />
+              Live Reel
+            </span>
           </div>
         </div>
 
         {/* Floating Glass Card 1 — Motion Graphics */}
         <div
-          className="hidden sm:flex absolute -top-7 -left-10 glass-panel-strong rounded-2xl px-4 py-2.5 items-center gap-2.5 animate-float-gentle"
+          className="hidden sm:flex absolute -top-6 -left-10 glass-panel-strong rounded-2xl px-3.5 py-2.5 items-center gap-2.5 animate-float-gentle"
           style={{ animationDelay: '0s' }}
         >
           <span
@@ -104,7 +97,7 @@ export default function HeroVisual() {
 
         {/* Floating Glass Card 2 — Web Design */}
         <div
-          className="hidden sm:flex absolute -top-4 -right-10 glass-panel-strong rounded-2xl px-4 py-2.5 items-center gap-2.5 animate-float-gentle"
+          className="hidden sm:flex absolute top-[12%] -right-12 glass-panel-strong rounded-2xl px-3.5 py-2.5 items-center gap-2.5 animate-float-gentle"
           style={{ animationDelay: '-2.2s' }}
         >
           <span
@@ -125,7 +118,7 @@ export default function HeroVisual() {
 
         {/* Floating Glass Card 3 — SaaS */}
         <div
-          className="hidden sm:flex absolute -bottom-6 -left-8 glass-panel-strong rounded-2xl px-4 py-2.5 items-center gap-2.5 animate-float-gentle"
+          className="hidden sm:flex absolute -bottom-5 -left-8 glass-panel-strong rounded-2xl px-3.5 py-2.5 items-center gap-2.5 animate-float-gentle"
           style={{ animationDelay: '-4.1s' }}
         >
           <span

@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { CheckCircle2, Mail, MessageCircle, Send } from 'lucide-react';
 import CornerFrame from '@/components/ui/CornerFrame';
 import MagneticButton from '@/components/ui/MagneticButton';
+import ViewportVideo from '@/components/ui/ViewportVideo';
 
 interface ContactSectionProps {
   settings: Record<string, string>;
@@ -84,10 +85,25 @@ export default function ContactSection({ settings }: ContactSectionProps) {
   return (
     <section
       id="contact"
-      className="relative py-24 md:py-32 px-5 md:px-10"
+      className="relative py-24 md:py-32 px-5 md:px-10 overflow-hidden"
       style={{ zIndex: 'var(--z-content)' }}
     >
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      {/* Dreamy Ambient Looping Motion Scene behind Contact CTA */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.11] mix-blend-multiply"
+        style={{
+          maskImage: 'radial-gradient(ellipse 75% 70% at 50% 50%, black 20%, transparent 76%)',
+          WebkitMaskImage: 'radial-gradient(ellipse 75% 70% at 50% 50%, black 20%, transparent 76%)',
+        }}
+      >
+        <ViewportVideo
+          src="/media/scenes/contact-ambient.mp4"
+          className="w-full h-full object-cover scale-105"
+        />
+      </div>
+
+      <div className="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         {/* Left CTA Column */}
         <div className="lg:col-span-5">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-4">

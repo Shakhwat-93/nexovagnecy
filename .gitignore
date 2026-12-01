@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw master videos in project root (web-optimized scenes live in public/media/scenes/)
+/Nexova_Showreel_*.mp4

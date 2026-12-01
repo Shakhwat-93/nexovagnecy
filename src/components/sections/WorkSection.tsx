@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { ArrowUpRight, Layers } from 'lucide-react';
 import type { ProjectItem } from '@/lib/cms/types';
 import { useReducedMotion } from '@/lib/motion/useReducedMotion';
+import ViewportVideo from '@/components/ui/ViewportVideo';
 
 interface WorkSectionProps {
   projects: ProjectItem[];
@@ -94,13 +95,22 @@ export default function WorkSection({ projects }: WorkSectionProps) {
               >
                 {/* Visual Frame */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--color-surface)] border-b border-[var(--color-glass-border)]">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={project.thumbnail_url || '/media/project-web.svg'}
-                    alt={project.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.06]"
-                  />
+                  {project.category === 'Motion Video' ? (
+                    <ViewportVideo
+                      src={project.video_url || '/media/scenes/work-motion-scene.mp4'}
+                      poster="/media/scenes/work-poster.jpg"
+                      alt={project.title}
+                      className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.06]"
+                    />
+                  ) : (
+                    /* eslint-disable-next-line @next/next/no-img-element */
+                    <img
+                      src={project.thumbnail_url || '/media/project-web.svg'}
+                      alt={project.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.06]"
+                    />
+                  )}
 
                   {/* Specular violet sheen on hover */}
                   <div

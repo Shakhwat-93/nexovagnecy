@@ -7,6 +7,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import type { ServiceItem } from '@/lib/cms/types';
 import { novaScrollState } from '@/lib/motion/scrollState';
 import { useReducedMotion } from '@/lib/motion/useReducedMotion';
+import ViewportVideo from '@/components/ui/ViewportVideo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -106,6 +107,23 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
                 </button>
               );
             })}
+          </div>
+
+          {/* Ambient Looping Studio Reel Preview Card */}
+          <div className="hidden lg:block mt-6 max-w-md glass-panel-strong rounded-2xl p-2 overflow-hidden">
+            <div className="relative h-36 rounded-xl overflow-hidden bg-[#140B29]">
+              <ViewportVideo
+                src="/media/scenes/services-scene.mp4"
+                poster="/media/scenes/services-poster.jpg"
+                alt="Nexova Studio Motion Preview"
+                className="w-full h-full object-cover opacity-90"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#1A1033]/55 via-transparent to-transparent flex items-end p-3.5">
+                <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/95">
+                  Nexova In Motion · 60fps Craft
+                </span>
+              </div>
+            </div>
           </div>
         </div>
 

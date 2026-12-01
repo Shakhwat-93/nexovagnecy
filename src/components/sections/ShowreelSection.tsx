@@ -18,8 +18,16 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
   const [muted, setMuted] = useState(true);
   const [videoMissing, setVideoMissing] = useState(false);
 
-  const videoUrl = settings.showreel_video_url || '/media/nexova-logo-animation.mp4';
-  const posterUrl = settings.showreel_poster_url || '/media/nexova-logo.jpg';
+  const videoUrl =
+    !settings.showreel_video_url ||
+    settings.showreel_video_url.includes('nexova-logo-animation') ||
+    settings.showreel_video_url.includes('showreel.mp4')
+      ? '/media/scenes/showreel-master.mp4'
+      : settings.showreel_video_url;
+  const posterUrl =
+    !settings.showreel_poster_url || settings.showreel_poster_url.includes('nexova-logo')
+      ? '/media/scenes/showreel-poster.jpg'
+      : settings.showreel_poster_url;
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
     if (reducedMotion || e.pointerType === 'touch' || !containerRef.current) return;

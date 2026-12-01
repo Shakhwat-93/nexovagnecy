@@ -6,6 +6,7 @@ import { animate, createScope, stagger } from 'animejs';
 import CornerFrame from '@/components/ui/CornerFrame';
 import MagneticButton from '@/components/ui/MagneticButton';
 import HeroVisual from '@/components/ui/HeroVisual';
+import ViewportVideo from '@/components/ui/ViewportVideo';
 import { useReducedMotion } from '@/lib/motion/useReducedMotion';
 
 interface HeroSectionProps {
@@ -46,10 +47,27 @@ export default function HeroSection({ settings }: HeroSectionProps) {
     <section
       id="hero"
       ref={rootRef}
-      className="relative min-h-[100svh] flex items-center pt-28 pb-16 md:pt-32 md:pb-24 px-5 md:px-10"
+      className="relative min-h-[100svh] flex items-center pt-28 pb-16 md:pt-32 md:pb-24 px-5 md:px-10 overflow-hidden"
       style={{ zIndex: 'var(--z-content)' }}
     >
-      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      {/* Subtle Ambient Background Motion Scene */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.08] mix-blend-multiply"
+        style={{
+          maskImage: 'radial-gradient(ellipse 70% 70% at 68% 50%, black 25%, transparent 78%)',
+          WebkitMaskImage: 'radial-gradient(ellipse 70% 70% at 68% 50%, black 25%, transparent 78%)',
+        }}
+      >
+        <ViewportVideo
+          src="/media/scenes/hero-scene.mp4"
+          poster="/media/scenes/hero-poster.jpg"
+          eager
+          className="w-full h-full object-cover scale-110"
+        />
+      </div>
+
+      <div className="relative max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div className="lg:col-span-8 xl:col-span-7 bg-[var(--color-bg-base)]/65 backdrop-blur-md lg:bg-transparent lg:backdrop-blur-none rounded-3xl p-5 sm:p-7 lg:p-0">
           {/* Eyebrow */}
           <div className="hero-fade inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-panel mb-7">
