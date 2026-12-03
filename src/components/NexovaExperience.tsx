@@ -4,6 +4,7 @@ import type { CmsResponse } from '@/lib/cms/types';
 import StudioBackground from '@/components/ui/StudioBackground';
 import Navbar from '@/components/ui/Navbar';
 import FloatingWhatsApp from '@/components/ui/FloatingWhatsApp';
+import ScrollChoreographer from '@/components/motion/ScrollChoreographer';
 import HeroSection from '@/components/sections/HeroSection';
 import ServicesSection from '@/components/sections/ServicesSection';
 import ShowreelSection from '@/components/sections/ShowreelSection';
@@ -24,6 +25,7 @@ export default function NexovaExperience({ cms }: NexovaExperienceProps) {
 
   return (
     <div className="relative min-h-screen bg-[var(--color-bg-base)] text-[var(--color-text-main)] selection:bg-[var(--color-violet-hero)] selection:text-white">
+      <ScrollChoreographer containerSelector="main" />
       <StudioBackground />
 
       <Navbar
@@ -34,27 +36,13 @@ export default function NexovaExperience({ cms }: NexovaExperienceProps) {
       <main>
         <HeroSection settings={settings} />
         <ServicesSection services={data.services} />
-        <div className="cv-section">
-          <ShowreelSection settings={settings} />
-        </div>
-        <div className="cv-section">
-          <WorkSection projects={data.projects} />
-        </div>
-        <div className="cv-section">
-          <ProcessSection steps={data.process_steps} />
-        </div>
-        <div className="cv-section">
-          <WhyNexovaSection items={data.why_nexova} />
-        </div>
-        <div className="cv-section">
-          <PackagesSection packages={data.packages} />
-        </div>
-        <div className="cv-section">
-          <TestimonialsSection testimonials={data.testimonials} />
-        </div>
-        <div className="cv-section">
-          <ContactSection settings={settings} />
-        </div>
+        <ShowreelSection settings={settings} />
+        <WorkSection projects={data.projects} />
+        <ProcessSection steps={data.process_steps} />
+        <WhyNexovaSection items={data.why_nexova} />
+        <PackagesSection packages={data.packages} />
+        <TestimonialsSection testimonials={data.testimonials} />
+        <ContactSection settings={settings} />
       </main>
 
       <FooterSection settings={settings} />

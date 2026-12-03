@@ -38,11 +38,12 @@ export default function WorkSection({ projects }: WorkSectionProps) {
   return (
     <section
       id="work"
+      data-reveal-section
       className="relative py-24 md:py-32 px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12" data-reveal-heading>
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
               SELECTED WORK
@@ -89,6 +90,7 @@ export default function WorkSection({ projects }: WorkSectionProps) {
             return (
               <article
                 key={project.id}
+                data-reveal-item
                 onPointerMove={handleCardMove}
                 onPointerLeave={handleCardLeave}
                 className="group glass-panel-strong rounded-[28px] overflow-hidden transition-transform duration-300 ease-out will-change-transform flex flex-col"

@@ -20,11 +20,12 @@ export default function WhyNexovaSection({ items }: WhyNexovaSectionProps) {
   return (
     <section
       id="why-nexova"
+      data-reveal-section
       className="relative py-24 md:py-32 px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-7xl mx-auto">
-        <div className="max-w-2xl mb-14">
+        <div className="max-w-2xl mb-14" data-reveal-heading>
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
             WHY NEXOVA
           </p>
@@ -45,6 +46,7 @@ export default function WhyNexovaSection({ items }: WhyNexovaSectionProps) {
             return (
               <div
                 key={item.id}
+                data-reveal-item
                 className={`group glass-panel-strong rounded-3xl p-7 md:p-8 transition-transform duration-200 hover:-translate-y-1 flex flex-col justify-between ${
                   isWide ? 'md:col-span-3' : 'md:col-span-2'
                 }`}

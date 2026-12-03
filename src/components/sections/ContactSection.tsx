@@ -85,6 +85,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
   return (
     <section
       id="contact"
+      data-reveal-section
       className="relative py-24 md:py-32 px-5 md:px-10 overflow-hidden"
       style={{ zIndex: 'var(--z-content)' }}
     >
@@ -105,7 +106,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
 
       <div className="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         {/* Left CTA Column */}
-        <div className="lg:col-span-5">
+        <div className="lg:col-span-5" data-reveal-heading>
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-4">
             START A PROJECT
           </p>
@@ -190,7 +191,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
         </div>
 
         {/* Right Form Column */}
-        <div className="lg:col-span-7">
+        <div className="lg:col-span-7" data-reveal-item>
           <div className="glass-panel-strong rounded-[32px] p-7 md:p-10">
             {submitted ? (
               <div className="py-10 text-center space-y-4">

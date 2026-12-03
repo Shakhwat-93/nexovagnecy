@@ -49,11 +49,12 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
     <section
       id="process"
       ref={sectionRef}
+      data-reveal-section
       className="relative py-24 md:py-32 px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-7xl mx-auto">
-        <div className="max-w-2xl mb-16">
+        <div className="max-w-2xl mb-16" data-reveal-heading>
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
             HOW WE WORK
           </p>
@@ -98,6 +99,7 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
             {steps.map((step, idx) => (
               <div
                 key={step.id}
+                data-reveal-item
                 className="relative glass-panel-strong rounded-3xl p-6 md:p-7 flex flex-col justify-between"
               >
                 {/* Ring Node */}

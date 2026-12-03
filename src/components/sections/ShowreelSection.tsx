@@ -83,11 +83,12 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
   return (
     <section
       id="showreel"
+      data-reveal-section
       className="relative py-24 md:py-32 px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-6xl mx-auto">
-        <div className="text-center max-w-2xl mx-auto mb-12">
+        <div className="text-center max-w-2xl mx-auto mb-12" data-reveal-heading>
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
             STUDIO SHOWREEL
           </p>
@@ -105,9 +106,10 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
           </MagneticButton>
         </div>
 
-        {/* 3D-Tilted Glossy Studio Screen */}
+        {/* 3D-Tilted Glossy Studio Screen with Scrubbed Scroll Depth */}
         <div
           ref={containerRef}
+          data-scrub-scale
           onPointerMove={handlePointerMove}
           onPointerLeave={handlePointerLeave}
           className="relative rounded-[32px] p-3 md:p-4 glass-panel-strong transition-transform duration-300 ease-out will-change-transform"

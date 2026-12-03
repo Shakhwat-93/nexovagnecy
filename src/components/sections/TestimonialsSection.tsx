@@ -14,11 +14,12 @@ export default function TestimonialsSection({ testimonials }: TestimonialsSectio
   return (
     <section
       id="testimonials"
+      data-reveal-section
       className="relative py-20 md:py-28 px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12" data-reveal-heading>
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
               CLIENT VOICES
@@ -38,6 +39,7 @@ export default function TestimonialsSection({ testimonials }: TestimonialsSectio
             return (
               <figure
                 key={item.id}
+                data-reveal-item
                 className="glass-panel rounded-3xl p-7 flex flex-col justify-between"
               >
                 <div>

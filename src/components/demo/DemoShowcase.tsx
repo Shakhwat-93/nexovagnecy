@@ -26,6 +26,7 @@ import CornerFrame from '@/components/ui/CornerFrame';
 import MagneticButton from '@/components/ui/MagneticButton';
 import FooterSection from '@/components/sections/FooterSection';
 import FloatingWhatsApp from '@/components/ui/FloatingWhatsApp';
+import ScrollChoreographer from '@/components/motion/ScrollChoreographer';
 
 interface DemoShowcaseProps {
   settings: Record<string, string>;
@@ -86,6 +87,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
 
   return (
     <div className="relative min-h-screen bg-[var(--color-bg-base)] text-[var(--color-text-main)] selection:bg-[var(--color-violet-hero)] selection:text-white">
+      <ScrollChoreographer containerSelector="main" />
       <StudioBackground />
 
       <Navbar
@@ -167,8 +169,8 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
           {/* Folder-Wise Demo Sections */}
           <div className="space-y-20">
             {visibleSections.map((section) => (
-              <section key={section.id} id={section.id} className="scroll-mt-32">
-                <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-5 border-b border-[var(--color-glass-border)]">
+              <section key={section.id} id={section.id} data-reveal-section className="scroll-mt-32">
+                <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-5 border-b border-[var(--color-glass-border)]" data-reveal-heading>
                   <div>
                     <div className="flex items-center gap-2.5 mb-2">
                       <span
@@ -206,6 +208,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                     <button
                       key={video.id}
                       type="button"
+                      data-reveal-item
                       onClick={() => setActiveVideo({ video, sectionTitle: section.title })}
                       className="group text-left glass-panel-strong rounded-[24px] overflow-hidden transition-transform duration-200 hover:-translate-y-1 cursor-pointer flex flex-col"
                     >

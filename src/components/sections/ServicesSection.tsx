@@ -62,13 +62,14 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
     <section
       id="services"
       ref={sectionRef}
+      data-reveal-section
       className="relative py-24 lg:py-0 lg:min-h-screen flex items-center px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         {/* Left side leaves open stage for the orbiting 3D Service Panels on desktop */}
         <div className="lg:col-span-5 flex flex-col justify-between">
-          <div>
+          <div data-reveal-heading>
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
               WHAT WE DO
             </p>
@@ -128,7 +129,7 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
         </div>
 
         {/* Right Side: Active Frosted Glass Service Card */}
-        <div className="lg:col-span-7">
+        <div className="lg:col-span-7" data-reveal-item>
           <div
             role="tabpanel"
             className="glass-panel-strong rounded-[28px] p-7 md:p-10 transition-all duration-300"

@@ -15,11 +15,12 @@ export default function PackagesSection({ packages }: PackagesSectionProps) {
   return (
     <section
       id="packages"
+      data-reveal-section
       className="relative py-24 md:py-32 px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-7xl mx-auto">
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-16" data-reveal-heading>
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
             ENGAGEMENT PACKAGES
           </p>
@@ -45,6 +46,7 @@ export default function PackagesSection({ packages }: PackagesSectionProps) {
             return (
               <div
                 key={pkg.id}
+                data-reveal-item
                 className={`rounded-[28px] p-7 md:p-8 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 ${
                   highlighted
                     ? 'glass-panel-strong ring-2 ring-[var(--color-violet-hero)]'
