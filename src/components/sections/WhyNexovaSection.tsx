@@ -53,6 +53,7 @@ export default function WhyNexovaSection({ items }: WhyNexovaSectionProps) {
               >
                 <div className="flex items-center justify-between mb-6">
                   <div
+                    data-reveal-icon
                     className="w-12 h-12 rounded-2xl flex items-center justify-center text-white transition-transform duration-200 group-hover:scale-105"
                     style={{ background: 'var(--gradient-signature)' }}
                   >

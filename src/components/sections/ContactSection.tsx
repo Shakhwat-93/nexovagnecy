@@ -135,6 +135,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
             >
               <div className="flex items-center gap-3.5">
                 <span
+                  data-reveal-icon
                   className="w-10 h-10 rounded-xl flex items-center justify-center text-white"
                   style={{ background: 'var(--gradient-signature)' }}
                 >

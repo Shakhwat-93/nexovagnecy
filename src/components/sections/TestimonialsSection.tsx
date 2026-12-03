@@ -44,7 +44,9 @@ export default function TestimonialsSection({ testimonials }: TestimonialsSectio
               >
                 <div>
                   <div className="flex items-center justify-between mb-5">
-                    <Quote className="w-7 h-7 text-[var(--color-violet-hero)] opacity-70" />
+                    <div data-reveal-icon>
+                      <Quote className="w-7 h-7 text-[var(--color-violet-hero)] opacity-70" />
+                    </div>
                     {isPlaceholder ? (
                       <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[var(--color-surface)] text-[var(--color-violet-deep)]">
                         Placeholder Slot

@@ -19,7 +19,7 @@
 html {
   background-color: var(--color-bg-base);
   color: var(--color-text-main);
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   overflow-x: clip;
 }
 

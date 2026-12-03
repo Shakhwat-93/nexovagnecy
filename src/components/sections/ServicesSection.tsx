@@ -1,15 +1,10 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Check, ArrowUpRight } from 'lucide-react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import type { ServiceItem } from '@/lib/cms/types';
 import { novaScrollState } from '@/lib/motion/scrollState';
-import { useReducedMotion } from '@/lib/motion/useReducedMotion';
 import ViewportVideo from '@/components/ui/ViewportVideo';
-
-gsap.registerPlugin(ScrollTrigger);
 
 interface ServicesSectionProps {
   services: ServiceItem[];
@@ -18,37 +13,10 @@ interface ServicesSectionProps {
 export default function ServicesSection({ services }: ServicesSectionProps) {
   const activeServices = services.filter((s) => s.active !== 'false');
   const [activeIndex, setActiveIndex] = useState(0);
-  const sectionRef = useRef<HTMLElement>(null);
-  const reducedMotion = useReducedMotion();
 
   useEffect(() => {
     novaScrollState.activeServiceIndex = activeIndex;
   }, [activeIndex]);
-
-  useEffect(() => {
-    if (reducedMotion || !sectionRef.current || activeServices.length === 0) return;
-
-    const mm = gsap.matchMedia();
-    mm.add('(min-width: 1024px)', () => {
-      const trigger = ScrollTrigger.create({
-        trigger: sectionRef.current,
-        start: 'top top',
-        end: `+=${activeServices.length * 460}`,
-        pin: true,
-        scrub: 0.6,
-        onUpdate: (self) => {
-          const idx = Math.min(
-            activeServices.length - 1,
-            Math.floor(self.progress * activeServices.length)
-          );
-          setActiveIndex((prev) => (prev === idx ? prev : idx));
-        },
-      });
-      return () => trigger.kill();
-    });
-
-    return () => mm.revert();
-  }, [activeServices.length, reducedMotion]);
 
   if (activeServices.length === 0) return null;
 
@@ -61,9 +29,8 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
   return (
     <section
       id="services"
-      ref={sectionRef}
       data-reveal-section
-      className="relative py-24 lg:py-0 lg:min-h-screen flex items-center px-5 md:px-10"
+      className="relative py-24 md:py-32 flex items-center px-5 md:px-10"
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -93,6 +60,7 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
                   key={srv.id}
                   type="button"
                   role="tab"
+                  data-reveal-item
                   aria-selected={selected}
                   onClick={() => setActiveIndex(idx)}
                   className={`text-left px-4 py-3 rounded-2xl text-xs font-semibold transition-all cursor-pointer ${

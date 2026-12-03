@@ -104,7 +104,10 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
               >
                 {/* Ring Node */}
                 <div className="flex items-center justify-between mb-6">
-                  <div className="relative flex items-center justify-center w-11 h-11 rounded-full bg-white border-2 border-[var(--color-violet-hero)] shadow-xs">
+                  <div
+                    data-reveal-icon
+                    className="relative flex items-center justify-center w-11 h-11 rounded-full bg-white border-2 border-[var(--color-violet-hero)] shadow-xs"
+                  >
                     <span className="font-display text-sm font-bold text-[var(--color-violet-deep)]">
                       {step.step_number || `0${idx + 1}`}
                     </span>
