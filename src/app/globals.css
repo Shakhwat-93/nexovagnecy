@@ -144,6 +144,39 @@ body {
   }
 }
 
+@keyframes nova-marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes nova-marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: nova-marquee-left 58s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-right {
+  animation: nova-marquee-right 68s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-left-slow {
+  animation: nova-marquee-left 76s linear infinite;
+  will-change: transform;
+}
+
 .animate-orbit-slow {
   animation: nova-orbit-slow 90s linear infinite;
   will-change: transform;
