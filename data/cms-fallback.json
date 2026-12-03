@@ -1,400 +1,402 @@
-﻿{
-  "site_settings": [
-    {
-      "key": "brand_name",
-      "value": "Nexova",
-      "group": "brand",
-      "description": "Agency brand name"
-    },
-    {
-      "key": "tagline",
-      "value": "Where ideas go nova.",
-      "group": "brand",
-      "description": "Primary studio tagline"
-    },
-    {
-      "key": "location",
-      "value": "Dhaka, Bangladesh â€” Serving Local & International Clients",
-      "group": "brand",
-      "description": "Agency location line"
-    },
-    {
-      "key": "hero_eyebrow",
-      "value": "CREATIVE DIGITAL STUDIO Â· BANGLADESH & WORLDWIDE",
-      "group": "hero",
-      "description": "Uppercase eyebrow above hero headline"
-    },
-    {
-      "key": "hero_line_1",
-      "value": "We Craft Digital",
-      "group": "hero",
-      "description": "Thin contrast top line of hero headline"
-    },
-    {
-      "key": "hero_line_2",
-      "value": "EXPERIENCES",
-      "group": "hero",
-      "description": "Heavy gradient main keyword of hero headline"
-    },
-    {
-      "key": "hero_line_3",
-      "value": "That Go Nova.",
-      "group": "hero",
-      "description": "Closing accent line of hero headline"
-    },
-    {
-      "key": "hero_subtitle",
-      "value": "Motion graphics, high-converting websites, custom SaaS products, and bold digital brand systems â€” engineered with studio precision.",
-      "group": "hero",
-      "description": "Hero supporting paragraph"
-    },
-    {
-      "key": "hero_cta_primary",
-      "value": "Start a Project",
-      "group": "hero",
-      "description": "Primary hero CTA button text"
-    },
-    {
-      "key": "hero_cta_secondary",
-      "value": "View Work",
-      "group": "hero",
-      "description": "Secondary hero CTA button text"
-    },
-    {
-      "key": "email",
-      "value": "shakhwat.rasel989@gmail.com",
-      "group": "contact",
-      "description": "Primary agency email"
-    },
-    {
-      "key": "whatsapp_display",
-      "value": "+880 1540-400247",
-      "group": "contact",
-      "description": "Formatted WhatsApp number"
-    },
-    {
-      "key": "whatsapp_url",
-      "value": "https://wa.me/8801540400247",
-      "group": "contact",
-      "description": "Direct WhatsApp chat link"
-    },
-    {
-      "key": "messenger_label",
-      "value": "Nexova on Messenger",
-      "group": "contact",
-      "description": "Facebook Messenger button label"
-    },
-    {
-      "key": "messenger_url",
-      "value": "https://m.me/nexova",
-      "group": "contact",
-      "description": "Facebook Messenger link"
-    },
-    {
-      "key": "showreel_title",
-      "value": "Motion That Stops The Scroll",
-      "group": "showreel",
-      "description": "Showreel section heading"
-    },
-    {
-      "key": "showreel_subtitle",
-      "value": "Hover or play to preview our studio reel. Replace /public/media/nexova-logo-animation.mp4 or update this URL anytime from the Admin Panel.",
-      "group": "showreel",
-      "description": "Showreel description"
-    },
-    {
-      "key": "showreel_video_url",
-      "value": "/media/nexova-logo-animation.mp4",
-      "group": "showreel",
-      "description": "MP4 video URL for showreel"
-    },
-    {
-      "key": "showreel_poster_url",
-      "value": "/media/nexova-logo.jpg",
-      "group": "showreel",
-      "description": "Poster image URL for showreel"
-    },
-    {
-      "key": "contact_headline_1",
-      "value": "Ready to Launch",
-      "group": "contact",
-      "description": "Contact CTA thin line"
-    },
-    {
-      "key": "contact_headline_2",
-      "value": "SOMETHING NOVA?",
-      "group": "contact",
-      "description": "Contact CTA heavy gradient line"
-    },
-    {
-      "key": "contact_subtitle",
-      "value": "Tell us about your vision â€” whether it is a launch film, a flagship website, or a custom SaaS platform. We respond within 24 hours.",
-      "group": "contact",
-      "description": "Contact CTA subtitle"
-    },
-    {
-      "key": "seo_title",
-      "value": "Nexova â€” Creative Digital Agency | Motion, Web & SaaS Studio",
-      "group": "seo",
-      "description": "Page meta title"
-    },
-    {
-      "key": "seo_description",
-      "value": "Nexova is a creative digital agency in Bangladesh serving local and international clients with motion graphics, website design & development, SaaS products, and digital branding.",
-      "group": "seo",
-      "description": "Page meta description"
-    }
-  ],
-  "services": [
-    {
-      "id": "srv-motion",
-      "order": "1",
-      "title": "Motion Graphics & Promo Videos",
-      "tagline": "Stories that move at 60fps.",
-      "description": "High-impact visual storytelling designed to capture attention across launches, ads, and social feeds.",
-      "deliverables": "Commercial Ads & Launch Films|Social Reels & Product Promos|2D/3D Explainer Videos|Logo & Brand Animations",
-      "badge": "01 Â· MOTION",
-      "active": "true"
-    },
-    {
-      "id": "srv-web",
-      "order": "2",
-      "title": "Website Design & Development",
-      "tagline": "Engineered for beauty and conversion.",
-      "description": "Bespoke, ultra-fast websites built with modern architecture, fluid interactions, and clear conversion paths.",
-      "deliverables": "Flagship Business Websites|High-Converting Landing Pages|E-Commerce Storefronts|Interactive 3D & Motion Experiences",
-      "badge": "02 Â· WEB",
-      "active": "true"
-    },
-    {
-      "id": "srv-saas",
-      "order": "3",
-      "title": "SaaS / Software Products",
-      "tagline": "Scalable systems built to last.",
-      "description": "End-to-end product design and full-stack engineering for web applications, internal tools, and dashboards.",
-      "deliverables": "Custom Web Applications|Admin & Analytics Dashboards|Management & ERP Systems|API Integrations & Cloud Architecture",
-      "badge": "03 Â· SAAS",
-      "active": "true"
-    },
-    {
-      "id": "srv-digital",
-      "order": "4",
-      "title": "Digital Services",
-      "tagline": "Cohesive brand presence everywhere.",
-      "description": "Complete visual identity systems and ongoing creative direction that keep your brand unmistakable.",
-      "deliverables": "Brand Identity & Visual Systems|Social Media Creative Kits|Pitch Decks & Marketing Collateral|Ongoing Digital Consulting",
-      "badge": "04 Â· DIGITAL",
-      "active": "true"
-    }
-  ],
-  "projects": [
-    {
-      "id": "proj-1",
-      "order": "1",
-      "title": "Placeholder â€” Product Launch Film",
-      "category": "Motion Video",
-      "summary": "Replace this slot in the Admin Panel with your real commercial promo video, reel, or 3D product animation.",
-      "thumbnail_url": "/media/project-motion.svg",
-      "video_url": "",
-      "live_url": "",
-      "tags": "Motion Graphics|3D Promo|Sound Design",
-      "is_placeholder": "true",
-      "featured": "true",
-      "active": "true"
-    },
-    {
-      "id": "proj-2",
-      "order": "2",
-      "title": "Placeholder â€” Flagship Studio Website",
-      "category": "Website",
-      "summary": "Replace this slot in the Admin Panel with your real client website, landing page, or e-commerce build.",
-      "thumbnail_url": "/media/project-web.svg",
-      "video_url": "",
-      "live_url": "",
-      "tags": "UI/UX Design|Next.js|Interactive Web",
-      "is_placeholder": "true",
-      "featured": "true",
-      "active": "true"
-    },
-    {
-      "id": "proj-3",
-      "order": "3",
-      "title": "Placeholder â€” Operations & Analytics SaaS",
-      "category": "SaaS",
-      "summary": "Replace this slot in the Admin Panel with your real web application, dashboard, or management system.",
-      "thumbnail_url": "/media/project-saas.svg",
-      "video_url": "",
-      "live_url": "",
-      "tags": "Product Design|Full-Stack|Dashboard",
-      "is_placeholder": "true",
-      "featured": "true",
-      "active": "true"
-    },
-    {
-      "id": "proj-4",
-      "order": "4",
-      "title": "Placeholder â€” Brand & Social Identity System",
-      "category": "Digital",
-      "summary": "Replace this slot in the Admin Panel with your real branding, identity guidelines, or social creative campaign.",
-      "thumbnail_url": "/media/project-digital.svg",
-      "video_url": "",
-      "live_url": "",
-      "tags": "Brand System|Social Creatives|Art Direction",
-      "is_placeholder": "true",
-      "featured": "true",
-      "active": "true"
-    }
-  ],
-  "process_steps": [
-    {
-      "id": "proc-1",
-      "order": "1",
-      "step_number": "01",
-      "title": "Discover",
-      "description": "We map your business goals, audience, competitors, and conversion priorities before drawing a single frame.",
-      "deliverable_note": "Creative Brief & Strategy Roadmap"
-    },
-    {
-      "id": "proc-2",
-      "order": "2",
-      "step_number": "02",
-      "title": "Design",
-      "description": "Art direction, typography, wireframes, storyboards, and interactive prototypes crafted with luminous precision.",
-      "deliverable_note": "Design System & Interactive Prototype"
-    },
-    {
-      "id": "proc-3",
-      "order": "3",
-      "step_number": "03",
-      "title": "Build & Animate",
-      "description": "Production-grade engineering, WebGL/motion choreography, and frame-accurate video rendering built for speed.",
-      "deliverable_note": "Staging Build & Motion Master"
-    },
-    {
-      "id": "proc-4",
-      "order": "4",
-      "step_number": "04",
-      "title": "Launch",
-      "description": "Rigorous QA across desktop and mobile, SEO/performance tuning, deployment, and post-launch handover.",
-      "deliverable_note": "Live Deployment & Asset Kit"
-    }
-  ],
-  "why_nexova": [
-    {
-      "id": "why-1",
-      "order": "1",
-      "title": "Studio Craft, Product Engineering",
-      "description": "We combine art-director visual polish with clean, scalable software engineering â€” never generic templates.",
-      "icon": "Sparkles",
-      "span": "wide",
-      "accent_label": "DESIGN + CODE"
-    },
-    {
-      "id": "why-2",
-      "order": "2",
-      "title": "Motion-First Storytelling",
-      "description": "Every frame, transition, and reel is choreographed to guide attention and elevate perceived brand value.",
-      "icon": "Film",
-      "span": "normal",
-      "accent_label": "60FPS CRAFT"
-    },
-    {
-      "id": "why-3",
-      "order": "3",
-      "title": "Global Standards, Local Agility",
-      "description": "Based in Bangladesh and collaborating smoothly across time zones for local and international founders.",
-      "icon": "Globe",
-      "span": "normal",
-      "accent_label": "WORLDWIDE"
-    },
-    {
-      "id": "why-4",
-      "order": "4",
-      "title": "Built for Speed & Conversion",
-      "description": "Lightweight architecture, WCAG AA accessibility, and SEO-ready foundations engineered from day one.",
-      "icon": "Zap",
-      "span": "normal",
-      "accent_label": "PERFORMANCE"
-    },
-    {
-      "id": "why-5",
-      "order": "5",
-      "title": "Direct Senior Collaboration",
-      "description": "Work directly with the creative and technical leads building your project â€” clear milestones, zero agency bloat.",
-      "icon": "ShieldCheck",
-      "span": "wide",
-      "accent_label": "TRANSPARENT"
-    }
-  ],
-  "packages": [
-    {
-      "id": "pkg-1",
-      "order": "1",
-      "name": "Motion & Creative",
-      "subtitle": "For brands needing scroll-stopping visuals & launch reels.",
-      "price_placeholder": "[Set Price in Admin]",
-      "billing_note": "Per project Â· editable in Google Sheets",
-      "features": "Concept & Storyboard Direction|Custom Motion Graphics or Promo Video|Sound Design & Master Export|Social Aspect-Ratio Cutdowns|2 Revision Rounds",
-      "cta_label": "Request Quote",
-      "highlighted": "false",
-      "active": "true"
-    },
-    {
-      "id": "pkg-2",
-      "order": "2",
-      "name": "Flagship Website",
-      "subtitle": "For businesses ready for a premium, high-converting web presence.",
-      "price_placeholder": "[Set Price in Admin]",
-      "billing_note": "Most popular Â· editable in Google Sheets",
-      "features": "Custom UI/UX & Design System|Responsive Next.js / Modern Web Build|Choreographed Motion & Micro-Interactions|Technical SEO & Performance Tuning|CMS / Admin Handover & Launch Support",
-      "cta_label": "Start Website Project",
-      "highlighted": "true",
-      "active": "true"
-    },
-    {
-      "id": "pkg-3",
-      "order": "3",
-      "name": "SaaS & Custom Product",
-      "subtitle": "For founders building web apps, dashboards, and management systems.",
-      "price_placeholder": "[Set Price in Admin]",
-      "billing_note": "Scoped by milestone Â· editable in Google Sheets",
-      "features": "Product Architecture & UX Flows|Full-Stack Web Application Build|Admin Panel & Role-Based Workflows|Database & Third-Party Integrations|QA, Deployment & Documentation",
-      "cta_label": "Discuss Your Product",
-      "highlighted": "false",
-      "active": "true"
-    }
-  ],
-  "testimonials": [
-    {
-      "id": "test-1",
-      "order": "1",
-      "quote": "[Placeholder Testimonial Slot 01 â€” Replace this text with a verified client quote via the Admin Panel or Google Sheets.]",
-      "author_name": "Client Name",
-      "author_role": "Role / Title",
-      "company": "Company Name",
-      "is_placeholder": "true",
-      "active": "true"
-    },
-    {
-      "id": "test-2",
-      "order": "2",
-      "quote": "[Placeholder Testimonial Slot 02 â€” Add your client feedback on motion graphics, web design, or SaaS delivery here.]",
-      "author_name": "Client Name",
-      "author_role": "Role / Title",
-      "company": "Company Name",
-      "is_placeholder": "true",
-      "active": "true"
-    },
-    {
-      "id": "test-3",
-      "order": "3",
-      "quote": "[Placeholder Testimonial Slot 03 â€” Publish real client testimonials anytime; toggle visibility directly from /admin.]",
-      "author_name": "Client Name",
-      "author_role": "Role / Title",
-      "company": "Company Name",
-      "is_placeholder": "true",
-      "active": "true"
-    }
-  ],
-  "inquiries": []
+{
+    "site_settings":  [
+                          {
+                              "key":  "brand_name",
+                              "value":  "Nexova",
+                              "group":  "brand",
+                              "description":  "Agency brand name"
+                          },
+                          {
+                              "key":  "tagline",
+                              "value":  "Where ideas go nova.",
+                              "group":  "brand",
+                              "description":  "Primary studio tagline"
+                          },
+                          {
+                              "key":  "location",
+                              "value":  "Dhaka, Bangladesh â€” Serving Local \u0026 International Clients",
+                              "group":  "brand",
+                              "description":  "Agency location line"
+                          },
+                          {
+                              "key":  "hero_eyebrow",
+                              "value":  "CREATIVE DIGITAL STUDIO Â· BANGLADESH \u0026 WORLDWIDE",
+                              "group":  "hero",
+                              "description":  "Uppercase eyebrow above hero headline"
+                          },
+                          {
+                              "key":  "hero_line_1",
+                              "value":  "We Craft Digital",
+                              "group":  "hero",
+                              "description":  "Thin contrast top line of hero headline"
+                          },
+                          {
+                              "key":  "hero_line_2",
+                              "value":  "EXPERIENCES",
+                              "group":  "hero",
+                              "description":  "Heavy gradient main keyword of hero headline"
+                          },
+                          {
+                              "key":  "hero_line_3",
+                              "value":  "That Go Nova.",
+                              "group":  "hero",
+                              "description":  "Closing accent line of hero headline"
+                          },
+                          {
+                              "key":  "hero_subtitle",
+                              "value":  "Motion graphics, high-converting websites, custom SaaS products, and bold digital brand systems â€” engineered with studio precision.",
+                              "group":  "hero",
+                              "description":  "Hero supporting paragraph"
+                          },
+                          {
+                              "key":  "hero_cta_primary",
+                              "value":  "Start a Project",
+                              "group":  "hero",
+                              "description":  "Primary hero CTA button text"
+                          },
+                          {
+                              "key":  "hero_cta_secondary",
+                              "value":  "View Work",
+                              "group":  "hero",
+                              "description":  "Secondary hero CTA button text"
+                          },
+                          {
+                              "key":  "email",
+                              "value":  "shakhwat.rasel989@gmail.com",
+                              "group":  "contact",
+                              "description":  "Primary agency email"
+                          },
+                          {
+                              "key":  "whatsapp_display",
+                              "value":  "+880 1540-400247",
+                              "group":  "contact",
+                              "description":  "Formatted WhatsApp number"
+                          },
+                          {
+                              "key":  "whatsapp_url",
+                              "value":  "https://wa.me/8801540400247",
+                              "group":  "contact",
+                              "description":  "Direct WhatsApp chat link"
+                          },
+                          {
+                              "key":  "messenger_label",
+                              "value":  "Nexova on Messenger",
+                              "group":  "contact",
+                              "description":  "Facebook Messenger button label"
+                          },
+                          {
+                              "key":  "messenger_url",
+                              "value":  "https://m.me/nexova",
+                              "group":  "contact",
+                              "description":  "Facebook Messenger link"
+                          },
+                          {
+                              "key":  "showreel_title",
+                              "value":  "Motion That Stops The Scroll",
+                              "group":  "showreel",
+                              "description":  "Showreel section heading"
+                          },
+                          {
+                              "key":  "showreel_subtitle",
+                              "value":  "Hover or play to preview our studio reel. Replace /public/media/nexova-logo-animation.mp4 or update this URL anytime from the Admin Panel.",
+                              "group":  "showreel",
+                              "description":  "Showreel description"
+                          },
+                          {
+                              "key":  "showreel_video_url",
+                              "value":  "/media/nexova-logo-animation.mp4",
+                              "group":  "showreel",
+                              "description":  "MP4 video URL for showreel"
+                          },
+                          {
+                              "key":  "showreel_poster_url",
+                              "value":  "/media/nexova-logo.jpg",
+                              "group":  "showreel",
+                              "description":  "Poster image URL for showreel"
+                          },
+                          {
+                              "key":  "contact_headline_1",
+                              "value":  "Ready to Launch",
+                              "group":  "contact",
+                              "description":  "Contact CTA thin line"
+                          },
+                          {
+                              "key":  "contact_headline_2",
+                              "value":  "SOMETHING NOVA?",
+                              "group":  "contact",
+                              "description":  "Contact CTA heavy gradient line"
+                          },
+                          {
+                              "key":  "contact_subtitle",
+                              "value":  "Tell us about your vision â€” whether it is a launch film, a flagship website, or a custom SaaS platform. We respond within 24 hours.",
+                              "group":  "contact",
+                              "description":  "Contact CTA subtitle"
+                          },
+                          {
+                              "key":  "seo_title",
+                              "value":  "Nexova â€” Creative Digital Agency | Motion, Web \u0026 SaaS Studio",
+                              "group":  "seo",
+                              "description":  "Page meta title"
+                          },
+                          {
+                              "key":  "seo_description",
+                              "value":  "Nexova is a creative digital agency in Bangladesh serving local and international clients with motion graphics, website design \u0026 development, SaaS products, and digital branding.",
+                              "group":  "seo",
+                              "description":  "Page meta description"
+                          }
+                      ],
+    "services":  [
+                     {
+                         "id":  "srv-motion",
+                         "order":  "1",
+                         "title":  "Motion Graphics \u0026 Promo Videos",
+                         "tagline":  "Stories that move at 60fps.",
+                         "description":  "High-impact visual storytelling designed to capture attention across launches, ads, and social feeds.",
+                         "deliverables":  "Commercial Ads \u0026 Launch Films|Social Reels \u0026 Product Promos|2D/3D Explainer Videos|Logo \u0026 Brand Animations",
+                         "badge":  "01 Â· MOTION",
+                         "active":  "true"
+                     },
+                     {
+                         "id":  "srv-web",
+                         "order":  "2",
+                         "title":  "Website Design \u0026 Development",
+                         "tagline":  "Engineered for beauty and conversion.",
+                         "description":  "Bespoke, ultra-fast websites built with modern architecture, fluid interactions, and clear conversion paths.",
+                         "deliverables":  "Flagship Business Websites|High-Converting Landing Pages|E-Commerce Storefronts|Interactive 3D \u0026 Motion Experiences",
+                         "badge":  "02 Â· WEB",
+                         "active":  "true"
+                     },
+                     {
+                         "id":  "srv-saas",
+                         "order":  "3",
+                         "title":  "SaaS / Software Products",
+                         "tagline":  "Scalable systems built to last.",
+                         "description":  "End-to-end product design and full-stack engineering for web applications, internal tools, and dashboards.",
+                         "deliverables":  "Custom Web Applications|Admin \u0026 Analytics Dashboards|Management \u0026 ERP Systems|API Integrations \u0026 Cloud Architecture",
+                         "badge":  "03 Â· SAAS",
+                         "active":  "true"
+                     },
+                     {
+                         "id":  "srv-digital",
+                         "order":  "4",
+                         "title":  "Digital Services",
+                         "tagline":  "Cohesive brand presence everywhere.",
+                         "description":  "Complete visual identity systems and ongoing creative direction that keep your brand unmistakable.",
+                         "deliverables":  "Brand Identity \u0026 Visual Systems|Social Media Creative Kits|Pitch Decks \u0026 Marketing Collateral|Ongoing Digital Consulting",
+                         "badge":  "04 Â· DIGITAL",
+                         "active":  "true"
+                     }
+                 ],
+    "projects":  [
+                     {
+                         "id":  "proj-1",
+                         "order":  "1",
+                         "title":  "Placeholder â€” Product Launch Film",
+                         "category":  "Motion Video",
+                         "summary":  "Replace this slot in the Admin Panel with your real commercial promo video, reel, or 3D product animation.",
+                         "thumbnail_url":  "/media/project-motion.svg",
+                         "video_url":  "",
+                         "live_url":  "",
+                         "tags":  "Motion Graphics|3D Promo|Sound Design",
+                         "is_placeholder":  "true",
+                         "featured":  "true",
+                         "active":  "true"
+                     },
+                     {
+                         "id":  "proj-2",
+                         "order":  "2",
+                         "title":  "Placeholder â€” Flagship Studio Website",
+                         "category":  "Website",
+                         "summary":  "Replace this slot in the Admin Panel with your real client website, landing page, or e-commerce build.",
+                         "thumbnail_url":  "/media/project-web.svg",
+                         "video_url":  "",
+                         "live_url":  "",
+                         "tags":  "UI/UX Design|Next.js|Interactive Web",
+                         "is_placeholder":  "true",
+                         "featured":  "true",
+                         "active":  "true"
+                     },
+                     {
+                         "id":  "proj-3",
+                         "order":  "3",
+                         "title":  "Placeholder â€” Operations \u0026 Analytics SaaS",
+                         "category":  "SaaS",
+                         "summary":  "Replace this slot in the Admin Panel with your real web application, dashboard, or management system.",
+                         "thumbnail_url":  "/media/project-saas.svg",
+                         "video_url":  "",
+                         "live_url":  "",
+                         "tags":  "Product Design|Full-Stack|Dashboard",
+                         "is_placeholder":  "true",
+                         "featured":  "true",
+                         "active":  "true"
+                     },
+                     {
+                         "id":  "proj-4",
+                         "order":  "4",
+                         "title":  "Placeholder â€” Brand \u0026 Social Identity System",
+                         "category":  "Digital",
+                         "summary":  "Replace this slot in the Admin Panel with your real branding, identity guidelines, or social creative campaign.",
+                         "thumbnail_url":  "/media/project-digital.svg",
+                         "video_url":  "",
+                         "live_url":  "",
+                         "tags":  "Brand System|Social Creatives|Art Direction",
+                         "is_placeholder":  "true",
+                         "featured":  "true",
+                         "active":  "true"
+                     }
+                 ],
+    "process_steps":  [
+                          {
+                              "id":  "proc-1",
+                              "order":  "1",
+                              "step_number":  "01",
+                              "title":  "Discover",
+                              "description":  "We map your business goals, audience, competitors, and conversion priorities before drawing a single frame.",
+                              "deliverable_note":  "Creative Brief \u0026 Strategy Roadmap"
+                          },
+                          {
+                              "id":  "proc-2",
+                              "order":  "2",
+                              "step_number":  "02",
+                              "title":  "Design",
+                              "description":  "Art direction, typography, wireframes, storyboards, and interactive prototypes crafted with luminous precision.",
+                              "deliverable_note":  "Design System \u0026 Interactive Prototype"
+                          },
+                          {
+                              "id":  "proc-3",
+                              "order":  "3",
+                              "step_number":  "03",
+                              "title":  "Build \u0026 Animate",
+                              "description":  "Production-grade engineering, WebGL/motion choreography, and frame-accurate video rendering built for speed.",
+                              "deliverable_note":  "Staging Build \u0026 Motion Master"
+                          },
+                          {
+                              "id":  "proc-4",
+                              "order":  "4",
+                              "step_number":  "04",
+                              "title":  "Launch",
+                              "description":  "Rigorous QA across desktop and mobile, SEO/performance tuning, deployment, and post-launch handover.",
+                              "deliverable_note":  "Live Deployment \u0026 Asset Kit"
+                          }
+                      ],
+    "why_nexova":  [
+                       {
+                           "id":  "why-1",
+                           "order":  "1",
+                           "title":  "Studio Craft, Product Engineering",
+                           "description":  "We combine art-director visual polish with clean, scalable software engineering â€” never generic templates.",
+                           "icon":  "Sparkles",
+                           "span":  "wide",
+                           "accent_label":  "DESIGN + CODE"
+                       },
+                       {
+                           "id":  "why-2",
+                           "order":  "2",
+                           "title":  "Motion-First Storytelling",
+                           "description":  "Every frame, transition, and reel is choreographed to guide attention and elevate perceived brand value.",
+                           "icon":  "Film",
+                           "span":  "normal",
+                           "accent_label":  "60FPS CRAFT"
+                       },
+                       {
+                           "id":  "why-3",
+                           "order":  "3",
+                           "title":  "Global Standards, Local Agility",
+                           "description":  "Based in Bangladesh and collaborating smoothly across time zones for local and international founders.",
+                           "icon":  "Globe",
+                           "span":  "normal",
+                           "accent_label":  "WORLDWIDE"
+                       },
+                       {
+                           "id":  "why-4",
+                           "order":  "4",
+                           "title":  "Built for Speed \u0026 Conversion",
+                           "description":  "Lightweight architecture, WCAG AA accessibility, and SEO-ready foundations engineered from day one.",
+                           "icon":  "Zap",
+                           "span":  "normal",
+                           "accent_label":  "PERFORMANCE"
+                       },
+                       {
+                           "id":  "why-5",
+                           "order":  "5",
+                           "title":  "Direct Senior Collaboration",
+                           "description":  "Work directly with the creative and technical leads building your project â€” clear milestones, zero agency bloat.",
+                           "icon":  "ShieldCheck",
+                           "span":  "wide",
+                           "accent_label":  "TRANSPARENT"
+                       }
+                   ],
+    "packages":  [
+                     {
+                         "cta_label":  "Order Video — ৳999",
+                         "id":  "pkg-1",
+                         "subtitle":  "Complete all-in-one promo video for ads, reels, and product launches.",
+                         "features":  "Maximum Length Up to 1 Min 30 Sec|Professional Script Writing Included|Studio-Quality Voiceover Included|Custom Motion Graphics \u0026 Visual Effects|Sound Design \u0026 Ready-to-Post HD Export",
+                         "order":  "1",
+                         "highlighted":  "true",
+                         "name":  "Motion Graphics Video",
+                         "price_placeholder":  "৳999",
+                         "active":  "true",
+                         "billing_note":  "Per video · Max length 1 min 30 sec"
+                     },
+                     {
+                         "cta_label":  "Start Website Project",
+                         "id":  "pkg-2",
+                         "subtitle":  "High-converting business \u0026 e-commerce websites built with modern tech.",
+                         "features":  "Built with Next.js, React \u0026 Node.js Modern Stack|Complete Database, Admin Panel \u0026 Inventory/Orders|Custom UI/UX Design \u0026 Mobile-First Experience|Fast Loading Speed \u0026 Technical SEO Ready|Deployment, Domain Setup \u0026 Launch Support",
+                         "order":  "2",
+                         "highlighted":  "false",
+                         "name":  "Custom \u0026 E-Commerce Website",
+                         "price_placeholder":  "৳20,000",
+                         "active":  "true",
+                         "billing_note":  "Starting price · Next.js, Node.js \u0026 Full Database"
+                     },
+                     {
+                         "cta_label":  "Discuss Your SaaS",
+                         "id":  "pkg-3",
+                         "subtitle":  "Scalable SaaS platforms, dashboards, and custom web applications.",
+                         "features":  "Top-Notch Next.js, Node.js \u0026 Cloud Architecture|Custom Database Design \u0026 Secure Authentication|Role-Based Admin Panel \u0026 Analytics Dashboard|Third-Party APIs \u0026 Custom Feature Modules|Full QA, Production Deployment \u0026 Handover",
+                         "order":  "3",
+                         "highlighted":  "false",
+                         "name":  "SaaS \u0026 Custom Product",
+                         "price_placeholder":  "৳30,000+",
+                         "active":  "true",
+                         "billing_note":  "Starting from ৳30,000 · Depends on custom features"
+                     }
+                 ],
+    "testimonials":  [
+                         {
+                             "id":  "test-1",
+                             "order":  "1",
+                             "quote":  "[Placeholder Testimonial Slot 01 â€” Replace this text with a verified client quote via the Admin Panel or Google Sheets.]",
+                             "author_name":  "Client Name",
+                             "author_role":  "Role / Title",
+                             "company":  "Company Name",
+                             "is_placeholder":  "true",
+                             "active":  "true"
+                         },
+                         {
+                             "id":  "test-2",
+                             "order":  "2",
+                             "quote":  "[Placeholder Testimonial Slot 02 â€” Add your client feedback on motion graphics, web design, or SaaS delivery here.]",
+                             "author_name":  "Client Name",
+                             "author_role":  "Role / Title",
+                             "company":  "Company Name",
+                             "is_placeholder":  "true",
+                             "active":  "true"
+                         },
+                         {
+                             "id":  "test-3",
+                             "order":  "3",
+                             "quote":  "[Placeholder Testimonial Slot 03 â€” Publish real client testimonials anytime; toggle visibility directly from /admin.]",
+                             "author_name":  "Client Name",
+                             "author_role":  "Role / Title",
+                             "company":  "Company Name",
+                             "is_placeholder":  "true",
+                             "active":  "true"
+                         }
+                     ],
+    "inquiries":  [
+
+                  ]
 }
