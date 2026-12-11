@@ -37,17 +37,17 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
         {/* Left side leaves open stage for the orbiting 3D Service Panels on desktop */}
         <div className="lg:col-span-5 flex flex-col justify-between">
           <div data-reveal-heading>
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
-              WHAT WE DO
+            <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
+              আমরা যা করি
             </p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold leading-[0.98] tracking-[-0.02em] text-[var(--color-text-main)] mb-4">
-              <span className="font-sans font-normal block text-2xl md:text-3xl mb-1">
-                Four Disciplines,
+            <h2 className="font-display text-4xl md:text-5xl font-bold leading-[1.16] text-[var(--color-text-main)] mb-4">
+              <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
+                চারটি এক্সপার্ট সার্ভিস,
               </span>
-              <span className="text-gradient-nova">ONE NOVA STUDIO</span>
+              <span className="text-gradient-nova inline-block py-1">একটি নেক্সোভা স্টুডিও</span>
             </h2>
-            <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-md leading-relaxed">
-              Scroll or select a discipline to rotate the studio orbit and inspect deliverables.
+            <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-md leading-[1.75]">
+              যেকোনো একটি সার্ভিস সিলেক্ট করে বিস্তারিত ডেলিভারেবলস দেখুন।
             </p>
           </div>
 
@@ -88,8 +88,8 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
                 className="w-full h-full object-cover opacity-90"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-[#1A1033]/55 via-transparent to-transparent flex items-end p-3.5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/95">
-                  Nexova In Motion · 60fps Craft
+                <span className="text-xs font-bold text-white/95">
+                  নেক্সোভা ইন মোশন · ৬০ এফপিএস ক্রাফট
                 </span>
               </div>
             </div>
@@ -144,13 +144,13 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
 
             <div className="flex items-center justify-between pt-5 border-t border-[var(--color-glass-border)]">
               <span className="text-xs text-[var(--color-text-muted)]">
-                Editable anytime from Google Sheets CMS
+                অ্যাডমিন প্যানেল থেকে যেকোনো সময় পরিবর্তনযোগ্য
               </span>
               <a
                 href="#contact"
                 className="text-sm font-semibold text-[var(--color-violet-hero)] hover:text-[var(--color-violet-deep)] inline-flex items-center gap-1.5"
               >
-                Inquire about this <ArrowUpRight className="w-4 h-4" />
+                এটি নিয়ে কথা বলুন <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>
           </div>

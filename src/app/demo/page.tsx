@@ -5,9 +5,9 @@ import DemoShowcase from '@/components/demo/DemoShowcase';
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: 'Demo Showreel — Nexova Hub | Motion Graphics & Promo Video Vault',
+  title: 'ডেমো শোরিল — নেক্সোভা হাব | ৯৯+ মোশন গ্রাফিক্স ও প্রোমো ভিডিও ভল্ট',
   description:
-    'Watch Nexova Hub motion graphics demos, product commercials, academy promos, resort reels, and interior design videos directly in full quality.',
+    'নেক্সোভা হাবের আসল মোশন গ্রাফিক্স ডেমো, প্রোডাক্ট কমার্শিয়াল, সাস প্রোমো, একাডেমি অ্যাড, ট্রাভেল ও ইন্টেরিয়র ডিজাইন ভিডিও সরাসরি দেখুন।',
 };
 
 export default async function DemoPage() {

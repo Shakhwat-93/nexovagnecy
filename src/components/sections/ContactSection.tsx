@@ -11,19 +11,19 @@ interface ContactSectionProps {
 }
 
 const SERVICE_OPTIONS = [
-  'Motion Graphics & Promo Videos',
-  'Website Design & Development',
-  'SaaS / Software Products',
-  'Digital Services & Branding',
-  'Multiple Services',
+  'মোশন গ্রাফিক্স ও প্রোমো ভিডিও (৳৯৯৯)',
+  'কাস্টম ও ই-কমার্স ওয়েবসাইট (৳২০,০০০)',
+  'সাস ও কাস্টম সফটওয়্যার (৳৩০,০০০+)',
+  'ডিজিটাল ও ব্র্যান্ডিং সার্ভিস',
+  'একাধিক সার্ভিস',
 ];
 
 const BUDGET_OPTIONS = [
-  'Under $500 / Starter',
-  '$500 – $1,500',
-  '$1,500 – $5,000',
-  '$5,000+ / Custom SaaS',
-  'Not sure yet — let’s discuss',
+  '৳৯৯৯ — ১টি প্রোমো ভিডিও',
+  '৳৫,০০০ – ৳১৫,০০০ (মাল্টি-ভিডিও / ব্র্যান্ডিং)',
+  '৳২০,০০০ – ৳৩০,০০০ (ওয়েবসাইট / ই-কমার্স)',
+  '৳৩০,০০০+ (সাস / কাস্টম সফটওয়্যার)',
+  'আলোচনা করে ঠিক করবো',
 ];
 
 export default function ContactSection({ settings }: ContactSectionProps) {
@@ -41,15 +41,15 @@ export default function ContactSection({ settings }: ContactSectionProps) {
     setError('');
 
     if (name.trim().length < 2) {
-      setError('Please enter your name.');
+      setError('অনুগ্রহ করে আপনার নাম লিখুন।');
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
-      setError('Please enter a valid email address.');
+      setError('অনুগ্রহ করে একটি সঠিক ইমেইল দিন।');
       return;
     }
     if (message.trim().length < 10) {
-      setError('Please share at least a brief sentence about your project (10+ characters).');
+      setError('অনুগ্রহ করে আপনার প্রজেক্ট সম্পর্কে অন্তত এক লাইন লিখুন।');
       return;
     }
 
@@ -62,7 +62,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
       });
       const json = await res.json();
       if (!res.ok) {
-        setError(json.error || 'Could not send message. Please try WhatsApp or Email directly.');
+        setError(json.error || 'মেসেজ পাঠানো যায়নি। অনুগ্রহ করে সরাসরি হোয়াটসঅ্যাপে যোগাযোগ করুন।');
         return;
       }
       setSubmitted(true);
@@ -70,7 +70,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
       setEmail('');
       setMessage('');
     } catch {
-      setError('Network error — please reach out directly via WhatsApp or Email.');
+      setError('নেটওয়ার্ক সমস্যা — অনুগ্রহ করে সরাসরি হোয়াটসঅ্যাপ বা ইমেইলে যোগাযোগ করুন।');
     } finally {
       setSubmitting(false);
     }
@@ -107,21 +107,21 @@ export default function ContactSection({ settings }: ContactSectionProps) {
       <div className="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         {/* Left CTA Column */}
         <div className="lg:col-span-5" data-reveal-heading>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-4">
-            START A PROJECT
+          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-4">
+            প্রজেক্ট শুরু করুন
           </p>
           <CornerFrame className="mb-6">
-            <h2 className="font-display text-4xl md:text-5xl font-bold leading-[0.96] tracking-[-0.025em] text-[var(--color-text-main)]">
-              <span className="font-sans font-normal block text-2xl md:text-3xl mb-1">
-                {settings.contact_headline_1 || 'Ready to Launch'}
+            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.18] text-[var(--color-text-main)]">
+              <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
+                {settings.contact_headline_1 || 'আপনার ব্র্যান্ডকে'}
               </span>
-              <span className="text-gradient-nova">
-                {settings.contact_headline_2 || 'SOMETHING NOVA?'}
+              <span className="text-gradient-nova inline-block py-1">
+                {settings.contact_headline_2 || 'নেক্সট লেভেলে নিতে চান?'}
               </span>
             </h2>
           </CornerFrame>
 
-          <p className="text-sm md:text-base text-[var(--color-text-muted)] leading-relaxed mb-8">
+          <p className="text-sm md:text-base text-[var(--color-text-muted)] leading-[1.75] mb-8">
             {settings.contact_subtitle}
           </p>
 
@@ -142,13 +142,13 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                   <MessageCircle className="w-5 h-5" />
                 </span>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]">
-                    WhatsApp Direct
+                  <p className="text-xs font-semibold text-[var(--color-text-muted)]">
+                    সরাসরি হোয়াটসঅ্যাপ
                   </p>
                   <p className="text-sm font-bold text-[var(--color-text-main)]">{whatsappDisplay}</p>
                 </div>
               </div>
-              <span className="text-xs font-semibold text-[var(--color-violet-hero)]">Chat →</span>
+              <span className="text-xs font-semibold text-[var(--color-violet-hero)]">চ্যাট করুন →</span>
             </a>
 
             <a
@@ -160,13 +160,13 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                   <Mail className="w-5 h-5" />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]">
-                    Email Studio
+                  <p className="text-xs font-semibold text-[var(--color-text-muted)]">
+                    ইমেইল স্টুডিও
                   </p>
                   <p className="text-sm font-bold text-[var(--color-text-main)] truncate">{emailAddr}</p>
                 </div>
               </div>
-              <span className="text-xs font-semibold text-[var(--color-violet-hero)] shrink-0">Send →</span>
+              <span className="text-xs font-semibold text-[var(--color-violet-hero)] shrink-0">পাঠান →</span>
             </a>
 
             <a
@@ -180,13 +180,13 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                   <Send className="w-5 h-5" />
                 </span>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]">
-                    Facebook Messenger
+                  <p className="text-xs font-semibold text-[var(--color-text-muted)]">
+                    ফেসবুক মেসেঞ্জার
                   </p>
                   <p className="text-sm font-bold text-[var(--color-text-main)]">{messengerLabel}</p>
                 </div>
               </div>
-              <span className="text-xs font-semibold text-[var(--color-violet-hero)]">Message →</span>
+              <span className="text-xs font-semibold text-[var(--color-violet-hero)]">মেসেজ →</span>
             </a>
           </div>
         </div>
@@ -203,17 +203,17 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                   <CheckCircle2 className="w-7 h-7" />
                 </div>
                 <h3 className="font-display text-2xl md:text-3xl font-bold text-[var(--color-text-main)]">
-                  Inquiry Received
+                  আপনার মেসেজ পেয়েছি!
                 </h3>
-                <p className="text-sm text-[var(--color-text-muted)] max-w-md mx-auto">
-                  Thank you! Your project brief has been saved to Nexova&apos;s studio sheet. We&apos;ll get back to you shortly — or ping us directly on WhatsApp for a faster reply.
+                <p className="text-sm text-[var(--color-text-muted)] max-w-md mx-auto leading-[1.7]">
+                  ধন্যবাদ! আপনার প্রজেক্টের তথ্য আমাদের স্টুডিওতে সংরক্ষিত হয়েছে। আমরা খুব দ্রুত যোগাযোগ করবো — অথবা আরও দ্রুত রিপ্লাই পেতে সরাসরি হোয়াটসঅ্যাপে নক দিন।
                 </p>
                 <div className="pt-2 flex flex-wrap justify-center gap-3">
                   <MagneticButton onClick={() => setSubmitted(false)} variant="glass">
-                    Send Another Brief
+                    আরেকটি মেসেজ পাঠান
                   </MagneticButton>
                   <MagneticButton href={whatsappUrl} target="_blank" rel="noopener noreferrer" variant="primary">
-                    Open WhatsApp
+                    হোয়াটসঅ্যাপে চ্যাট করুন
                   </MagneticButton>
                 </div>
               </div>
@@ -221,8 +221,8 @@ export default function ContactSection({ settings }: ContactSectionProps) {
               <form onSubmit={handleSubmit} className="space-y-5" noValidate>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="contact-name" className="block text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)] mb-2">
-                      Your Name *
+                    <label htmlFor="contact-name" className="block text-xs font-semibold text-[var(--color-text-muted)] mb-2">
+                      আপনার নাম *
                     </label>
                     <input
                       id="contact-name"
@@ -230,13 +230,13 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                       required
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      placeholder="Your full name"
+                      placeholder="আপনার পূর্ণ নাম লিখুন"
                       className="w-full rounded-xl bg-white/85 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)]"
                     />
                   </div>
                   <div>
-                    <label htmlFor="contact-email" className="block text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)] mb-2">
-                      Email Address *
+                    <label htmlFor="contact-email" className="block text-xs font-semibold text-[var(--color-text-muted)] mb-2">
+                      ইমেইল ঠিকানা *
                     </label>
                     <input
                       id="contact-email"
@@ -252,8 +252,8 @@ export default function ContactSection({ settings }: ContactSectionProps) {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="contact-service" className="block text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)] mb-2">
-                      Service Needed
+                    <label htmlFor="contact-service" className="block text-xs font-semibold text-[var(--color-text-muted)] mb-2">
+                      কোন সার্ভিস প্রয়োজন?
                     </label>
                     <select
                       id="contact-service"
@@ -270,8 +270,8 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                   </div>
 
                   <div>
-                    <label htmlFor="contact-budget" className="block text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)] mb-2">
-                      Estimated Budget
+                    <label htmlFor="contact-budget" className="block text-xs font-semibold text-[var(--color-text-muted)] mb-2">
+                      আনুমানিক বাজেট
                     </label>
                     <select
                       id="contact-budget"
@@ -289,8 +289,8 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-message" className="block text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)] mb-2">
-                    Project Details *
+                  <label htmlFor="contact-message" className="block text-xs font-semibold text-[var(--color-text-muted)] mb-2">
+                    প্রজেক্টের বিস্তারিত *
                   </label>
                   <textarea
                     id="contact-message"
@@ -298,7 +298,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                     required
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    placeholder="Share your goals, timeline, or references…"
+                    placeholder="আপনার প্রজেক্টের আইডিয়া, টাইমলাইন বা রেফারেন্স এখানে লিখুন…"
                     className="w-full rounded-xl bg-white/85 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)]"
                   />
                 </div>
@@ -315,7 +315,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                   disabled={submitting}
                   className="w-full py-4 text-sm md:text-base"
                 >
-                  {submitting ? 'Sending Brief…' : 'Send Project Brief'}
+                  {submitting ? 'পাঠানো হচ্ছে…' : 'প্রজেক্ট ব্রিফ পাঠান'}
                   <Send className="w-4 h-4" />
                 </MagneticButton>
               </form>

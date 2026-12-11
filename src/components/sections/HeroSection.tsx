@@ -39,9 +39,9 @@ export default function HeroSection({ settings }: HeroSectionProps) {
     return () => scope.revert();
   }, [reducedMotion]);
 
-  const line1Words = (settings.hero_line_1 || 'We Craft Digital').split(' ');
-  const line2Words = (settings.hero_line_2 || 'EXPERIENCES').split(' ');
-  const line3Words = (settings.hero_line_3 || 'That Go Nova.').split(' ');
+  const line1Words = (settings.hero_line_1 || 'আমরা তৈরি করি আধুনিক').split(' ');
+  const line2Words = (settings.hero_line_2 || 'ডিজিটাল অভিজ্ঞতা').split(' ');
+  const line3Words = (settings.hero_line_3 || 'যা ব্র্যান্ডকে বদলে দেয়।').split(' ');
 
   return (
     <section
@@ -61,36 +61,36 @@ export default function HeroSection({ settings }: HeroSectionProps) {
               className="w-2 h-2 rounded-full"
               style={{ background: 'var(--gradient-signature)' }}
             />
-            <span className="text-[11px] md:text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-violet-deep)]">
-              {settings.hero_eyebrow || 'CREATIVE DIGITAL STUDIO · BANGLADESH & WORLDWIDE'}
+            <span className="text-xs font-semibold tracking-[0.06em] text-[var(--color-violet-deep)]">
+              {settings.hero_eyebrow || 'ক্রিয়েটিভ ডিজিটাল স্টুডিও · বাংলাদেশ ও বিশ্বব্যাপী'}
             </span>
           </div>
 
-          {/* Contrast Headline inside Design-Tool Corner Frame */}
+          {/* Contrast Headline inside Design-Tool Corner Frame (Bengali matra-safe line heights) */}
           <CornerFrame className="mb-7 max-w-full">
-            <h1 className="font-display tracking-[-0.03em] leading-[0.94]">
+            <h1 className="font-display tracking-[-0.01em] leading-[1.18]">
               {/* Thin / Regular Contrast Line */}
-              <span className="block font-sans font-normal text-[clamp(1.75rem,3.6vw,3.1rem)] text-[var(--color-text-main)] mb-1.5">
+              <span className="block font-sans font-medium text-[clamp(1.65rem,3.4vw,2.75rem)] text-[var(--color-text-main)] mb-1">
                 {line1Words.map((w, i) => (
-                  <span key={`l1-${i}`} className="inline-block overflow-hidden align-bottom mr-[0.26em]">
+                  <span key={`l1-${i}`} className="inline-block overflow-hidden align-bottom mr-[0.22em] py-0.5">
                     <span className="hero-word inline-block">{w}</span>
                   </span>
                 ))}
               </span>
 
-              {/* Heavy Signature Gradient Keyword — gradient applied directly to each word span */}
-              <span className="block font-display font-bold text-[clamp(2.05rem,7.8vw,6.4rem)] py-0.5">
+              {/* Heavy Signature Gradient Keyword — matra-safe padding */}
+              <span className="block font-display font-extrabold text-[clamp(2.35rem,6.6vw,5.4rem)] leading-[1.16] py-1">
                 {line2Words.map((w, i) => (
-                  <span key={`l2-${i}`} className="inline-block overflow-hidden align-bottom mr-[0.2em]">
+                  <span key={`l2-${i}`} className="inline-block overflow-hidden align-bottom mr-[0.18em] py-1">
                     <span className="hero-word inline-block text-gradient-nova">{w}</span>
                   </span>
                 ))}
               </span>
 
               {/* Closing Line */}
-              <span className="block font-display font-semibold text-[clamp(1.9rem,4.6vw,3.9rem)] text-[var(--color-text-main)] mt-1">
+              <span className="block font-display font-bold text-[clamp(1.75rem,3.8vw,3.2rem)] text-[var(--color-text-main)] mt-1">
                 {line3Words.map((w, i) => (
-                  <span key={`l3-${i}`} className="inline-block overflow-hidden align-bottom mr-[0.22em]">
+                  <span key={`l3-${i}`} className="inline-block overflow-hidden align-bottom mr-[0.2em] py-0.5">
                     <span className="hero-word inline-block">{w}</span>
                   </span>
                 ))}
@@ -99,30 +99,30 @@ export default function HeroSection({ settings }: HeroSectionProps) {
           </CornerFrame>
 
           {/* Subtitle */}
-          <p className="hero-fade text-base md:text-lg text-[var(--color-text-muted)] max-w-xl leading-relaxed mb-9">
+          <p className="hero-fade text-base md:text-lg text-[var(--color-text-muted)] max-w-xl leading-[1.75] mb-9">
             {settings.hero_subtitle}
           </p>
 
           {/* Magnetic CTAs */}
           <div className="hero-fade flex flex-wrap items-center gap-4">
             <MagneticButton href="#contact" variant="primary" className="text-sm md:text-base px-8 py-4">
-              {settings.hero_cta_primary || 'Start a Project'}
+              {settings.hero_cta_primary || 'প্রজেক্ট শুরু করুন'}
               <ArrowUpRight className="w-4 h-4" />
             </MagneticButton>
 
-            <MagneticButton href="#work" variant="glass" className="text-sm md:text-base px-8 py-4">
+            <MagneticButton href="/demo" variant="glass" className="text-sm md:text-base px-8 py-4">
               <Play className="w-4 h-4 text-[var(--color-violet-hero)]" />
-              {settings.hero_cta_secondary || 'View Work'}
+              {settings.hero_cta_secondary || 'আমাদের কাজ দেখুন'}
             </MagneticButton>
           </div>
 
           {/* Studio Tagline & Capabilities Strip */}
-          <div className="hero-fade mt-12 pt-7 border-t border-[var(--color-glass-border)] flex flex-wrap items-center gap-x-8 gap-y-3 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-text-muted)]">
-            <span className="text-[var(--color-violet-deep)]">{settings.tagline || 'Where ideas go nova.'}</span>
-            <span>Motion Graphics</span>
-            <span>Web Design</span>
-            <span>SaaS Products</span>
-            <span>Digital Branding</span>
+          <div className="hero-fade mt-12 pt-7 border-t border-[var(--color-glass-border)] flex flex-wrap items-center gap-x-7 gap-y-2.5 text-xs md:text-sm font-semibold text-[var(--color-text-muted)]">
+            <span className="text-[var(--color-violet-deep)]">{settings.tagline || 'যেখানে প্রতিটি আইডিয়া পায় নতুন গতি।'}</span>
+            <span>মোশন গ্রাফিক্স</span>
+            <span>ওয়েব ডিজাইন</span>
+            <span>সাস প্রোডাক্ট</span>
+            <span>ডিজিটাল ব্র্যান্ডিং</span>
           </div>
         </div>
 
@@ -133,7 +133,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
             href="#services"
             className="hero-fade hidden lg:inline-flex glass-panel rounded-full px-4 py-2.5 text-xs font-semibold text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)] items-center gap-2 transition-colors"
           >
-            <span>Scroll to explore</span>
+            <span>নিচে স্ক্রল করুন</span>
             <ArrowDown className="w-3.5 h-3.5 text-[var(--color-violet-hero)]" />
           </a>
         </div>

@@ -21,15 +21,15 @@ export default function TestimonialsSection({ testimonials }: TestimonialsSectio
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12" data-reveal-heading>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
-              CLIENT VOICES
+            <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
+              ক্লায়েন্টদের মতামত
             </p>
-            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.02] text-[var(--color-text-main)]">
-              Testimonials
+            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.18] text-[var(--color-text-main)]">
+              টেস্টিমোনিয়াল
             </h2>
           </div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]">
-            Placeholder slots — replace with verified client quotes in /admin
+          <p className="text-xs font-semibold text-[var(--color-text-muted)]">
+            অ্যাডমিন প্যানেল (/admin) থেকে আসল ক্লায়েন্ট রিভিউ যোগ করুন
           </p>
         </div>
 
@@ -48,8 +48,8 @@ export default function TestimonialsSection({ testimonials }: TestimonialsSectio
                       <Quote className="w-7 h-7 text-[var(--color-violet-hero)] opacity-70" />
                     </div>
                     {isPlaceholder ? (
-                      <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[var(--color-surface)] text-[var(--color-violet-deep)]">
-                        Placeholder Slot
+                      <span className="text-[10px] font-bold px-2.5 py-1 rounded-full bg-[var(--color-surface)] text-[var(--color-violet-deep)]">
+                        রিভিউ স্লট
                       </span>
                     ) : null}
                   </div>

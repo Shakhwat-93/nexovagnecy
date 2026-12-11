@@ -33,11 +33,11 @@ export function getDriveThumbnailUrl(driveId: string): string {
 export const DEMO_SECTIONS: DemoSection[] = [
   {
     id: 'featured-showreels',
-    shortLabel: 'Featured',
+    shortLabel: 'ফিচার্ড',
     folderName: 'demo (Featured)',
-    title: 'Featured Showreels & Flagship Promos',
-    subtitle: 'Studio showreels, commercial ads, OTT promos, web/SMM promos, and multi-industry highlights.',
-    badge: '01 · FEATURED',
+    title: 'ফিচার্ড শোরিল ও ফ্ল্যাগশিপ প্রোমো',
+    subtitle: 'স্টুডিও শোরিল, কমার্শিয়াল অ্যাড, ওটিটি প্রোমো এবং বিভিন্ন ইন্ডাস্ট্রির সেরা হাইলাইটস।',
+    badge: '০১ · ফিচার্ড',
     driveFolderId: '1wSJG0YIvW9NVaNYN8li9c0CXbcJJEhom',
     videos: [
       { id: 'feat-1', driveId: '1ohSqoBVOcf3lX6q3r-DPg-zwxjk0DK79', title: 'Nexova Official Showreel', fileName: 'Nexova_Showreel_1x1.mp4', aspect: '1:1', sizeMb: '35 MB' },
@@ -73,11 +73,11 @@ export const DEMO_SECTIONS: DemoSection[] = [
   },
   {
     id: 'saas',
-    shortLabel: 'SaaS',
+    shortLabel: 'সাস ও সফটওয়্যার',
     folderName: 'SAAS',
-    title: 'SaaS, Web Apps & Software Promos',
-    subtitle: 'Product explainers, UI showcase reels, ERP launches, and conversion ads for software platforms.',
-    badge: '02 · SAAS',
+    title: 'সাস, ওয়েব অ্যাপ ও সফটওয়্যার প্রোমো',
+    subtitle: 'সফটওয়্যার প্ল্যাটফর্মের জন্য প্রোডাক্ট এক্সপ্লেইনার, ইউআই শোরিল, ইআরপি ও কনভার্শন অ্যাড।',
+    badge: '০২ · সাস',
     driveFolderId: '1oHAwFuFn0pjCJlsGRJouApou7WEw93R5',
     videos: [
       { id: 'saas-1', driveId: '1vir_7EO8Tjw5sLxqWeeCvXtESiBMwh_T', title: 'Nexova ERP Promo Video', fileName: 'Nexova ERP - Pr11111omo Video.mp4', aspect: '16:9', sizeMb: '63 MB' },
@@ -116,11 +116,11 @@ export const DEMO_SECTIONS: DemoSection[] = [
   },
   {
     id: 'travel-agency',
-    shortLabel: 'Travel Agency',
+    shortLabel: 'ট্রাভেল এজেন্সি',
     folderName: 'travel agency work',
-    title: 'Travel Agency & Study Abroad',
-    subtitle: 'Tour packages, Saint Martin & beach reels, study-abroad campaigns, and property promos.',
-    badge: '03 · TRAVEL AGENCY',
+    title: 'ট্রাভেল এজেন্সি ও স্টাডি অ্যাব্রড',
+    subtitle: 'ট্যুর প্যাকেজ, সেন্ট মার্টিন ও বিচ রিলস, বিদেশে উচ্চশিক্ষা ও প্রপার্টি প্রোমো।',
+    badge: '০৩ · ট্রাভেল এজেন্সি',
     driveFolderId: '1P9PdELGad5m2m6akzDWG34IQz3vTvB4U',
     videos: [
       { id: 'trav-1', driveId: '1gfWwiUONpjgQhx8hA3CL1OB53jyHgbqv', title: 'Aronnok Saint Martin Promo', fileName: 'Aronnok_SaintMartin_Promo_1x1.mp4', aspect: '1:1', sizeMb: '28 MB' },
@@ -135,11 +135,11 @@ export const DEMO_SECTIONS: DemoSection[] = [
   },
   {
     id: 'product',
-    shortLabel: 'Product',
+    shortLabel: 'প্রোডাক্ট অ্যাড',
     folderName: 'Product',
-    title: 'Product & E-Commerce Ads',
-    subtitle: 'Conversion-focused product commercials, unboxing reels, logo intros, and brand promos.',
-    badge: '04 · PRODUCT',
+    title: 'প্রোডাক্ট ও ই-কমার্স কমার্শিয়াল',
+    subtitle: 'সেলস-ফোকাসড প্রোডাক্ট বিজ্ঞাপন, আনবক্সিং রিলস, লোগো ইন্ট্রো ও ব্র্যান্ড প্রোমো।',
+    badge: '০৪ · প্রোডাক্ট',
     driveFolderId: '1ScGRvXvJ7Vd9hqHIFfBbBoIRpu_k1W5O',
     videos: [
       { id: 'prod-1', driveId: '1Skllm_WkHj3-0Ud3K7dtz0Kmc0hXddNe', title: 'AMIL Store Commercial', fileName: 'AMIL_Store_Final_v2.mp4', aspect: '16:9', sizeMb: '32 MB' },
@@ -157,11 +157,11 @@ export const DEMO_SECTIONS: DemoSection[] = [
   },
   {
     id: 'academy',
-    shortLabel: 'Academy',
+    shortLabel: 'একাডেমি ও কোর্স',
     folderName: 'Academy',
-    title: 'Academy, EdTech & Course Promos',
-    subtitle: 'High-retention admission campaigns, IT course launches, and educational reels.',
-    badge: '05 · ACADEMY',
+    title: 'একাডেমি, এডটেক ও কোর্স প্রোমো',
+    subtitle: 'অ্যাডমিশন ক্যাম্পেইন, আইটি কোর্স লঞ্চ এবং হাই-রিটেনশন এডুকেশনাল রিলস।',
+    badge: '০৫ · একাডেমি',
     driveFolderId: '1MfX7rHKmx_iBWI70nUMw3ClAOOGqRryY',
     videos: [
       { id: 'acad-1', driveId: '1KzKERS13DkN7ObT5vmMIcKKF5De-Nwcj', title: 'GradScholars Campaign Film', fileName: 'gradscholars-video-nexova.mp4', aspect: '16:9', sizeMb: '75 MB' },
@@ -181,11 +181,11 @@ export const DEMO_SECTIONS: DemoSection[] = [
   },
   {
     id: 'beach',
-    shortLabel: 'Beach',
+    shortLabel: 'বিচ ও রিসোর্ট',
     folderName: 'beach',
-    title: 'Beach & Resort Reels',
-    subtitle: 'Atmospheric beach reels and island destination promos crafted for resorts and camps.',
-    badge: '06 · BEACH',
+    title: 'বিচ ও রিসোর্ট রিলস',
+    subtitle: 'রিসোর্ট, ক্যাম্প ও আইল্যান্ড ট্যুরের জন্য দৃষ্টিনন্দন ভিজ্যুয়াল রিলস।',
+    badge: '০৬ · বিচ',
     driveFolderId: '1wMIhMsu6hFxHfo93NMs93BThzU4J_RNn',
     videos: [
       { id: 'beach-1', driveId: '1wdBQQFikOzkrWMMycv18TH7LzrxtVZML', title: 'Bereinnya Saint Martin Reel v5', fileName: 'Bereinnya_SaintMartin_Reel_v5.mp4', aspect: '9:16', sizeMb: '26 MB' },
@@ -195,11 +195,11 @@ export const DEMO_SECTIONS: DemoSection[] = [
   },
   {
     id: 'interior-design',
-    shortLabel: 'Interior',
+    shortLabel: 'ইন্টেরিয়র',
     folderName: 'interior design',
-    title: 'Interior Design & Architecture',
-    subtitle: 'Luxury spatial promos showcasing architectural aesthetics and modern interiors.',
-    badge: '07 · INTERIOR DESIGN',
+    title: 'ইন্টেরিয়র ডিজাইন ও আর্কিটেকচার',
+    subtitle: 'আধুনিক ইন্টেরিয়র ও লাক্সারি আর্কিটেকচার প্রজেক্টের জন্য প্রিমিয়াম প্রোমো।',
+    badge: '০৭ · ইন্টেরিয়র',
     driveFolderId: '1-RCn9pNL2prMcmOsB_SdACJIbjyKfIFr',
     videos: [
       { id: 'int-1', driveId: '1uqf-N8m_QZgl1PKjwvainuS9vp4Yr5o8', title: 'Iconic Spaces Promo — Nexova Cut', fileName: 'Iconic_Spaces_Promo_Nexova.mp4', aspect: '16:9', sizeMb: '22 MB' },
@@ -208,11 +208,11 @@ export const DEMO_SECTIONS: DemoSection[] = [
   },
   {
     id: 'person',
-    shortLabel: 'Personal',
+    shortLabel: 'পার্সোনাল ব্র্যান্ড',
     folderName: 'person',
-    title: 'Personal Brand & Corporate',
-    subtitle: 'Executive spotlights, tech hubs, and founder-led brand stories.',
-    badge: '08 · PERSON & CORPORATE',
+    title: 'পার্সোনাল ব্র্যান্ড ও কর্পোরেট',
+    subtitle: 'এক্সিকিউটিভ স্পটলাইট, টেক হাব এবং ফাউন্ডার-লেড ব্র্যান্ড স্টোরি।',
+    badge: '০৮ · কর্পোরেট',
     driveFolderId: '1NwuDpX3B-D9biDJY2Qmo0EKOSDweeZg5',
     videos: [
       { id: 'per-1', driveId: '1Dtpoljq0RYyE287oxEt0Aoc4AbalWFmC', title: 'MicroITPark Brand Spotlight', fileName: 'MicroITPark_Nexova.mp4', aspect: '16:9', sizeMb: '26 MB' },

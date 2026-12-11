@@ -101,33 +101,33 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
           <div className="mb-10">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)] transition-colors mb-6"
+              className="inline-flex items-center gap-2 text-xs font-semibold text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)] transition-colors mb-6"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
-              Back to Home
+              হোমপেজে ফিরে যান
             </Link>
 
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
               <div>
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-panel mb-4">
                   <Film className="w-3.5 h-3.5 text-[var(--color-violet-hero)]" />
-                  <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[var(--color-violet-deep)]">
-                    NEXOVA HUB · {totalCount} LIVE DEMOS
+                  <span className="text-xs font-bold text-[var(--color-violet-deep)]">
+                    নেক্সোভা হাব · {totalCount}টি লাইভ ডেমো
                   </span>
                 </div>
 
                 <CornerFrame>
-                  <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-[0.95] tracking-[-0.03em]">
-                    <span className="font-sans font-normal block text-2xl sm:text-3xl mb-1 text-[var(--color-text-main)]">
-                      Watch Our Real
+                  <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.16]">
+                    <span className="font-sans font-medium block text-xl sm:text-2xl mb-1 text-[var(--color-text-main)]">
+                      আমাদের আসল কাজের
                     </span>
-                    <span className="text-gradient-nova">DEMO SHOWREEL</span>
+                    <span className="text-gradient-nova inline-block py-1">ডেমো শোরিল</span>
                   </h1>
                 </CornerFrame>
               </div>
 
-              <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-md leading-relaxed">
-                Explore every Nexova Hub motion graphics promo, reel, and commercial organized by category. Click any video to watch directly in full quality.
+              <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-md leading-[1.75]">
+                ক্যাটাগরি অনুযায়ী সাজানো নেক্সোভা হাবের প্রতিটি মোশন গ্রাফিক্স প্রোমো, রিলস ও কমার্শিয়াল ভিডিও দেখুন। যেকোনো ভিডিওতে ক্লিক করে সরাসরি ফুল কোয়ালিটিতে প্লে করুন।
               </p>
             </div>
           </div>
@@ -144,7 +144,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                     : 'text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)] hover:bg-[var(--color-violet-subtle)]'
                 }`}
               >
-                All Folders ({totalCount})
+                সব ফোল্ডার ({totalCount})
               </button>
               {DEMO_SECTIONS.map((sec) => {
                 const active = selectedSection === sec.id;
@@ -181,13 +181,13 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                       </span>
                       <span className="text-xs font-semibold text-[var(--color-text-muted)] inline-flex items-center gap-1">
                         <FolderOpen className="w-3.5 h-3.5 text-[var(--color-violet-hero)]" />
-                        {section.videos.length} {section.videos.length === 1 ? 'Video' : 'Videos'}
+                        {section.videos.length}টি ভিডিও
                       </span>
                     </div>
-                    <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-[var(--color-text-main)]">
+                    <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold leading-[1.2] text-[var(--color-text-main)]">
                       {section.title}
                     </h2>
-                    <p className="text-sm text-[var(--color-text-muted)] mt-1 max-w-2xl">
+                    <p className="text-sm text-[var(--color-text-muted)] mt-1 max-w-2xl leading-[1.7]">
                       {section.subtitle}
                     </p>
                   </div>
@@ -198,7 +198,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                     rel="noopener noreferrer"
                     className="shrink-0 text-xs font-semibold text-[var(--color-violet-hero)] hover:underline inline-flex items-center gap-1.5"
                   >
-                    Open Folder in Drive <ExternalLink className="w-3.5 h-3.5" />
+                    গুগল ড্রাইভে খুলুন <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
 
@@ -262,7 +262,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                         </div>
 
                         <div className="mt-4 pt-3 border-t border-[var(--color-glass-border)] flex items-center justify-between text-xs font-semibold text-[var(--color-violet-hero)]">
-                          <span>Watch Demo</span>
+                          <span>ডেমো দেখুন</span>
                           <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </div>
                       </div>
@@ -275,15 +275,15 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
 
           {/* Bottom Conversion Banner */}
           <div className="mt-24 glass-panel-strong rounded-[32px] p-8 md:p-12 text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
-              LIKE WHAT YOU SEE?
+            <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
+              কাজগুলো ভালো লেগেছে?
             </p>
-            <h2 className="font-display text-3xl md:text-5xl font-bold text-[var(--color-text-main)] mb-4">
-              Let&apos;s Produce Your Next{' '}
-              <span className="text-gradient-nova">VIRAL PROMO</span>
+            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.2] text-[var(--color-text-main)] mb-4">
+              আপনার ব্র্যান্ডের জন্য বানান{' '}
+              <span className="text-gradient-nova inline-block py-1">ভাইরাল প্রোমো</span>
             </h2>
-            <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-xl mx-auto mb-8">
-              Tell us which demo style matched your brand, and we&apos;ll craft a custom promo video, website, or SaaS product for you.
+            <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-xl mx-auto leading-[1.75] mb-8">
+              কোন ডেমো স্টাইলটি আপনার পছন্দ হয়েছে জানান — আমরা মাত্র ৳৯৯৯ থেকে প্রোমো ভিডিও, কাস্টম ওয়েবসাইট বা সাস সফটওয়্যার তৈরি করে দেবো।
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <MagneticButton
@@ -292,11 +292,11 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                 rel="noopener noreferrer"
                 variant="primary"
               >
-                Order on WhatsApp
+                হোয়াটসঅ্যাপে অর্ডার করুন
                 <ArrowUpRight className="w-4 h-4" />
               </MagneticButton>
               <MagneticButton href="/#contact" variant="glass">
-                Send Project Brief
+                প্রজেক্ট ব্রিফ পাঠান
               </MagneticButton>
             </div>
           </div>
@@ -371,26 +371,26 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                   onClick={() => navigateModal(-1)}
                   className="btn-nova-glass px-3.5 py-2 rounded-full text-xs font-semibold inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <ChevronLeft className="w-4 h-4" /> Prev
+                  <ChevronLeft className="w-4 h-4" /> আগেরটি
                 </button>
                 <button
                   type="button"
                   onClick={() => navigateModal(1)}
                   className="btn-nova-glass px-3.5 py-2 rounded-full text-xs font-semibold inline-flex items-center gap-1 cursor-pointer"
                 >
-                  Next <ChevronRight className="w-4 h-4" />
+                  পরেরটি <ChevronRight className="w-4 h-4" />
                 </button>
               </div>
 
               <a
                 href={`${settings.whatsapp_url || 'https://wa.me/8801540400247'}?text=${encodeURIComponent(
-                  `Hi Nexova! I watched "${activeVideo.video.title}" on your /demo page and want a similar video.`
+                  `হ্যালো নেক্সোভা! আমি আপনাদের /demo পেজে "${activeVideo.video.title}" ভিডিওটি দেখেছি এবং একই স্টাইলে একটি ভিডিও বানাতে চাই।`
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-nova-primary px-5 py-2.5 rounded-full text-xs font-semibold inline-flex items-center gap-1.5"
               >
-                Order Similar Style <ArrowUpRight className="w-3.5 h-3.5" />
+                একই স্টাইলে অর্ডার করুন <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>
           </div>

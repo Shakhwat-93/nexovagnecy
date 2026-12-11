@@ -55,14 +55,14 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
     >
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-16" data-reveal-heading>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
-            HOW WE WORK
+          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
+            আমাদের কাজের ধাপ
           </p>
-          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.96] tracking-[-0.025em] text-[var(--color-text-main)]">
-            <span className="font-sans font-normal block text-2xl md:text-3xl mb-1">
-              From First Spark to
+          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.16] text-[var(--color-text-main)]">
+            <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
+              প্রথম আইডিয়া থেকে
             </span>
-            <span className="text-gradient-nova">CLEAN LAUNCH</span>
+            <span className="text-gradient-nova inline-block py-1">নিখুঁত লঞ্চ পর্যন্ত</span>
           </h2>
         </div>
 

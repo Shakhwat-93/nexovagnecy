@@ -12,12 +12,12 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
-  { label: 'Services', href: '/#services' },
-  { label: 'Demo', href: '/demo' },
-  { label: 'Work', href: '/#work' },
-  { label: 'Process', href: '/#process' },
-  { label: 'Packages', href: '/#packages' },
-  { label: 'Contact', href: '/#contact' },
+  { label: 'সার্ভিস', href: '/#services' },
+  { label: 'ডেমো শোরিল', href: '/demo' },
+  { label: 'কাজসমূহ', href: '/#work' },
+  { label: 'কাজের ধাপ', href: '/#process' },
+  { label: 'প্যাকেজ', href: '/#packages' },
+  { label: 'যোগাযোগ', href: '/#contact' },
 ];
 
 export default function Navbar({ brandName, ctaLabel }: NavbarProps) {

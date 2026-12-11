@@ -12,8 +12,8 @@
   --color-text-main: var(--color-text-main);
   --color-text-muted: var(--color-text-muted);
   --color-text-subtle: var(--color-text-subtle);
-  --font-display: var(--font-clash-display), system-ui, sans-serif;
-  --font-sans: var(--font-satoshi), system-ui, sans-serif;
+  --font-display: var(--font-bangla-display), 'Hind Siliguri', system-ui, sans-serif;
+  --font-sans: var(--font-bangla-sans), 'Hind Siliguri', system-ui, sans-serif;
 }
 
 html {

@@ -23,17 +23,17 @@ export default function PackagesSection({ packages }: PackagesSectionProps) {
     >
       <div className="max-w-7xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-16" data-reveal-heading>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
-            TRANSPARENT PACKAGES
+          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
+            স্বচ্ছ প্যাকেজ ও প্রাইসিং
           </p>
-          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.96] tracking-[-0.025em] text-[var(--color-text-main)] mb-4">
-            <span className="font-sans font-normal block text-2xl md:text-3xl mb-1">
-              Studio Quality,
+          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.16] text-[var(--color-text-main)] mb-4">
+            <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
+              স্টুডিও কোয়ালিটি,
             </span>
-            <span className="text-gradient-nova">CLEAR PRICING</span>
+            <span className="text-gradient-nova inline-block py-1">পরিষ্কার প্রাইসিং</span>
           </h2>
-          <p className="text-sm md:text-base text-[var(--color-text-muted)]">
-            All-in-one motion graphics videos and modern full-stack web &amp; SaaS products engineered with Next.js, Node.js, and scalable cloud databases.
+          <p className="text-sm md:text-base text-[var(--color-text-muted)] leading-[1.75]">
+            অল-ইন-ওয়ান মোশন গ্রাফিক্স ভিডিও এবং Next.js, Node.js ও আধুনিক ক্লাউড ডাটাবেসে তৈরি কাস্টম ওয়েবসাইট ও সাস সফটওয়্যার।
           </p>
         </div>
 
@@ -72,18 +72,18 @@ export default function PackagesSection({ packages }: PackagesSectionProps) {
 
                     {highlighted ? (
                       <span
-                        className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-white px-3.5 py-1.5 rounded-full"
+                        className="inline-flex items-center gap-1.5 text-[11px] font-bold text-white px-3.5 py-1.5 rounded-full"
                         style={{ background: 'var(--gradient-signature)' }}
                       >
                         <Sparkles className="w-3 h-3" />
-                        Most Popular
+                        সবচেয়ে জনপ্রিয়
                       </span>
                     ) : (
                       <span
-                        className="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full text-[var(--color-violet-deep)]"
+                        className="text-[11px] font-bold px-3 py-1 rounded-full text-[var(--color-violet-deep)]"
                         style={{ background: 'var(--gradient-signature-soft)' }}
                       >
-                        {idx === 0 ? 'Best Value' : 'Custom Scoped'}
+                        {idx === 1 ? 'বেস্ট ভ্যালু' : 'কাস্টম স্কোপ'}
                       </span>
                     )}
                   </div>

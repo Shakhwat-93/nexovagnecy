@@ -18,7 +18,7 @@ export default function FloatingWhatsApp({ url }: FloatingWhatsAppProps) {
       style={{ zIndex: 'var(--z-floating)' }}
     >
       <MessageCircle className="w-4 h-4 md:w-5 md:h-5" />
-      <span>WhatsApp</span>
+      <span>হোয়াটসঅ্যাপ</span>
     </a>
   );
 }

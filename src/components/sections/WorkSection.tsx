@@ -10,7 +10,20 @@ interface WorkSectionProps {
   projects: ProjectItem[];
 }
 
-const CATEGORIES = ['All', 'Motion Video', 'Website', 'SaaS', 'Digital'];
+const CATEGORIES = [
+  { key: 'All', label: 'সবগুলো' },
+  { key: 'Motion Video', label: 'মোশন ভিডিও' },
+  { key: 'Website', label: 'ওয়েবসাইট' },
+  { key: 'SaaS', label: 'সাস প্রোডাক্ট' },
+  { key: 'Digital', label: 'ডিজিটাল' },
+];
+
+const CATEGORY_LABEL_MAP: Record<string, string> = {
+  'Motion Video': 'মোশন ভিডিও',
+  Website: 'ওয়েবসাইট',
+  SaaS: 'সাস প্রোডাক্ট',
+  Digital: 'ডিজিটাল',
+};
 
 export default function WorkSection({ projects }: WorkSectionProps) {
   const reducedMotion = useReducedMotion();
@@ -45,33 +58,33 @@ export default function WorkSection({ projects }: WorkSectionProps) {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12" data-reveal-heading>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
-              SELECTED WORK
+            <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
+              নির্বাচিত কাজসমূহ
             </p>
-            <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.96] tracking-[-0.025em] text-[var(--color-text-main)]">
-              <span className="font-sans font-normal block text-2xl md:text-3xl mb-1">
-                Showcase &
+            <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.16] text-[var(--color-text-main)]">
+              <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
+                আমাদের স্টুডিও
               </span>
-              <span className="text-gradient-nova">PORTFOLIO SLOTS</span>
+              <span className="text-gradient-nova inline-block py-1">পোর্টফোলিও</span>
             </h2>
           </div>
 
           {/* Category Filter Pills */}
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter projects by category">
+          <div className="flex flex-wrap gap-2" role="group" aria-label="প্রজেক্ট ক্যাটাগরি ফিল্টার">
             {CATEGORIES.map((cat) => {
-              const active = selectedCategory === cat;
+              const active = selectedCategory === cat.key;
               return (
                 <button
-                  key={cat}
+                  key={cat.key}
                   type="button"
-                  onClick={() => setSelectedCategory(cat)}
+                  onClick={() => setSelectedCategory(cat.key)}
                   className={`px-4 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer ${
                     active
                       ? 'btn-nova-primary text-white'
                       : 'glass-panel text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)]'
                   }`}
                 >
-                  {cat}
+                  {cat.label}
                 </button>
               );
             })}
@@ -125,12 +138,12 @@ export default function WorkSection({ projects }: WorkSectionProps) {
                   />
 
                   <div className="absolute top-4 left-4 flex items-center gap-2">
-                    <span className="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-white/90 text-[var(--color-violet-deep)] shadow-xs">
-                      {project.category}
+                    <span className="px-3 py-1 rounded-full text-[11px] font-bold bg-white/90 text-[var(--color-violet-deep)] shadow-xs">
+                      {CATEGORY_LABEL_MAP[project.category] || project.category}
                     </span>
                     {isPlaceholder ? (
                       <span className="px-3 py-1 rounded-full text-[11px] font-semibold bg-[var(--color-violet-hero)] text-white">
-                        Placeholder Slot
+                        স্লট রেডি
                       </span>
                     ) : null}
                   </div>
@@ -162,16 +175,16 @@ export default function WorkSection({ projects }: WorkSectionProps) {
                     {project.live_url ? (
                       <a
                         href={project.live_url}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        target={project.live_url.startsWith('/') ? undefined : '_blank'}
+                        rel={project.live_url.startsWith('/') ? undefined : 'noopener noreferrer'}
                         className="text-xs font-semibold text-[var(--color-violet-hero)] inline-flex items-center gap-1 hover:underline"
                       >
-                        View Live <ArrowUpRight className="w-3.5 h-3.5" />
+                        সব দেখুন <ArrowUpRight className="w-3.5 h-3.5" />
                       </a>
                     ) : (
                       <span className="text-xs font-medium text-[var(--color-text-muted)] inline-flex items-center gap-1">
                         <Layers className="w-3.5 h-3.5 text-[var(--color-violet-hero)]" />
-                        Editable in /admin
+                        অ্যাডমিন থেকে পরিবর্তনযোগ্য
                       </span>
                     )}
                   </div>

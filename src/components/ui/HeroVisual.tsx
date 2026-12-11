@@ -67,9 +67,9 @@ export default function HeroVisual() {
               eager
               className="w-full h-full object-cover"
             />
-            <span className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-white/85 backdrop-blur-md text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--color-violet-deep)] flex items-center gap-1.5">
+            <span className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-white/85 backdrop-blur-md text-[10px] font-bold text-[var(--color-violet-deep)] flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-violet-hero)] animate-pulse" />
-              Live Reel
+              লাইভ রিল
             </span>
           </div>
         </div>
@@ -86,11 +86,11 @@ export default function HeroVisual() {
             <Film className="w-4 h-4" />
           </span>
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-violet-hero)]">
-              Motion
+            <p className="text-[10px] font-bold text-[var(--color-violet-hero)]">
+              মোশন গ্রাফিক্স
             </p>
             <p className="text-xs font-semibold text-[var(--color-text-main)] whitespace-nowrap">
-              Ads & Launch Reels
+              অ্যাড ও প্রোমো রিলস
             </p>
           </div>
         </div>
@@ -107,11 +107,11 @@ export default function HeroVisual() {
             <Globe className="w-4 h-4" />
           </span>
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-violet-hero)]">
-              Web Studio
+            <p className="text-[10px] font-bold text-[var(--color-violet-hero)]">
+              ওয়েব স্টুডিও
             </p>
             <p className="text-xs font-semibold text-[var(--color-text-main)] whitespace-nowrap">
-              Flagship Websites
+              কাস্টম ও ই-কমার্স
             </p>
           </div>
         </div>
@@ -128,11 +128,11 @@ export default function HeroVisual() {
             <LayoutDashboard className="w-4 h-4" />
           </span>
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-violet-hero)]">
-              SaaS
+            <p className="text-[10px] font-bold text-[var(--color-violet-hero)]">
+              সাস সফটওয়্যার
             </p>
             <p className="text-xs font-semibold text-[var(--color-text-main)] whitespace-nowrap">
-              Custom Dashboards
+              কাস্টম ড্যাশবোর্ড
             </p>
           </div>
         </div>
@@ -144,7 +144,7 @@ export default function HeroVisual() {
         >
           <Sparkles className="w-3.5 h-3.5 text-[var(--color-violet-hero)]" />
           <span className="text-xs font-bold text-[var(--color-text-main)] whitespace-nowrap">
-            Digital Brand Systems
+            ডিজিটাল ব্র্যান্ড সিস্টেম
           </span>
         </div>
       </div>

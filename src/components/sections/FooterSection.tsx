@@ -52,7 +52,7 @@ export default function FooterSection({ settings }: FooterSectionProps) {
             className="inline-flex items-center gap-1.5 hover:text-[var(--color-violet-hero)] transition-colors"
           >
             <Send className="w-4 h-4 text-[var(--color-violet-hero)]" />
-            <span>Messenger: {brand}</span>
+            <span>মেসেঞ্জার: {brand}</span>
           </a>
         </div>
 
@@ -62,7 +62,7 @@ export default function FooterSection({ settings }: FooterSectionProps) {
             href="/admin"
             className="font-semibold text-[var(--color-violet-hero)] hover:underline"
           >
-            Admin CMS
+            অ্যাডমিন প্যানেল
           </Link>
           <span>© {new Date().getFullYear()} {brand}</span>
         </div>

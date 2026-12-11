@@ -89,19 +89,19 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
     >
       <div className="max-w-6xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-12" data-reveal-heading>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-violet-hero)] mb-3">
-            STUDIO SHOWREEL
+          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
+            স্টুডিও শোরিল
           </p>
           <CornerFrame className="mb-4">
-            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.02] text-[var(--color-text-main)]">
-              {settings.showreel_title || 'Motion That Stops The Scroll'}
+            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.2] text-[var(--color-text-main)]">
+              {settings.showreel_title || 'যে মোশন দর্শকের স্ক্রল থামিয়ে দেয়'}
             </h2>
           </CornerFrame>
-          <p className="text-sm md:text-base text-[var(--color-text-muted)] mb-6">
+          <p className="text-sm md:text-base text-[var(--color-text-muted)] leading-[1.75] mb-6">
             {settings.showreel_subtitle}
           </p>
           <MagneticButton href="/demo" variant="primary">
-            Explore All 99 Video Demos
+            সব ৯৯টি ভিডিও ডেমো দেখুন
             <ArrowUpRight className="w-4 h-4" />
           </MagneticButton>
         </div>
@@ -137,8 +137,8 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
             <div className="absolute inset-x-0 bottom-0 p-4 md:p-6 flex items-center justify-between bg-gradient-to-t from-[#1A1033]/55 via-[#1A1033]/15 to-transparent">
               <div className="flex items-center gap-2.5 text-white">
                 <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-lavender-accent)]" />
-                <span className="text-xs md:text-sm font-semibold tracking-wide">
-                  {videoMissing ? 'Showreel Slot Ready (/public/media/showreel.mp4)' : 'Nexova Motion Reel'}
+                <span className="text-xs md:text-sm font-semibold">
+                  {videoMissing ? 'শোরিল ভিডিও স্লট' : 'নেক্সোভা অফিসিয়াল মোশন রিল'}
                 </span>
               </div>
 

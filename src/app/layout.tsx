@@ -1,25 +1,19 @@
 import type { Metadata } from 'next';
-import localFont from 'next/font/local';
+import { Anek_Bangla, Hind_Siliguri } from 'next/font/google';
 import './globals.css';
 
-const clashDisplay = localFont({
-  src: [
-    { path: '../../public/fonts/clash-display-500.woff2', weight: '500', style: 'normal' },
-    { path: '../../public/fonts/clash-display-600.woff2', weight: '600', style: 'normal' },
-    { path: '../../public/fonts/clash-display-700.woff2', weight: '700', style: 'normal' },
-  ],
-  variable: '--font-clash-display',
+const anekBangla = Anek_Bangla({
+  subsets: ['bengali', 'latin'],
+  weight: ['500', '600', '700', '800'],
+  variable: '--font-bangla-display',
   display: 'swap',
   preload: true,
 });
 
-const satoshi = localFont({
-  src: [
-    { path: '../../public/fonts/satoshi-400.woff2', weight: '400', style: 'normal' },
-    { path: '../../public/fonts/satoshi-500.woff2', weight: '500', style: 'normal' },
-    { path: '../../public/fonts/satoshi-700.woff2', weight: '700', style: 'normal' },
-  ],
-  variable: '--font-satoshi',
+const hindSiliguri = Hind_Siliguri({
+  subsets: ['bengali', 'latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-bangla-sans',
   display: 'swap',
   preload: true,
 });
@@ -28,17 +22,17 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://nexova.studio';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Nexova — Creative Digital Agency | Motion, Web & SaaS Studio',
+  title: 'নেক্সোভা হাব — ক্রিয়েটিভ ডিজিটাল এজেন্সি | মোশন, ওয়েব ও সাস স্টুডিও',
   description:
-    'Nexova is a creative digital agency in Bangladesh serving local and international clients with motion graphics, website design & development, SaaS products, and digital branding.',
+    'নেক্সোভা হাব বাংলাদেশের একটি প্রিমিয়াম ক্রিয়েটিভ ডিজিটাল এজেন্সি। মোশন গ্রাফিক্স ও প্রোমো ভিডিও, কাস্টম ওয়েবসাইট ও ই-কমার্স, সাস সফটওয়্যার এবং ডিজিটাল ব্র্যান্ডিং সার্ভিস।',
   keywords: [
-    'Nexova',
-    'creative digital agency Bangladesh',
-    'motion graphics studio',
-    'website design and development',
-    'SaaS software development',
-    'promo videos',
-    'digital branding',
+    'Nexova Hub',
+    'নেক্সোভা হাব',
+    'ক্রিয়েটিভ ডিজিটাল এজেন্সি বাংলাদেশ',
+    'মোশন গ্রাফিক্স ভিডিও',
+    'ওয়েবসাইট ডিজাইন ও ডেভেলপমেন্ট',
+    'সাস সফটওয়্যার ডেভেলপমেন্ট',
+    'প্রোমো ভিডিও এজেন্সি',
   ],
   icons: {
     icon: '/favicon.svg',
@@ -46,26 +40,26 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    locale: 'en_US',
+    locale: 'bn_BD',
     url: siteUrl,
-    siteName: 'Nexova',
-    title: 'Nexova — Where ideas go nova.',
+    siteName: 'Nexova Hub',
+    title: 'নেক্সোভা হাব — যেখানে আইডিয়া পায় নতুন গতি।',
     description:
-      'Motion graphics, flagship websites, custom SaaS products, and digital brand systems crafted with studio precision.',
+      'মোশন গ্রাফিক্স, কাস্টম ও ই-কমার্স ওয়েবসাইট, সাস সফটওয়্যার এবং ডিজিটাল ব্র্যান্ড সিস্টেম — স্টুডিও মানের নিখুঁত কাজে।',
     images: [
       {
         url: '/og-image.svg',
         width: 1200,
         height: 630,
-        alt: 'Nexova Creative Digital Agency',
+        alt: 'Nexova Hub Creative Digital Agency',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Nexova — Where ideas go nova.',
+    title: 'নেক্সোভা হাব — ক্রিয়েটিভ ডিজিটাল এজেন্সি',
     description:
-      'Motion graphics, flagship websites, custom SaaS products, and digital brand systems.',
+      'মোশন গ্রাফিক্স, ফ্ল্যাগশিপ ওয়েবসাইট, কাস্টম সাস প্রোডাক্ট এবং ডিজিটাল ব্র্যান্ডিং।',
     images: ['/og-image.svg'],
   },
 };
@@ -78,24 +72,24 @@ export default function RootLayout({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    name: 'Nexova',
+    name: 'Nexova Hub',
     description:
-      'Creative digital agency in Bangladesh serving local and international clients with motion graphics, website design & development, SaaS products, and digital services.',
+      'বাংলাদেশের প্রিমিয়াম ক্রিয়েটিভ ডিজিটাল এজেন্সি — মোশন গ্রাফিক্স, ওয়েবসাইট ডিজাইন ও ডেভেলপমেন্ট, সাস সফটওয়্যার এবং ডিজিটাল সার্ভিস।',
     url: siteUrl,
     email: 'shakhwat.rasel989@gmail.com',
     telephone: '+8801540400247',
     areaServed: ['Bangladesh', 'Worldwide'],
     sameAs: ['https://wa.me/8801540400247', 'https://m.me/nexova'],
     serviceType: [
-      'Motion Graphics & Promo Videos',
-      'Website Design & Development',
-      'SaaS / Software Products',
-      'Digital Services',
+      'মোশন গ্রাফিক্স ও প্রোমো ভিডিও',
+      'ওয়েবসাইট ডিজাইন ও ডেভেলপমেন্ট',
+      'সাস ও কাস্টম সফটওয়্যার প্রোডাক্ট',
+      'ডিজিটাল ব্র্যান্ডিং সার্ভিস',
     ],
   };
 
   return (
-    <html lang="en" className={`${clashDisplay.variable} ${satoshi.variable}`}>
+    <html lang="bn" className={`${anekBangla.variable} ${hindSiliguri.variable}`}>
       <head>
         <script
           type="application/ld+json"
