@@ -23,17 +23,17 @@ export default function PackagesSection({ packages }: PackagesSectionProps) {
     >
       <div className="max-w-7xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-16" data-reveal-heading>
-          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
-            স্বচ্ছ প্যাকেজ ও প্রাইসিং
+          <p className="text-xs font-bold tracking-[0.08em] text-[var(--color-violet-hero)] mb-3">
+            কোনো লুকানো চার্জ নেই · স্বচ্ছ প্যাকেজ
           </p>
-          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.16] text-[var(--color-text-main)] mb-4">
+          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.18] text-[var(--color-text-main)] mb-4">
             <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
-              স্টুডিও কোয়ালিটি,
+              বিশ্বমানের কাজ,
             </span>
-            <span className="text-gradient-nova inline-block py-1">পরিষ্কার প্রাইসিং</span>
+            <span className="text-gradient-nova inline-block py-1">সাধ্যের ভেতর প্রাইসিং</span>
           </h2>
-          <p className="text-sm md:text-base text-[var(--color-text-muted)] leading-[1.75]">
-            অল-ইন-ওয়ান মোশন গ্রাফিক্স ভিডিও এবং Next.js, Node.js ও আধুনিক ক্লাউড ডাটাবেসে তৈরি কাস্টম ওয়েবসাইট ও সাস সফটওয়্যার।
+          <p className="text-sm md:text-base text-[var(--color-text-muted)] leading-[1.8]">
+            মাত্র ৳৯৯৯ টাকায় স্ক্রিপ্ট + ভয়েসওভার + মোশন ভিডিও, ৳২০,০০০ টাকায় সুপারফাস্ট Next.js ওয়েবসাইট এবং ৳৩০,০০০+ থেকে কাস্টম সাস সফটওয়্যার।
           </p>
         </div>
 

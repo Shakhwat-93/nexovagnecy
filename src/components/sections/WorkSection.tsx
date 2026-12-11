@@ -58,14 +58,14 @@ export default function WorkSection({ projects }: WorkSectionProps) {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12" data-reveal-heading>
           <div>
-            <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
-              নির্বাচিত কাজসমূহ
+            <p className="text-xs font-bold tracking-[0.08em] text-[var(--color-violet-hero)] mb-3">
+              আমাদের নির্বাচিত কাজসমূহ
             </p>
-            <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.16] text-[var(--color-text-main)]">
+            <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.18] text-[var(--color-text-main)]">
               <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
-                আমাদের স্টুডিও
+                প্রতিটি প্রজেক্টেই
               </span>
-              <span className="text-gradient-nova inline-block py-1">পোর্টফোলিও</span>
+              <span className="text-gradient-nova inline-block py-1">স্টুডিওর নিজস্ব স্বাক্ষর</span>
             </h2>
           </div>
 

@@ -37,17 +37,17 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
         {/* Left side leaves open stage for the orbiting 3D Service Panels on desktop */}
         <div className="lg:col-span-5 flex flex-col justify-between">
           <div data-reveal-heading>
-            <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
-              আমরা যা করি
+            <p className="text-xs font-bold tracking-[0.08em] text-[var(--color-violet-hero)] mb-3">
+              আমরা কীভাবে আপনার ব্র্যান্ডকে আলাদা করি
             </p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold leading-[1.16] text-[var(--color-text-main)] mb-4">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.2] text-[var(--color-text-main)] mb-4">
               <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
-                চারটি এক্সপার্ট সার্ভিস,
+                কল্পনা নয়, আমরা বানাই
               </span>
-              <span className="text-gradient-nova inline-block py-1">একটি নেক্সোভা স্টুডিও</span>
+              <span className="text-gradient-nova inline-block py-1">ফলাফল-আনা ডিজিটাল প্রোডাক্ট</span>
             </h2>
-            <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-md leading-[1.75]">
-              যেকোনো একটি সার্ভিস সিলেক্ট করে বিস্তারিত ডেলিভারেবলস দেখুন।
+            <p className="text-sm md:text-base text-[var(--color-text-muted)] max-w-md leading-[1.8]">
+              আধুনিক মোশন গ্রাফিক্স ভিডিও থেকে শুরু করে সুপারফাস্ট Next.js ওয়েবসাইট ও সাস সফটওয়্যার — প্রতিটি সার্ভিস দেখে নিন।
             </p>
           </div>
 

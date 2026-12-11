@@ -26,14 +26,14 @@ export default function WhyNexovaSection({ items }: WhyNexovaSectionProps) {
     >
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-14" data-reveal-heading>
-          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
-            কেন নেক্সোভা?
+          <p className="text-xs font-bold tracking-[0.08em] text-[var(--color-violet-hero)] mb-3">
+            কেন আধুনিক ব্র্যান্ডগুলো নেক্সোভাকে বেছে নেয়?
           </p>
-          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.16] text-[var(--color-text-main)]">
+          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.18] text-[var(--color-text-main)]">
             <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
-              একটি প্রিমিয়াম
+              অন্যান্য এজেন্সির সাথে
             </span>
-            <span className="text-gradient-nova inline-block py-1">ক্রিয়েটিভ স্টুডিও</span>
+            <span className="text-gradient-nova inline-block py-1">আমাদের পার্থক্য কোথায়?</span>
           </h2>
         </div>
 

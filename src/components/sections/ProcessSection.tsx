@@ -55,14 +55,14 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
     >
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-16" data-reveal-heading>
-          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
-            আমাদের কাজের ধাপ
+          <p className="text-xs font-bold tracking-[0.08em] text-[var(--color-violet-hero)] mb-3">
+            আমাদের সিক্রেট ওয়ার্কফ্লো
           </p>
-          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.16] text-[var(--color-text-main)]">
+          <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.18] text-[var(--color-text-main)]">
             <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
-              প্রথম আইডিয়া থেকে
+              সাধারণ আইডিয়া কীভাবে হয়
             </span>
-            <span className="text-gradient-nova inline-block py-1">নিখুঁত লঞ্চ পর্যন্ত</span>
+            <span className="text-gradient-nova inline-block py-1">ভাইরাল ও প্রফিটেবল?</span>
           </h2>
         </div>
 

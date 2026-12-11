@@ -88,13 +88,13 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
       style={{ zIndex: 'var(--z-content)' }}
     >
       <div className="max-w-6xl mx-auto">
-        <div className="text-center max-w-2xl mx-auto mb-12" data-reveal-heading>
-          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-3">
-            স্টুডিও শোরিল
+        <div className="text-center max-w-3xl mx-auto mb-12" data-reveal-heading>
+          <p className="text-xs font-bold tracking-[0.08em] text-[var(--color-violet-hero)] mb-3">
+            চোখে দেখে বিশ্বাস করুন · স্টুডিও শোরিল
           </p>
-          <CornerFrame className="mb-4">
-            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.2] text-[var(--color-text-main)]">
-              {settings.showreel_title || 'যে মোশন দর্শকের স্ক্রল থামিয়ে দেয়'}
+          <CornerFrame className="mb-5">
+            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.22] text-[var(--color-text-main)]">
+              {settings.showreel_title || 'একটি ভিডিওই বদলে দিতে পারে আপনার অ্যাডের রেজাল্ট'}
             </h2>
           </CornerFrame>
           <p className="text-sm md:text-base text-[var(--color-text-muted)] leading-[1.75] mb-6">

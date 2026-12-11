@@ -37,13 +37,12 @@ body {
   overflow-x: clip;
 }
 
-/* Signature Liquid-Glass Amethyst Text */
+/* Signature Liquid-Glass Amethyst Text (clean crisp clip without rectangular halo) */
 .text-gradient-nova {
   background-image: var(--gradient-signature);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 6px 18px rgba(115, 40, 232, 0.22));
 }
 
 /* Frosted Liquid Glass Panel */

@@ -107,16 +107,16 @@ export default function ContactSection({ settings }: ContactSectionProps) {
       <div className="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         {/* Left CTA Column */}
         <div className="lg:col-span-5" data-reveal-heading>
-          <p className="text-xs font-bold tracking-[0.12em] text-[var(--color-violet-hero)] mb-4">
-            প্রজেক্ট শুরু করুন
+          <p className="text-xs font-bold tracking-[0.08em] text-[var(--color-violet-hero)] mb-4">
+            পরবর্তী বড় গল্পটা আপনার হোক
           </p>
           <CornerFrame className="mb-6">
-            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.18] text-[var(--color-text-main)]">
+            <h2 className="font-display text-3xl md:text-5xl font-bold leading-[1.2] text-[var(--color-text-main)]">
               <span className="font-sans font-medium block text-xl md:text-2xl mb-1">
-                {settings.contact_headline_1 || 'আপনার ব্র্যান্ডকে'}
+                {settings.contact_headline_1 || 'আপনার আইডিয়া কি'}
               </span>
               <span className="text-gradient-nova inline-block py-1">
-                {settings.contact_headline_2 || 'নেক্সট লেভেলে নিতে চান?'}
+                {settings.contact_headline_2 || 'ভাইরাল হওয়ার জন্য প্রস্তুত?'}
               </span>
             </h2>
           </CornerFrame>
