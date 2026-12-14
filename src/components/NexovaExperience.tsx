@@ -13,6 +13,7 @@ import ProcessSection from '@/components/sections/ProcessSection';
 import WhyNexovaSection from '@/components/sections/WhyNexovaSection';
 import PackagesSection from '@/components/sections/PackagesSection';
 import TestimonialsSection from '@/components/sections/TestimonialsSection';
+import FaqSection from '@/components/sections/FaqSection';
 import ContactSection from '@/components/sections/ContactSection';
 import FooterSection from '@/components/sections/FooterSection';
 
@@ -42,6 +43,7 @@ export default function NexovaExperience({ cms }: NexovaExperienceProps) {
         <WhyNexovaSection items={data.why_nexova} />
         <PackagesSection packages={data.packages} />
         <TestimonialsSection testimonials={data.testimonials} />
+        <FaqSection />
         <ContactSection settings={settings} />
       </main>
 

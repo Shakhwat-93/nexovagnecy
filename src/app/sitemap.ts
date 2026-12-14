@@ -1,17 +1,19 @@
 import type { MetadataRoute } from 'next';
+import { getSiteUrl } from '@/lib/seo/siteUrl';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://nexova.studio';
+  const baseUrl = getSiteUrl();
+  const now = new Date();
   return [
     {
       url: baseUrl,
-      lastModified: new Date(),
+      lastModified: now,
       changeFrequency: 'weekly',
-      priority: 1,
+      priority: 1.0,
     },
     {
       url: `${baseUrl}/demo`,
-      lastModified: new Date(),
+      lastModified: now,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
