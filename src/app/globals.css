@@ -43,23 +43,19 @@ select option {
   color: #FAF7F8;
 }
 
-/* Signature Glossy Piano-Black Text with Crisp White Rim Stroke on Crimson Studio */
+/* Signature Vibrant Crimson Text with Clean Seamless White Outer Stroke (Bengali-safe — zero internal matra cuts) */
 .text-gradient-nova {
-  background-image: linear-gradient(
-    180deg,
-    #5A5866 0%,
-    #25222B 26%,
-    #09080C 48%,
-    #1E1B24 72%,
-    #040305 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-stroke: 2.2px rgba(255, 255, 255, 0.95);
-  paint-order: stroke fill;
-  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.62))
-    drop-shadow(0 0 10px rgba(255, 255, 255, 0.16));
+  color: #FF1F3D;
+  text-shadow:
+    -1.5px -1.5px 0 rgba(255, 255, 255, 0.96),
+     1.5px -1.5px 0 rgba(255, 255, 255, 0.96),
+    -1.5px  1.5px 0 rgba(255, 255, 255, 0.96),
+     1.5px  1.5px 0 rgba(255, 255, 255, 0.96),
+     0px   -1.5px 0 rgba(255, 255, 255, 0.96),
+     0px    1.5px 0 rgba(255, 255, 255, 0.96),
+    -1.5px  0px   0 rgba(255, 255, 255, 0.96),
+     1.5px  0px   0 rgba(255, 255, 255, 0.96),
+     0px    8px  24px rgba(24, 0, 6, 0.55);
 }
 
 /* Frosted Liquid Glass Panel */
