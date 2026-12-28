@@ -16,39 +16,39 @@ export default function StudioBackground() {
         style={{ background: 'var(--gradient-studio-pool)' }}
       />
 
-      {/* Sweeping Diagonal Crimson Ribbon Beam 1 (exact brand-art feel) */}
+      {/* Sweeping Diagonal Crimson Ribbon Beam 1 (subtle studio rim light) */}
       <div
-        className="absolute -left-[25%] top-[18%] w-[150%] h-[220px] -rotate-[22deg] opacity-45"
+        className="absolute -left-[25%] top-[18%] w-[150%] h-[220px] -rotate-[22deg] opacity-25"
         style={{
           background:
-            'linear-gradient(90deg, transparent 0%, rgba(168, 8, 36, 0.22) 25%, rgba(255, 30, 60, 0.36) 52%, rgba(130, 4, 24, 0.2) 78%, transparent 100%)',
+            'linear-gradient(90deg, transparent 0%, rgba(190, 20, 50, 0.16) 25%, rgba(255, 45, 75, 0.26) 52%, rgba(150, 14, 36, 0.14) 78%, transparent 100%)',
         }}
       />
 
       {/* Sweeping Diagonal Crimson Ribbon Beam 2 */}
       <div
-        className="absolute -left-[20%] bottom-[12%] w-[145%] h-[160px] -rotate-[22deg] opacity-35"
+        className="absolute -left-[20%] bottom-[12%] w-[145%] h-[160px] -rotate-[22deg] opacity-20"
         style={{
           background:
-            'linear-gradient(90deg, transparent 0%, rgba(255, 30, 60, 0.26) 35%, rgba(110, 4, 22, 0.16) 72%, transparent 100%)',
+            'linear-gradient(90deg, transparent 0%, rgba(255, 45, 75, 0.2) 35%, rgba(130, 12, 32, 0.12) 72%, transparent 100%)',
         }}
       />
 
-      {/* Deep Ruby Ambient Glow (Top-Right) */}
+      {/* Soft Ruby Ambient Glow (Top-Right) */}
       <div
-        className="absolute -right-[12%] top-[2%] w-[52vw] h-[52vw] max-w-[700px] max-h-[700px] rounded-full opacity-75"
+        className="absolute -right-[12%] top-[2%] w-[52vw] h-[52vw] max-w-[700px] max-h-[700px] rounded-full opacity-50"
         style={{
           background:
-            'radial-gradient(circle, rgba(255, 30, 60, 0.22) 0%, rgba(130, 4, 26, 0.1) 44%, rgba(7, 5, 8, 0) 72%)',
+            'radial-gradient(circle, rgba(255, 40, 72, 0.16) 0%, rgba(150, 14, 38, 0.06) 44%, rgba(19, 16, 21, 0) 72%)',
         }}
       />
 
-      {/* Deep Ruby Ambient Glow (Bottom-Left) */}
+      {/* Soft Ruby Ambient Glow (Bottom-Left) */}
       <div
-        className="absolute -left-[12%] bottom-[2%] w-[54vw] h-[54vw] max-w-[720px] max-h-[720px] rounded-full opacity-70"
+        className="absolute -left-[12%] bottom-[2%] w-[54vw] h-[54vw] max-w-[720px] max-h-[720px] rounded-full opacity-45"
         style={{
           background:
-            'radial-gradient(circle, rgba(220, 16, 48, 0.2) 0%, rgba(90, 4, 18, 0.08) 46%, rgba(7, 5, 8, 0) 74%)',
+            'radial-gradient(circle, rgba(235, 30, 62, 0.14) 0%, rgba(110, 10, 28, 0.05) 46%, rgba(19, 16, 21, 0) 74%)',
         }}
       />
 

@@ -4,10 +4,10 @@
    ============================================================================ */
 
 :root {
-  /* Core Obsidian + Crimson Palette */
-  --color-bg-base: #070508;
-  --color-surface: #140A0E;
-  --color-surface-elevated: #1D0D13;
+  /* Core Charcoal Studio + Crimson Accent Palette (balanced, refined dark — not pitch black) */
+  --color-bg-base: #131015;
+  --color-surface: #1C1720;
+  --color-surface-elevated: #251F2A;
 
   --color-violet-light: #FF6E82;
   --color-violet-hero: #FF1E3C;
@@ -34,24 +34,24 @@
   --color-danger: #FF4D64;
   --color-danger-bg: rgba(255, 30, 60, 0.16);
 
-  /* Smoked Obsidian Crimson Glass Surfaces */
+  /* Smoked Charcoal Glass Surfaces (lighter, cleaner contrast) */
   --color-glass-bg: linear-gradient(
     145deg,
-    rgba(26, 13, 18, 0.72) 0%,
-    rgba(14, 8, 11, 0.62) 55%,
-    rgba(22, 10, 15, 0.68) 100%
+    rgba(38, 31, 42, 0.72) 0%,
+    rgba(26, 21, 30, 0.64) 55%,
+    rgba(34, 26, 38, 0.7) 100%
   );
   --color-glass-bg-strong: linear-gradient(
     145deg,
-    rgba(30, 14, 20, 0.86) 0%,
-    rgba(16, 8, 12, 0.78) 55%,
-    rgba(24, 11, 16, 0.84) 100%
+    rgba(44, 35, 48, 0.84) 0%,
+    rgba(30, 24, 34, 0.78) 55%,
+    rgba(38, 29, 42, 0.82) 100%
   );
-  --color-glass-border: rgba(255, 40, 70, 0.2);
-  --color-glass-border-strong: rgba(255, 45, 75, 0.38);
+  --color-glass-border: rgba(255, 60, 88, 0.2);
+  --color-glass-border-strong: rgba(255, 65, 92, 0.36);
   --glass-blur: 14px;
-  --glass-inset-shine: inset 0 1px 0 rgba(255, 140, 158, 0.18),
-    inset 0 -1px 0 rgba(255, 30, 60, 0.12);
+  --glass-inset-shine: inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 rgba(255, 30, 60, 0.1);
 
   /* Signature Crimson Laser Gradients */
   --gradient-signature: radial-gradient(
@@ -70,9 +70,9 @@
 
   --gradient-studio-pool: radial-gradient(
       65% 55% at 55% 0%,
-      rgba(220, 16, 48, 0.28) 0%,
-      rgba(110, 4, 24, 0.1) 48%,
-      rgba(7, 5, 8, 0) 78%
+      rgba(255, 40, 72, 0.16) 0%,
+      rgba(160, 18, 42, 0.06) 48%,
+      rgba(19, 16, 21, 0) 78%
     );
 
   --gradient-violet-disk: radial-gradient(
