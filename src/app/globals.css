@@ -43,12 +43,15 @@ select option {
   color: #FAF7F8;
 }
 
-/* Signature Liquid-Glass Amethyst Text (clean crisp clip without rectangular halo) */
+/* Signature Glossy Crimson Text with Crisp White Stroke Behind Fill (paint-order: stroke fill) */
 .text-gradient-nova {
-  background-image: var(--gradient-signature);
+  background-image: linear-gradient(180deg, #FFE4E8 0%, #FF526B 34%, #FF1736 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.92);
+  paint-order: stroke fill;
+  text-shadow: 0 8px 26px rgba(24, 0, 6, 0.55);
 }
 
 /* Frosted Liquid Glass Panel */
