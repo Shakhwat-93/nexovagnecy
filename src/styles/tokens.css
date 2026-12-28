@@ -1,103 +1,103 @@
 /* ============================================================================
-   NEXOVA HUB DESIGN SYSTEM TOKENS — "OBSIDIAN NOIR + CRIMSON LASER RED"
-   Single source of truth for all colors, dark glass surfaces, glows, and motion.
+   NEXOVA HUB DESIGN SYSTEM TOKENS — "GLOSSY CRIMSON STUDIO + RUBY GLASS"
+   Vibrant glossy scarlet-red base & sweeping light waves matching brand banner.
    ============================================================================ */
 
 :root {
-  /* Core Charcoal Studio + Crimson Accent Palette (balanced, refined dark — not pitch black) */
-  --color-bg-base: #131015;
-  --color-surface: #1C1720;
-  --color-surface-elevated: #251F2A;
+  /* Rich Glossy Crimson / Ruby Palette (vivid red studio, NOT flat black) */
+  --color-bg-base: #2B030A;
+  --color-surface: #420511;
+  --color-surface-elevated: #560817;
 
-  --color-violet-light: #FF6E82;
+  --color-violet-light: #FF8093;
   --color-violet-hero: #FF1E3C;
-  --color-violet-mid: #D90B2C;
-  --color-violet-deep: #FF4D64;
-  --color-violet-hover: #E61231;
-  --color-lavender-accent: #FF6B7F;
-  --color-lavender-soft: rgba(255, 30, 60, 0.22);
-  --color-violet-subtle: rgba(255, 30, 60, 0.12);
-  --color-violet-ring: rgba(255, 30, 60, 0.24);
-  --color-violet-grid: rgba(255, 30, 60, 0.075);
+  --color-violet-mid: #DF0A29;
+  --color-violet-deep: #FF6B81;
+  --color-violet-hover: #FF2E4B;
+  --color-lavender-accent: #FF8DA0;
+  --color-lavender-soft: rgba(255, 45, 78, 0.28);
+  --color-violet-subtle: rgba(255, 40, 72, 0.16);
+  --color-violet-ring: rgba(255, 95, 120, 0.28);
+  --color-violet-grid: rgba(255, 120, 140, 0.08);
 
-  /* High-Contrast Dark Mode Text Hierarchy (WCAG AAA/AA Verified) */
-  --color-text-main: #FAF7F8;
-  --color-text-muted: #BEB0B6;
-  --color-text-subtle: #9E8E95;
+  /* Crisp High-Contrast Text on Glossy Crimson */
+  --color-text-main: #FFFFFF;
+  --color-text-muted: #F2CED5;
+  --color-text-subtle: #D8A7B1;
   --color-text-inverse: #FFFFFF;
 
   /* Status & Feedback */
-  --color-success: #22C58B;
-  --color-success-bg: rgba(34, 197, 139, 0.14);
-  --color-warning: #F59E0B;
-  --color-warning-bg: rgba(245, 158, 11, 0.14);
-  --color-danger: #FF4D64;
-  --color-danger-bg: rgba(255, 30, 60, 0.16);
+  --color-success: #34D399;
+  --color-success-bg: rgba(52, 211, 153, 0.16);
+  --color-warning: #FBBF24;
+  --color-warning-bg: rgba(251, 191, 36, 0.16);
+  --color-danger: #FF6B81;
+  --color-danger-bg: rgba(255, 30, 60, 0.24);
 
-  /* Smoked Charcoal Glass Surfaces (lighter, cleaner contrast) */
+  /* Glossy Ruby-Tinted Frosted Glass Surfaces */
   --color-glass-bg: linear-gradient(
     145deg,
-    rgba(38, 31, 42, 0.72) 0%,
-    rgba(26, 21, 30, 0.64) 55%,
-    rgba(34, 26, 38, 0.7) 100%
+    rgba(92, 10, 26, 0.62) 0%,
+    rgba(48, 4, 13, 0.58) 55%,
+    rgba(74, 7, 20, 0.6) 100%
   );
   --color-glass-bg-strong: linear-gradient(
     145deg,
-    rgba(44, 35, 48, 0.84) 0%,
-    rgba(30, 24, 34, 0.78) 55%,
-    rgba(38, 29, 42, 0.82) 100%
+    rgba(104, 12, 30, 0.76) 0%,
+    rgba(52, 5, 15, 0.74) 55%,
+    rgba(82, 8, 22, 0.76) 100%
   );
-  --color-glass-border: rgba(255, 60, 88, 0.2);
-  --color-glass-border-strong: rgba(255, 65, 92, 0.36);
+  --color-glass-border: rgba(255, 115, 138, 0.26);
+  --color-glass-border-strong: rgba(255, 125, 146, 0.44);
   --glass-blur: 14px;
-  --glass-inset-shine: inset 0 1px 0 rgba(255, 255, 255, 0.14),
-    inset 0 -1px 0 rgba(255, 30, 60, 0.1);
+  --glass-inset-shine: inset 0 1px 0 rgba(255, 195, 205, 0.28),
+    inset 0 -1px 0 rgba(255, 30, 60, 0.18);
 
-  /* Signature Crimson Laser Gradients */
+  /* Signature Glossy Crimson Gradients */
   --gradient-signature: radial-gradient(
       ellipse 72% 65% at 22% 20%,
-      rgba(255, 155, 170, 0.42) 0%,
+      rgba(255, 175, 188, 0.5) 0%,
       transparent 65%
     ),
-    linear-gradient(135deg, #FF4D64 0%, #FF1E3C 45%, #A3001E 100%);
+    linear-gradient(135deg, #FF5C73 0%, #FF1E3C 45%, #B80022 100%);
 
   --gradient-signature-soft: linear-gradient(
     135deg,
-    rgba(255, 30, 60, 0.2) 0%,
-    rgba(163, 0, 30, 0.14) 55%,
-    rgba(255, 77, 100, 0.22) 100%
+    rgba(255, 65, 95, 0.28) 0%,
+    rgba(195, 10, 42, 0.22) 55%,
+    rgba(255, 110, 132, 0.28) 100%
   );
 
   --gradient-studio-pool: radial-gradient(
-      65% 55% at 55% 0%,
-      rgba(255, 40, 72, 0.16) 0%,
-      rgba(160, 18, 42, 0.06) 48%,
-      rgba(19, 16, 21, 0) 78%
+      75% 65% at 30% 10%,
+      rgba(255, 26, 56, 0.52) 0%,
+      rgba(176, 6, 32, 0.28) 46%,
+      rgba(43, 3, 10, 0) 82%
     );
 
   --gradient-violet-disk: radial-gradient(
       circle at 28% 24%,
-      rgba(255, 140, 158, 0.72) 0%,
-      rgba(255, 30, 60, 0.5) 30%,
+      rgba(255, 170, 184, 0.78) 0%,
+      rgba(255, 30, 60, 0.58) 32%,
       transparent 58%
     ),
     radial-gradient(
       circle at 78% 76%,
-      rgba(255, 40, 70, 0.35) 0%,
+      rgba(255, 60, 88, 0.42) 0%,
       transparent 52%
     ),
-    linear-gradient(145deg, #FF3854 0%, #C80828 48%, #47000E 100%);
+    linear-gradient(145deg, #FF425E 0%, #D90826 48%, #6B0014 100%);
 
-  /* Crimson-Tinted Deep Obsidian Shadows */
-  --shadow-xs: 0 4px 12px -2px rgba(0, 0, 0, 0.45);
-  --shadow-sm: 0 12px 30px -8px rgba(0, 0, 0, 0.65),
-    0 0 24px -6px rgba(255, 30, 60, 0.14);
-  --shadow-md: 0 22px 48px -14px rgba(0, 0, 0, 0.78),
-    0 0 36px -10px rgba(255, 30, 60, 0.2);
-  --shadow-lg: 0 36px 80px -20px rgba(0, 0, 0, 0.88),
-    0 0 48px -12px rgba(255, 30, 60, 0.26);
-  --shadow-violet-glow: 0 14px 36px -6px rgba(255, 30, 60, 0.52),
-    inset 0 1px 1px rgba(255, 190, 200, 0.42);
+  /* Glossy Crimson-Tinted Shadows */
+  --shadow-xs: 0 4px 12px -2px rgba(24, 0, 6, 0.45);
+  --shadow-sm: 0 12px 30px -8px rgba(22, 0, 5, 0.55),
+    0 0 28px -6px rgba(255, 30, 60, 0.22);
+  --shadow-md: 0 22px 48px -14px rgba(18, 0, 4, 0.65),
+    0 0 42px -10px rgba(255, 30, 60, 0.28);
+  --shadow-lg: 0 36px 80px -20px rgba(16, 0, 4, 0.75),
+    0 0 56px -12px rgba(255, 30, 60, 0.36);
+  --shadow-violet-glow: 0 14px 36px -6px rgba(255, 30, 60, 0.62),
+    inset 0 1px 1px rgba(255, 210, 218, 0.52);
 
   /* Radii */
   --radius-sm: 8px;
