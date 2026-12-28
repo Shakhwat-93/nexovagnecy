@@ -41,6 +41,14 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
     video: DemoVideo;
     sectionTitle: string;
   } | null>(null);
+  const [useIframeFallback, setUseIframeFallback] = useState(false);
+  const [playerLoading, setPlayerLoading] = useState(true);
+
+  const openVideo = (video: DemoVideo, sectionTitle: string) => {
+    setUseIframeFallback(false);
+    setPlayerLoading(true);
+    setActiveVideo({ video, sectionTitle });
+  };
 
   const allVideos = useMemo(
     () =>
@@ -92,7 +100,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
           e.key === 'ArrowRight'
             ? (idx + 1) % allVideos.length
             : (idx - 1 + allVideos.length) % allVideos.length;
-        setActiveVideo(allVideos[nextIdx]);
+        openVideo(allVideos[nextIdx].video, allVideos[nextIdx].sectionTitle);
       }
     };
     window.addEventListener('keydown', onKey);
@@ -104,7 +112,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
     const idx = allVideos.findIndex((item) => item.video.id === activeVideo.video.id);
     if (idx === -1) return;
     const nextIdx = (idx + dir + allVideos.length) % allVideos.length;
-    setActiveVideo(allVideos[nextIdx]);
+    openVideo(allVideos[nextIdx].video, allVideos[nextIdx].sectionTitle);
   };
 
   return (
@@ -263,7 +271,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                       key={video.id}
                       type="button"
                       data-reveal-item
-                      onClick={() => setActiveVideo({ video, sectionTitle: section.title })}
+                      onClick={() => openVideo(video, section.title)}
                       className="group text-left glass-panel-strong rounded-[24px] overflow-hidden transition-transform duration-200 hover:-translate-y-1 cursor-pointer flex flex-col"
                     >
                       {/* Thumbnail Stage */}
@@ -376,27 +384,27 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
       <FooterSection settings={settings} />
       <FloatingWhatsApp url={settings.whatsapp_url || 'https://wa.me/8801540400247'} />
 
-      {/* Cinema Lightbox Modal for Direct Playback */}
+      {/* Cinema Lightbox Modal for Direct Mobile + Desktop Playback */}
       {activeVideo ? (
         <div
           role="dialog"
           aria-modal="true"
           aria-label={activeVideo.video.title}
           onClick={() => setActiveVideo(null)}
-          className="fixed inset-0 bg-[#1A1033]/75 backdrop-blur-md flex items-center justify-center p-4 md:p-8"
+          className="fixed inset-0 bg-[#0B0205]/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 md:p-8"
           style={{ zIndex: 'var(--z-modal)' }}
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-5xl glass-panel-strong bg-[#11080B]/95 rounded-[28px] overflow-hidden shadow-2xl"
+            className="w-full max-w-4xl max-h-[92svh] flex flex-col glass-panel-strong bg-[#18040A]/95 rounded-[24px] sm:rounded-[28px] overflow-hidden shadow-2xl"
           >
             {/* Modal Header */}
-            <div className="px-5 md:px-7 py-4 border-b border-[var(--color-glass-border)] flex items-center justify-between gap-4">
+            <div className="px-4 sm:px-6 py-3.5 sm:py-4 border-b border-[var(--color-glass-border)] flex items-center justify-between gap-3 shrink-0">
               <div className="min-w-0">
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--color-violet-hero)]">
+                <p className="text-[11px] font-bold text-[var(--color-violet-hero)] truncate">
                   {activeVideo.sectionTitle} · {activeVideo.video.aspect}
                 </p>
-                <h3 className="font-display text-lg md:text-xl font-bold text-[var(--color-text-main)] truncate">
+                <h3 className="font-display text-base sm:text-xl font-bold text-white truncate">
                   {activeVideo.video.title}
                 </h3>
               </div>
@@ -406,47 +414,86 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                   href={getDriveViewUrl(activeVideo.video.driveId)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full btn-nova-glass text-xs font-semibold"
+                  className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full btn-nova-glass text-xs font-semibold whitespace-nowrap"
                 >
-                  Open in Drive <ExternalLink className="w-3.5 h-3.5" />
+                  ড্রাইভে খুলুন <ExternalLink className="w-3.5 h-3.5" />
                 </a>
                 <button
                   type="button"
                   onClick={() => setActiveVideo(null)}
-                  aria-label="Close video player"
-                  className="w-10 h-10 rounded-full bg-[var(--color-surface)] hover:bg-[var(--color-violet-subtle)] flex items-center justify-center text-[var(--color-text-main)] cursor-pointer"
+                  aria-label="ভিডিও প্লেয়ার বন্ধ করুন"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/10 hover:bg-[var(--color-violet-hero)] flex items-center justify-center text-white transition-colors cursor-pointer"
                 >
                   <X className="w-5 h-5" />
                 </button>
               </div>
             </div>
 
-            {/* Embedded Google Drive Player */}
-            <div className="relative aspect-video w-full bg-[#120A24]">
-              <iframe
-                key={activeVideo.video.driveId}
-                src={getDrivePreviewUrl(activeVideo.video.driveId)}
-                title={activeVideo.video.title}
-                allow="autoplay; fullscreen"
-                allowFullScreen
-                className="w-full h-full border-0"
-              />
+            {/* Full-Bleed Responsive Player Stage (Direct Autoplay HTML5 Video -> Seamless Drive Embed Fallback) */}
+            <div className="relative w-full bg-black flex items-center justify-center overflow-hidden">
+              <div
+                className={`relative w-full ${
+                  activeVideo.video.aspect === '9:16'
+                    ? 'max-w-[340px] aspect-[9/16] max-h-[58svh]'
+                    : activeVideo.video.aspect === '1:1'
+                      ? 'max-w-[520px] aspect-square max-h-[58svh]'
+                      : 'aspect-video max-h-[62svh]'
+                }`}
+              >
+                {playerLoading ? (
+                  <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[#100307] z-10 pointer-events-none">
+                    <span className="w-9 h-9 rounded-full border-2 border-[var(--color-violet-hero)] border-t-transparent animate-spin" />
+                    <span className="text-xs font-semibold text-[var(--color-text-muted)]">
+                      ভিডিও প্লে হচ্ছে…
+                    </span>
+                  </div>
+                ) : null}
+
+                {!useIframeFallback ? (
+                  <video
+                    key={`vid-${activeVideo.video.driveId}`}
+                    src={`https://drive.google.com/uc?export=download&id=${activeVideo.video.driveId}`}
+                    poster={getDriveThumbnailUrl(activeVideo.video.driveId)}
+                    controls
+                    autoPlay
+                    playsInline
+                    preload="auto"
+                    onCanPlay={() => setPlayerLoading(false)}
+                    onPlaying={() => setPlayerLoading(false)}
+                    onError={() => {
+                      setUseIframeFallback(true);
+                      setPlayerLoading(true);
+                    }}
+                    className="absolute inset-0 w-full h-full object-contain bg-black"
+                  />
+                ) : (
+                  <iframe
+                    key={`ifr-${activeVideo.video.driveId}`}
+                    src={`${getDrivePreviewUrl(activeVideo.video.driveId)}?autoplay=1`}
+                    title={activeVideo.video.title}
+                    allow="autoplay; fullscreen; encrypted-media"
+                    allowFullScreen
+                    onLoad={() => setPlayerLoading(false)}
+                    className="absolute inset-0 w-full h-full border-0 bg-black"
+                  />
+                )}
+              </div>
             </div>
 
-            {/* Modal Footer Controls */}
-            <div className="px-5 md:px-7 py-4 border-t border-[var(--color-glass-border)] flex items-center justify-between gap-4">
-              <div className="flex items-center gap-2">
+            {/* Clean Mobile-First Footer Controls */}
+            <div className="px-4 sm:px-6 py-3.5 sm:py-4 border-t border-[var(--color-glass-border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 shrink-0">
+              <div className="grid grid-cols-2 sm:flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => navigateModal(-1)}
-                  className="btn-nova-glass px-3.5 py-2 rounded-full text-xs font-semibold inline-flex items-center gap-1 cursor-pointer"
+                  className="btn-nova-glass px-4 py-2.5 rounded-xl sm:rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1 cursor-pointer whitespace-nowrap"
                 >
                   <ChevronLeft className="w-4 h-4" /> আগেরটি
                 </button>
                 <button
                   type="button"
                   onClick={() => navigateModal(1)}
-                  className="btn-nova-glass px-3.5 py-2 rounded-full text-xs font-semibold inline-flex items-center gap-1 cursor-pointer"
+                  className="btn-nova-glass px-4 py-2.5 rounded-xl sm:rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1 cursor-pointer whitespace-nowrap"
                 >
                   পরেরটি <ChevronRight className="w-4 h-4" />
                 </button>
@@ -458,9 +505,9 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-nova-primary px-5 py-2.5 rounded-full text-xs font-semibold inline-flex items-center gap-1.5"
+                className="btn-nova-primary w-full sm:w-auto px-5 py-3 sm:py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 whitespace-nowrap"
               >
-                একই স্টাইলে অর্ডার করুন <ArrowUpRight className="w-3.5 h-3.5" />
+                একই স্টাইলে অর্ডার করুন <ArrowUpRight className="w-4 h-4 shrink-0" />
               </a>
             </div>
           </div>
