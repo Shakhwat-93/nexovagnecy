@@ -4,10 +4,10 @@
    ============================================================================ */
 
 :root {
-  /* Rich Glossy Crimson / Ruby Palette (vivid red studio, NOT flat black) */
-  --color-bg-base: #2B030A;
-  --color-surface: #420511;
-  --color-surface-elevated: #560817;
+  /* Moody Dark-Red Velvet Burgundy Palette (balanced dark vibe with rich crimson glow) */
+  --color-bg-base: #160307;
+  --color-surface: #24050C;
+  --color-surface-elevated: #320711;
 
   --color-violet-light: #FFE0E6;
   --color-violet-hero: #FF5C74;
@@ -34,18 +34,18 @@
   --color-danger: #FF6B81;
   --color-danger-bg: rgba(255, 30, 60, 0.24);
 
-  /* Glossy Ruby-Tinted Frosted Glass Surfaces */
+  /* Dark Velvet-Ruby Smoked Glass Surfaces */
   --color-glass-bg: linear-gradient(
     145deg,
-    rgba(92, 10, 26, 0.62) 0%,
-    rgba(48, 4, 13, 0.58) 55%,
-    rgba(74, 7, 20, 0.6) 100%
+    rgba(52, 7, 17, 0.7) 0%,
+    rgba(24, 4, 9, 0.68) 55%,
+    rgba(40, 5, 13, 0.68) 100%
   );
   --color-glass-bg-strong: linear-gradient(
     145deg,
-    rgba(104, 12, 30, 0.76) 0%,
-    rgba(52, 5, 15, 0.74) 55%,
-    rgba(82, 8, 22, 0.76) 100%
+    rgba(62, 8, 20, 0.82) 0%,
+    rgba(28, 4, 10, 0.8) 55%,
+    rgba(46, 6, 15, 0.8) 100%
   );
   --color-glass-border: rgba(255, 115, 138, 0.26);
   --color-glass-border-strong: rgba(255, 125, 146, 0.44);

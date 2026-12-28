@@ -103,28 +103,28 @@ export default function HeroProjectBackdrop() {
         <MarqueeTrack items={ROW_3} animClass="animate-marquee-left-slow" />
       </div>
 
-      {/* Calibrated Glossy Crimson Readability Veil */}
+      {/* Calibrated Moody Dark-Red Readability Veil */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            'linear-gradient(90deg, rgba(46, 3, 12, 0.88) 0%, rgba(72, 5, 18, 0.78) 42%, rgba(92, 6, 22, 0.48) 72%, rgba(44, 3, 11, 0.68) 100%)',
+            'linear-gradient(90deg, rgba(22, 3, 7, 0.9) 0%, rgba(36, 4, 10, 0.8) 42%, rgba(52, 5, 14, 0.5) 72%, rgba(20, 2, 6, 0.74) 100%)',
         }}
       />
 
-      {/* Top & Bottom Edge Soft Fade into Crimson Base */}
+      {/* Top & Bottom Edge Soft Fade into Dark-Red Base */}
       <div
         className="absolute inset-x-0 top-0 h-32"
         style={{
           background:
-            'linear-gradient(180deg, rgba(43, 3, 10, 0.85) 0%, rgba(43, 3, 10, 0) 100%)',
+            'linear-gradient(180deg, rgba(22, 3, 7, 0.88) 0%, rgba(22, 3, 7, 0) 100%)',
         }}
       />
       <div
         className="absolute inset-x-0 bottom-0 h-36"
         style={{
           background:
-            'linear-gradient(0deg, rgba(43, 3, 10, 0.9) 0%, rgba(43, 3, 10, 0) 100%)',
+            'linear-gradient(0deg, rgba(22, 3, 7, 0.92) 0%, rgba(22, 3, 7, 0) 100%)',
         }}
       />
     </div>
