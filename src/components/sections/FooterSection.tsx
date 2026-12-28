@@ -21,7 +21,7 @@ export default function FooterSection({ settings }: FooterSectionProps) {
       <div className="max-w-7xl mx-auto glass-panel-strong rounded-3xl px-6 md:px-8 py-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
         {/* Brand Row */}
         <div className="flex items-center gap-4">
-          <NexovaLogo size="sm" />
+          <NexovaLogo size="sm" showSubtitle />
           <p className="hidden sm:block text-xs text-[var(--color-text-muted)] pl-3 border-l border-[var(--color-glass-border)]">
             {settings.tagline || 'Where ideas go nova.'}
           </p>

@@ -127,18 +127,18 @@ export default function WorkSection({ projects }: WorkSectionProps) {
                     />
                   )}
 
-                  {/* Specular violet sheen on hover */}
+                  {/* Specular crimson sheen on hover */}
                   <div
                     aria-hidden="true"
                     className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"
                     style={{
                       background:
-                        'radial-gradient(circle at 30% 20%, rgba(123, 47, 242, 0.16), transparent 65%)',
+                        'radial-gradient(circle at 30% 20%, rgba(255, 30, 60, 0.24), transparent 65%)',
                     }}
                   />
 
                   <div className="absolute top-4 left-4 flex items-center gap-2">
-                    <span className="px-3 py-1 rounded-full text-[11px] font-bold bg-white/90 text-[var(--color-violet-deep)] shadow-xs">
+                    <span className="px-3 py-1 rounded-full text-[11px] font-bold bg-[#12080B]/90 border border-[var(--color-glass-border-strong)] text-white shadow-xs">
                       {CATEGORY_LABEL_MAP[project.category] || project.category}
                     </span>
                     {isPlaceholder ? (

@@ -129,7 +129,7 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
               {deliverables.map((item, i) => (
                 <li
                   key={i}
-                  className="flex items-start gap-3 rounded-2xl bg-white/65 border border-[var(--color-glass-border)] px-4 py-3 text-sm font-medium text-[var(--color-text-main)]"
+                  className="flex items-start gap-3 rounded-2xl bg-white/[0.04] border border-[var(--color-glass-border)] px-4 py-3 text-sm font-medium text-[var(--color-text-main)]"
                 >
                   <span
                     className="w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5 text-white"

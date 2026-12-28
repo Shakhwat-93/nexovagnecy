@@ -1,105 +1,67 @@
 'use client';
 
 import { useEffect, useId, useRef } from 'react';
-import { animate, createDrawable, createTimeline } from 'animejs';
+import { animate, createDrawable } from 'animejs';
 import { useReducedMotion } from '@/lib/motion/useReducedMotion';
 
 interface NexovaLogoProps {
   size?: 'sm' | 'md' | 'lg';
   showWordmark?: boolean;
-  drawOnMount?: boolean;
+  showSubtitle?: boolean;
   className?: string;
 }
 
 const SIZE_MAP = {
-  sm: { icon: 36, title: 'text-[17px]', sub: 'text-[15px]', gap: 'gap-2.5' },
-  md: { icon: 44, title: 'text-[21px]', sub: 'text-[19px]', gap: 'gap-3' },
-  lg: { icon: 64, title: 'text-[30px]', sub: 'text-[26px]', gap: 'gap-4' },
+  sm: { icon: 38, title: 'text-[17px]', sub: 'text-[15px]', tag: 'text-[8px]', gap: 'gap-2.5' },
+  md: { icon: 46, title: 'text-[21px]', sub: 'text-[19px]', tag: 'text-[9px]', gap: 'gap-3' },
+  lg: { icon: 62, title: 'text-[28px]', sub: 'text-[25px]', tag: 'text-[10px]', gap: 'gap-4' },
 };
 
 /**
- * Animated "Nexova Hub" folded-ribbon N logo.
- * Uses Anime.js v4 for entrance ribbon draw, glossy sheen sweep, and hover micro-choreography.
+ * Official Obsidian + Glowing Crimson Red "Nexova Hub — Digital Services" Logo.
+ * Rounded obsidian square badge with glowing red rim, stylized split crimson N,
+ * and bold white stacked wordmark.
  */
 export default function NexovaLogo({
   size = 'sm',
   showWordmark = true,
-  drawOnMount = false,
+  showSubtitle = false,
   className = '',
 }: NexovaLogoProps) {
   const uid = useId().replace(/:/g, '');
   const reducedMotion = useReducedMotion();
-  const rootRef = useRef<HTMLDivElement>(null);
-  const strokeRef = useRef<SVGPathElement>(null);
-  const sheenRef = useRef<SVGPathElement>(null);
   const iconRef = useRef<SVGSVGElement>(null);
-  const word1Ref = useRef<HTMLSpanElement>(null);
-  const word2Ref = useRef<HTMLSpanElement>(null);
+  const sheenRef = useRef<SVGPathElement>(null);
 
   const dims = SIZE_MAP[size];
 
   useEffect(() => {
-    if (reducedMotion) return;
-
-    const cleanups: Array<() => void> = [];
-
-    // Entrance ribbon draw + wordmark reveal (used in Preloader / hero mounts)
-    if (drawOnMount && strokeRef.current) {
-      const drawable = createDrawable(strokeRef.current);
-      const tl = createTimeline({ defaults: { ease: 'outExpo' } });
-      tl.add(drawable, {
-        draw: ['0 0', '0 1'],
-        duration: 850,
-      });
-      if (word1Ref.current) {
-        tl.add(
-          word1Ref.current,
-          { opacity: [0, 1], translateY: [10, 0], duration: 480 },
-          '-=420'
-        );
-      }
-      if (word2Ref.current) {
-        tl.add(
-          word2Ref.current,
-          { opacity: [0, 1], translateY: [10, 0], duration: 480 },
-          '-=360'
-        );
-      }
-      cleanups.push(() => tl.pause());
-    }
-
-    // Subtle continuous specular light pulse along the diagonal N ribbon fold
-    if (sheenRef.current) {
-      const sheenDrawable = createDrawable(sheenRef.current);
-      const loopAnim = animate(sheenDrawable, {
-        draw: ['0 0', '0.15 0.55', '0.85 1', '1 1'],
-        opacity: [0, 0.95, 0.95, 0],
-        duration: 2800,
-        loop: true,
-        loopDelay: 1800,
-        ease: 'inOutSine',
-      });
-      cleanups.push(() => loopAnim.pause());
-    }
-
+    if (reducedMotion || !sheenRef.current) return;
+    const sheenDrawable = createDrawable(sheenRef.current);
+    const loopAnim = animate(sheenDrawable, {
+      draw: ['0 0', '0.15 0.55', '0.85 1', '1 1'],
+      opacity: [0, 0.95, 0.95, 0],
+      duration: 2600,
+      loop: true,
+      loopDelay: 1800,
+      ease: 'inOutSine',
+    });
     return () => {
-      cleanups.forEach((fn) => fn());
+      loopAnim.pause();
     };
-  }, [drawOnMount, reducedMotion]);
+  }, [reducedMotion]);
 
   const handleMouseEnter = () => {
     if (reducedMotion || !iconRef.current) return;
     animate(iconRef.current, {
-      scale: [1, 1.09, 1.03],
-      rotate: [0, -4, 0],
-      duration: 460,
+      scale: [1, 1.08, 1.03],
+      duration: 420,
       ease: 'outElastic(1, 0.7)',
     });
   };
 
   return (
     <div
-      ref={rootRef}
       onMouseEnter={handleMouseEnter}
       className={`inline-flex items-center ${dims.gap} select-none ${className}`}
     >
@@ -111,96 +73,73 @@ export default function NexovaLogo({
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="shrink-0 will-change-transform drop-shadow-[0_6px_14px_rgba(123,47,242,0.22)]"
+        className="shrink-0 will-change-transform drop-shadow-[0_0_16px_rgba(255,30,60,0.45)]"
       >
         <defs>
-          <linearGradient id={`nv-left-${uid}`} x1="16" y1="22" x2="40" y2="104" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#4A12B0" />
-            <stop offset="52%" stopColor="#7B2FF2" />
-            <stop offset="100%" stopColor="#5D1CD6" />
+          <linearGradient id={`nx-bg-${uid}`} x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#160C10" />
+            <stop offset="100%" stopColor="#090608" />
           </linearGradient>
-          <linearGradient id={`nv-right-${uid}`} x1="82" y1="16" x2="104" y2="100" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#5A18CE" />
-            <stop offset="55%" stopColor="#8A3FFC" />
-            <stop offset="100%" stopColor="#4B12B5" />
+          <linearGradient id={`nx-rim-${uid}`} x1="8" y1="8" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#FF5A70" />
+            <stop offset="50%" stopColor="#FF1E3C" />
+            <stop offset="100%" stopColor="#99001A" />
           </linearGradient>
-          <linearGradient id={`nv-diag-${uid}`} x1="18" y1="20" x2="102" y2="102" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#A66BFF" />
-            <stop offset="48%" stopColor="#7B2FF2" />
-            <stop offset="100%" stopColor="#5A17CC" />
-          </linearGradient>
-          <linearGradient id={`nv-sheen-${uid}`} x1="16" y1="18" x2="104" y2="104" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.95" />
-            <stop offset="50%" stopColor="#DFD0FF" stopOpacity="0.9" />
-            <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0.7" />
+          <linearGradient id={`nx-red-${uid}`} x1="24" y1="22" x2="96" y2="98" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#FF4F66" />
+            <stop offset="52%" stopColor="#FF1E3C" />
+            <stop offset="100%" stopColor="#D60626" />
           </linearGradient>
         </defs>
 
-        {/* Left Pillar with inner fold depth */}
-        <path
-          d="M16 32 C16 20 26 16 34 22 L40 27 L40 94 C40 100 35 104 29 104 L23 104 C18 104 16 100 16 94 Z"
-          fill={`url(#nv-left-${uid})`}
-        />
-        {/* Left Inner Fold Shadow */}
-        <path
-          d="M16 44 C16 34 24 30 33 37 L40 44 L40 94 C40 100 35 104 29 104 L25 104 C28 100 29 94 29 86 L29 44 C29 38 22 36 16 44 Z"
-          fill="#3B0F8C"
-          fillOpacity="0.34"
-        />
-
-        {/* Right Pillar */}
-        <path
-          d="M80 24 C80 18 84 16 90 16 L97 16 C102 16 104 20 104 26 L104 88 C104 100 94 105 84 98 L80 94 Z"
-          fill={`url(#nv-right-${uid})`}
-        />
-        {/* Right Inner Fold Highlight */}
-        <path
-          d="M93 26 C93 20 97 17 104 18 L104 78 C104 84 97 86 91 80 L93 26 Z"
-          fill="#B79CFF"
-          fillOpacity="0.32"
+        {/* Rounded Obsidian Square Badge with Crimson Rim */}
+        <rect
+          x="6"
+          y="6"
+          width="108"
+          height="108"
+          rx="26"
+          fill={`url(#nx-bg-${uid})`}
+          stroke={`url(#nx-rim-${uid})`}
+          strokeWidth="3.5"
         />
 
-        {/* Flowing Diagonal Ribbon connecting Left Top to Right Bottom */}
+        {/* Stylized Split Crimson N — Left Stem + Diagonal Bar */}
         <path
-          d="M16 34 C16 20 29 13 40 22 L95 74 C101 80 104 84 104 90 C104 101 91 108 80 99 L26 47 C20 41 16 39 16 34 Z"
-          fill={`url(#nv-diag-${uid})`}
+          d="M28 92 V32 C28 26 35 23 39 28 L87 82 C91 86 88 94 82 94 H77 C74 94 71 92 69 90 L44 61 V90 C44 93 42 95 39 95 H31 C29 95 28 94 28 92 Z"
+          fill={`url(#nx-red-${uid})`}
         />
 
-        {/* Crisp Ribbon Edge Highlight */}
+        {/* Detached Upper-Right Crimson Pillar */}
         <path
-          ref={strokeRef}
-          d="M17 36 C19 25 29 21 38 29 L88 76 C95 82 101 81 103 75"
-          stroke="#E5DAFF"
-          strokeWidth="2.4"
-          strokeLinecap="round"
-          strokeOpacity="0.72"
+          d="M74 26 H88 C91 26 93 28 93 31 V64 C93 68 88 70 85 67 L74 54 V26 Z"
+          fill={`url(#nx-red-${uid})`}
         />
 
-        {/* Animated Specular Sheen Sweep */}
+        {/* Animated Crimson Specular Sweep */}
         <path
           ref={sheenRef}
-          d="M20 31 C24 22 33 21 41 28 L89 74 C96 81 101 83 102 89"
-          stroke={`url(#nv-sheen-${uid})`}
-          strokeWidth="3.2"
+          d="M35 30 L84 84"
+          stroke="#FFD6DC"
+          strokeWidth="3"
           strokeLinecap="round"
           opacity="0"
         />
       </svg>
 
       {showWordmark ? (
-        <span className="flex flex-col leading-[0.94] tracking-[-0.03em]">
-          <span
-            ref={word1Ref}
-            className={`font-display font-bold ${dims.title} text-[var(--color-violet-hero)]`}
-          >
+        <span className="flex flex-col leading-[0.95] tracking-[-0.02em]">
+          <span className={`font-display font-bold ${dims.title} text-white`}>
             Nexova
           </span>
-          <span
-            ref={word2Ref}
-            className={`font-display font-bold ${dims.sub} text-[var(--color-text-main)]`}
-          >
+          <span className={`font-display font-bold ${dims.sub} text-white`}>
             Hub
           </span>
+          {showSubtitle ? (
+            <span className={`${dims.tag} font-semibold uppercase tracking-[0.22em] text-[var(--color-text-muted)] mt-1`}>
+              Digital Services
+            </span>
+          ) : null}
         </span>
       ) : null}
     </div>

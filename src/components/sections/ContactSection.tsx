@@ -92,7 +92,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
       {/* Dreamy Ambient Looping Motion Scene behind Contact CTA */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.11] mix-blend-multiply"
+        className="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.14] mix-blend-screen"
         style={{
           maskImage: 'radial-gradient(ellipse 75% 70% at 50% 50%, black 20%, transparent 76%)',
           WebkitMaskImage: 'radial-gradient(ellipse 75% 70% at 50% 50%, black 20%, transparent 76%)',
@@ -231,7 +231,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="আপনার পূর্ণ নাম লিখুন"
-                      className="w-full rounded-xl bg-white/85 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)]"
+                      className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)] placeholder:text-[var(--color-text-subtle)]"
                     />
                   </div>
                   <div>
@@ -245,7 +245,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@company.com"
-                      className="w-full rounded-xl bg-white/85 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)]"
+                      className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)] placeholder:text-[var(--color-text-subtle)]"
                     />
                   </div>
                 </div>
@@ -259,7 +259,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                       id="contact-service"
                       value={service}
                       onChange={(e) => setService(e.target.value)}
-                      className="w-full rounded-xl bg-white/85 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)]"
+                      className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)] placeholder:text-[var(--color-text-subtle)]"
                     >
                       {SERVICE_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>
@@ -277,7 +277,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                       id="contact-budget"
                       value={budget}
                       onChange={(e) => setBudget(e.target.value)}
-                      className="w-full rounded-xl bg-white/85 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)]"
+                      className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)] placeholder:text-[var(--color-text-subtle)]"
                     >
                       {BUDGET_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>

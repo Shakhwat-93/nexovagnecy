@@ -1,24 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
   <defs>
-    <linearGradient id="nl" x1="16" y1="22" x2="40" y2="104" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4A12B0"/>
-      <stop offset="52%" stop-color="#7B2FF2"/>
-      <stop offset="100%" stop-color="#5D1CD6"/>
+    <linearGradient id="bg" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#160C10"/>
+      <stop offset="100%" stop-color="#090608"/>
     </linearGradient>
-    <linearGradient id="nr" x1="82" y1="16" x2="104" y2="100" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5A18CE"/>
-      <stop offset="55%" stop-color="#8A3FFC"/>
-      <stop offset="100%" stop-color="#4B12B5"/>
+    <linearGradient id="rim" x1="8" y1="8" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A70"/>
+      <stop offset="50%" stop-color="#FF1E3C"/>
+      <stop offset="100%" stop-color="#99001A"/>
     </linearGradient>
-    <linearGradient id="nd" x1="18" y1="20" x2="102" y2="102" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A66BFF"/>
-      <stop offset="48%" stop-color="#7B2FF2"/>
-      <stop offset="100%" stop-color="#5A17CC"/>
+    <linearGradient id="red" x1="24" y1="22" x2="96" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4F66"/>
+      <stop offset="52%" stop-color="#FF1E3C"/>
+      <stop offset="100%" stop-color="#D60626"/>
     </linearGradient>
   </defs>
-  <rect width="120" height="120" rx="28" fill="#F7F6FB"/>
-  <path d="M16 32 C16 20 26 16 34 22 L40 27 L40 94 C40 100 35 104 29 104 L23 104 C18 104 16 100 16 94 Z" fill="url(#nl)"/>
-  <path d="M80 24 C80 18 84 16 90 16 L97 16 C102 16 104 20 104 26 L104 88 C104 100 94 105 84 98 L80 94 Z" fill="url(#nr)"/>
-  <path d="M16 34 C16 20 29 13 40 22 L95 74 C101 80 104 84 104 90 C104 101 91 108 80 99 L26 47 C20 41 16 39 16 34 Z" fill="url(#nd)"/>
-  <path d="M17 36 C19 25 29 21 38 29 L88 76 C95 82 101 81 103 75" stroke="#E5DAFF" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.78"/>
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="url(#bg)" stroke="url(#rim)" stroke-width="3.5"/>
+  <path d="M28 92 V32 C28 26 35 23 39 28 L87 82 C91 86 88 94 82 94 H77 C74 94 71 92 69 90 L44 61 V90 C44 93 42 95 39 95 H31 C29 95 28 94 28 92 Z" fill="url(#red)"/>
+  <path d="M74 26 H88 C91 26 93 28 93 31 V64 C93 68 88 70 85 67 L74 54 V26 Z" fill="url(#red)"/>
 </svg>

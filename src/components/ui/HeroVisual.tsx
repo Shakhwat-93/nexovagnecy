@@ -45,21 +45,21 @@ export default function HeroVisual() {
         <circle cx="46" cy="230" r="3.5" fill="var(--color-lavender-accent)" />
       </svg>
 
-      {/* Main Focal Liquid Amethyst Disk */}
+      {/* Main Focal Crimson Laser Disk */}
       <div
         ref={stageRef}
         className="relative w-[80%] h-[80%] rounded-full transition-transform duration-300 ease-out will-change-transform flex items-center justify-center"
         style={{
           background: 'var(--gradient-violet-disk)',
-          boxShadow: '0 28px 70px -16px rgba(115, 40, 232, 0.44)',
+          boxShadow: '0 28px 80px -12px rgba(255, 30, 60, 0.52)',
         }}
       >
         {/* Center Square Studio Showcase Card playing Nexova Showreel Scene in seamless loop */}
         <div
-          className="relative w-[78%] aspect-square rounded-[26px] p-2 bg-white/90 border border-[var(--color-glass-border-strong)] overflow-hidden"
+          className="relative w-[78%] aspect-square rounded-[26px] p-2 bg-[#12080B]/95 border border-[var(--color-glass-border-strong)] overflow-hidden"
           style={{ boxShadow: 'var(--shadow-lg)' }}
         >
-          <div className="relative w-full h-full rounded-[19px] overflow-hidden bg-[#140B29]">
+          <div className="relative w-full h-full rounded-[19px] overflow-hidden bg-[#090507]">
             <ViewportVideo
               src="/media/scenes/hero-scene.mp4"
               poster="/media/scenes/hero-poster.jpg"
@@ -67,7 +67,7 @@ export default function HeroVisual() {
               eager
               className="w-full h-full object-cover"
             />
-            <span className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-white/85 backdrop-blur-md text-[10px] font-bold text-[var(--color-violet-deep)] flex items-center gap-1.5">
+            <span className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-[#12080B]/85 border border-[var(--color-glass-border-strong)] backdrop-blur-md text-[10px] font-bold text-white flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-violet-hero)] animate-pulse" />
               লাইভ রিল
             </span>

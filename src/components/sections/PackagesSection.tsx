@@ -52,7 +52,7 @@ export default function PackagesSection({ packages }: PackagesSectionProps) {
                 data-reveal-item
                 className={`relative rounded-[30px] p-7 md:p-8 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1.5 ${
                   highlighted
-                    ? 'glass-panel-strong ring-2 ring-[var(--color-violet-hero)] shadow-[0_28px_70px_-18px_rgba(115,40,232,0.28)]'
+                    ? 'glass-panel-strong ring-2 ring-[var(--color-violet-hero)] shadow-[0_28px_72px_-16px_rgba(255,30,60,0.34)]'
                     : 'glass-panel-strong'
                 }`}
               >

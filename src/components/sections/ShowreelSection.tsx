@@ -149,7 +149,7 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
                       type="button"
                       onClick={togglePlay}
                       aria-label={playing ? 'Pause showreel' : 'Play showreel'}
-                      className="w-11 h-11 rounded-full bg-white/85 text-[var(--color-text-main)] hover:bg-white flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-full bg-[#160A0F]/85 border border-[var(--color-glass-border-strong)] text-white hover:bg-[var(--color-violet-hero)] flex items-center justify-center transition-colors cursor-pointer"
                     >
                       {playing ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4 ml-0.5" />}
                     </button>
@@ -157,13 +157,13 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
                       type="button"
                       onClick={toggleMute}
                       aria-label={muted ? 'Unmute showreel' : 'Mute showreel'}
-                      className="w-11 h-11 rounded-full bg-white/85 text-[var(--color-text-main)] hover:bg-white flex items-center justify-center transition-colors cursor-pointer"
+                      className="w-11 h-11 rounded-full bg-[#160A0F]/85 border border-[var(--color-glass-border-strong)] text-white hover:bg-[var(--color-violet-hero)] flex items-center justify-center transition-colors cursor-pointer"
                     >
                       {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
                     </button>
                   </>
                 ) : (
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-white/85 text-[var(--color-violet-deep)] px-3.5 py-1.5 text-xs font-semibold">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#160A0F]/85 border border-[var(--color-glass-border-strong)] text-white px-3.5 py-1.5 text-xs font-semibold">
                     <Film className="w-3.5 h-3.5" />
                     Replace in /admin
                   </span>

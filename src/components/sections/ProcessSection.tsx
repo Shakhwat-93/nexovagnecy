@@ -89,8 +89,9 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
             />
             <defs>
               <linearGradient id="processGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stopColor="#7B2FF2" />
-                <stop offset="100%" stopColor="#3B0F8C" />
+                <stop offset="0%" stopColor="#FF4D64" />
+                <stop offset="50%" stopColor="#FF1E3C" />
+                <stop offset="100%" stopColor="#A3001E" />
               </linearGradient>
             </defs>
           </svg>
@@ -106,9 +107,9 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
                 <div className="flex items-center justify-between mb-6">
                   <div
                     data-reveal-icon
-                    className="relative flex items-center justify-center w-11 h-11 rounded-full bg-white border-2 border-[var(--color-violet-hero)] shadow-xs"
+                    className="relative flex items-center justify-center w-11 h-11 rounded-full bg-[#140A0E] border-2 border-[var(--color-violet-hero)] shadow-xs"
                   >
-                    <span className="font-display text-sm font-bold text-[var(--color-violet-deep)]">
+                    <span className="font-display text-sm font-bold text-white">
                       {step.step_number || `0${idx + 1}`}
                     </span>
                   </div>

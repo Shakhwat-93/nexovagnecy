@@ -350,7 +350,7 @@ export default function AdminDashboard() {
                 onChange={(e) => setPassword(e.target.value)}
                 required
                 placeholder="Enter studio admin password"
-                className="w-full rounded-xl bg-white/80 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)] focus:border-[var(--color-violet-hero)]"
+                className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-4 py-3 text-sm text-[var(--color-text-main)] focus:border-[var(--color-violet-hero)]"
               />
             </div>
 
@@ -387,7 +387,7 @@ export default function AdminDashboard() {
   return (
     <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-text-main)] flex flex-col lg:flex-row">
       {/* Sidebar */}
-      <aside className="w-full lg:w-72 shrink-0 border-b lg:border-b-0 lg:border-r border-[var(--color-glass-border)] bg-white/70 backdrop-blur-xl p-5 flex flex-col justify-between">
+      <aside className="w-full lg:w-72 shrink-0 border-b lg:border-b-0 lg:border-r border-[var(--color-glass-border)] bg-[#11080C]/85 backdrop-blur-xl p-5 flex flex-col justify-between">
         <div>
           <div className="flex items-center justify-between mb-6">
             <div>
@@ -558,14 +558,14 @@ export default function AdminDashboard() {
                       rows={2}
                       value={row.value || ''}
                       onChange={(e) => updateRowField('site_settings', idx, 'value', e.target.value)}
-                      className="w-full rounded-xl bg-white/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2.5 text-sm text-[var(--color-text-main)]"
+                      className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2.5 text-sm text-[var(--color-text-main)]"
                     />
                   ) : (
                     <input
                       type="text"
                       value={row.value || ''}
                       onChange={(e) => updateRowField('site_settings', idx, 'value', e.target.value)}
-                      className="w-full rounded-xl bg-white/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2.5 text-sm text-[var(--color-text-main)]"
+                      className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2.5 text-sm text-[var(--color-text-main)]"
                     />
                   )}
                 </div>
@@ -615,13 +615,13 @@ export default function AdminDashboard() {
                           rows={2}
                           value={row[field.key] || ''}
                           onChange={(e) => updateRowField(activeTab, idx, field.key, e.target.value)}
-                          className="w-full rounded-xl bg-white/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2 text-sm text-[var(--color-text-main)]"
+                          className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2 text-sm text-[var(--color-text-main)]"
                         />
                       ) : field.type === 'select' ? (
                         <select
                           value={row[field.key] || field.options?.[0] || ''}
                           onChange={(e) => updateRowField(activeTab, idx, field.key, e.target.value)}
-                          className="w-full rounded-xl bg-white/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2 text-sm text-[var(--color-text-main)]"
+                          className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2 text-sm text-[var(--color-text-main)]"
                         >
                           {field.options?.map((opt) => (
                             <option key={opt} value={opt}>
@@ -634,7 +634,7 @@ export default function AdminDashboard() {
                           type="text"
                           value={row[field.key] || ''}
                           onChange={(e) => updateRowField(activeTab, idx, field.key, e.target.value)}
-                          className="w-full rounded-xl bg-white/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2 text-sm text-[var(--color-text-main)]"
+                          className="w-full rounded-xl bg-[#13090D]/90 border border-[var(--color-glass-border-strong)] px-3.5 py-2 text-sm text-[var(--color-text-main)]"
                         />
                       )}
                     </div>

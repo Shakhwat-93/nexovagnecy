@@ -241,10 +241,10 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
 
                         {/* Format & Size Pills */}
                         <div className="absolute top-3 left-3 flex items-center gap-1.5">
-                          <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/90 text-[var(--color-violet-deep)]">
+                          <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#12080B]/90 border border-[var(--color-glass-border-strong)] text-white">
                             {video.aspect}
                           </span>
-                          <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-[#1A1033]/65 text-white backdrop-blur-sm">
+                          <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-[#090507]/80 text-[var(--color-text-muted)] backdrop-blur-sm">
                             {video.sizeMb}
                           </span>
                         </div>
@@ -318,7 +318,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-5xl glass-panel-strong bg-white/95 rounded-[28px] overflow-hidden shadow-2xl"
+            className="w-full max-w-5xl glass-panel-strong bg-[#11080B]/95 rounded-[28px] overflow-hidden shadow-2xl"
           >
             {/* Modal Header */}
             <div className="px-5 md:px-7 py-4 border-b border-[var(--color-glass-border)] flex items-center justify-between gap-4">

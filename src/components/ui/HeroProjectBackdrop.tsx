@@ -58,7 +58,7 @@ function MarqueeTrack({
       {track.map((item, idx) => (
         <div
           key={`${item.id}-${idx}`}
-          className="relative w-[220px] sm:w-[260px] md:w-[300px] aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--color-glass-border)] bg-white/80 shadow-xs shrink-0"
+          className="relative w-[220px] sm:w-[260px] md:w-[300px] aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--color-glass-border)] bg-[#140A0E]/85 shadow-xs shrink-0"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -97,34 +97,34 @@ export default function HeroProjectBackdrop() {
       className="pointer-events-none absolute inset-0 overflow-hidden select-none"
     >
       {/* Angled 3-Row Gliding Project Gallery */}
-      <div className="absolute -inset-x-24 -inset-y-10 flex flex-col justify-center gap-4 -rotate-3 scale-[1.04] opacity-[0.34] md:opacity-[0.38]">
+      <div className="absolute -inset-x-24 -inset-y-10 flex flex-col justify-center gap-4 -rotate-3 scale-[1.04] opacity-[0.26] md:opacity-[0.3]">
         <MarqueeTrack items={ROW_1} animClass="animate-marquee-left" />
         <MarqueeTrack items={ROW_2} animClass="animate-marquee-right" />
         <MarqueeTrack items={ROW_3} animClass="animate-marquee-left-slow" />
       </div>
 
-      {/* Calibrated Luminous White + Soft Amethyst Readability Veil (stronger on left text zone) */}
+      {/* Calibrated Obsidian Noir + Deep Crimson Readability Veil */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            'linear-gradient(90deg, rgba(248, 246, 252, 0.96) 0%, rgba(248, 246, 252, 0.9) 38%, rgba(248, 246, 252, 0.58) 68%, rgba(248, 246, 252, 0.72) 100%)',
+            'linear-gradient(90deg, rgba(7, 5, 8, 0.96) 0%, rgba(12, 6, 9, 0.88) 40%, rgba(16, 7, 11, 0.56) 72%, rgba(7, 5, 8, 0.78) 100%)',
         }}
       />
 
-      {/* Top & Bottom Edge Soft Fade into Page Base */}
+      {/* Top & Bottom Edge Soft Fade into Obsidian Base */}
       <div
         className="absolute inset-x-0 top-0 h-32"
         style={{
           background:
-            'linear-gradient(180deg, var(--color-bg-base) 0%, rgba(248, 246, 252, 0) 100%)',
+            'linear-gradient(180deg, var(--color-bg-base) 0%, rgba(7, 5, 8, 0) 100%)',
         }}
       />
       <div
         className="absolute inset-x-0 bottom-0 h-36"
         style={{
           background:
-            'linear-gradient(0deg, var(--color-bg-base) 0%, rgba(248, 246, 252, 0) 100%)',
+            'linear-gradient(0deg, var(--color-bg-base) 0%, rgba(7, 5, 8, 0) 100%)',
         }}
       />
     </div>
