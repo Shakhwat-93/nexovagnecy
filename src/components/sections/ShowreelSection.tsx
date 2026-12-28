@@ -101,7 +101,7 @@ export default function ShowreelSection({ settings }: ShowreelSectionProps) {
             {settings.showreel_subtitle}
           </p>
           <MagneticButton href="/demo" variant="primary">
-            সব ৯৯টি ভিডিও ডেমো দেখুন
+            সব ২৩৫টি ভিডিও ডেমো দেখুন
             <ArrowUpRight className="w-4 h-4" />
           </MagneticButton>
         </div>

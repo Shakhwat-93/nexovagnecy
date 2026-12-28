@@ -159,7 +159,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
 
             <MagneticButton href="/demo" variant="glass" className="text-sm md:text-base px-8 py-4">
               <Play className="w-4 h-4 text-[var(--color-violet-hero)]" />
-              ৯৯+ ভিডিও ডেমো দেখুন
+              ২৩৫+ ভিডিও ডেমো দেখুন
             </MagneticButton>
           </div>
 

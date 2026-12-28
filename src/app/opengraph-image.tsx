@@ -78,7 +78,7 @@ export default function OpenGraphImage() {
             color: '#FF6E82',
           }}
         >
-          <span>99+ Live Video Demos at /demo</span>
+          <span>235+ Live Video Demos at /demo</span>
           <span>WhatsApp: +880 1540-400247</span>
         </div>
       </div>

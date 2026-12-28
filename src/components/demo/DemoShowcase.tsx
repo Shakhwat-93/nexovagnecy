@@ -11,6 +11,7 @@ import {
   Film,
   FolderOpen,
   Play,
+  Search,
   X,
 } from 'lucide-react';
 import {
@@ -34,6 +35,8 @@ interface DemoShowcaseProps {
 
 export default function DemoShowcase({ settings }: DemoShowcaseProps) {
   const [selectedSection, setSelectedSection] = useState<string>('all');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
   const [activeVideo, setActiveVideo] = useState<{
     video: DemoVideo;
     sectionTitle: string;
@@ -50,10 +53,29 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
     []
   );
 
-  const visibleSections =
-    selectedSection === 'all'
-      ? DEMO_SECTIONS
-      : DEMO_SECTIONS.filter((s) => s.id === selectedSection);
+  const normalizedQuery = searchQuery.trim().toLowerCase();
+
+  const visibleSections = useMemo(() => {
+    const base =
+      selectedSection === 'all'
+        ? DEMO_SECTIONS
+        : DEMO_SECTIONS.filter((s) => s.id === selectedSection);
+
+    if (!normalizedQuery) return base;
+
+    return base
+      .map((sec) => ({
+        ...sec,
+        videos: sec.videos.filter(
+          (v) =>
+            v.title.toLowerCase().includes(normalizedQuery) ||
+            v.fileName.toLowerCase().includes(normalizedQuery) ||
+            sec.title.toLowerCase().includes(normalizedQuery) ||
+            sec.shortLabel.toLowerCase().includes(normalizedQuery)
+        ),
+      }))
+      .filter((sec) => sec.videos.length > 0);
+  }, [selectedSection, normalizedQuery]);
 
   const totalCount = allVideos.length;
 
@@ -132,43 +154,75 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
             </div>
           </div>
 
-          {/* Sticky Category Filter Bar */}
-          <div className="sticky top-20 z-30 mb-12 py-3 -mx-2 px-2">
-            <div className="glass-panel-strong rounded-2xl p-2 flex items-center gap-2 overflow-x-auto no-scrollbar">
-              <button
-                type="button"
-                onClick={() => setSelectedSection('all')}
-                className={`shrink-0 px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
-                  selectedSection === 'all'
-                    ? 'btn-nova-primary text-white'
-                    : 'text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)] hover:bg-[var(--color-violet-subtle)]'
-                }`}
-              >
-                সব ফোল্ডার ({totalCount})
-              </button>
-              {DEMO_SECTIONS.map((sec) => {
-                const active = selectedSection === sec.id;
-                return (
-                  <button
-                    key={sec.id}
-                    type="button"
-                    onClick={() => setSelectedSection(sec.id)}
-                    className={`shrink-0 px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
-                      active
-                        ? 'btn-nova-primary text-white'
-                        : 'text-[var(--color-text-muted)] hover:text-[var(--color-violet-hero)] hover:bg-[var(--color-violet-subtle)]'
-                    }`}
-                  >
-                    {sec.shortLabel} ({sec.videos.length})
-                  </button>
-                );
-              })}
+          {/* Sticky Category Filter & Search Bar */}
+          <div className="sticky top-20 z-30 mb-12 py-3 -mx-2 px-2 space-y-2.5">
+            <div className="glass-panel-strong rounded-2xl p-2 flex flex-col md:flex-row md:items-center gap-2">
+              <div className="flex items-center gap-2 overflow-x-auto no-scrollbar flex-1">
+                <button
+                  type="button"
+                  onClick={() => setSelectedSection('all')}
+                  className={`shrink-0 px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+                    selectedSection === 'all'
+                      ? 'btn-nova-primary text-white'
+                      : 'text-[var(--color-text-muted)] hover:text-white hover:bg-[var(--color-violet-subtle)]'
+                  }`}
+                >
+                  সব ফোল্ডার ({totalCount})
+                </button>
+                {DEMO_SECTIONS.map((sec) => {
+                  const active = selectedSection === sec.id;
+                  return (
+                    <button
+                      key={sec.id}
+                      type="button"
+                      onClick={() => setSelectedSection(sec.id)}
+                      className={`shrink-0 px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+                        active
+                          ? 'btn-nova-primary text-white'
+                          : 'text-[var(--color-text-muted)] hover:text-white hover:bg-[var(--color-violet-subtle)]'
+                      }`}
+                    >
+                      {sec.shortLabel} ({sec.videos.length})
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Instant Search Input */}
+              <div className="relative md:w-56 shrink-0">
+                <Search className="w-3.5 h-3.5 text-[var(--color-text-muted)] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <input
+                  type="search"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder="ডেমো খুঁজুন…"
+                  aria-label="ডেমো ভিডিও খুঁজুন"
+                  className="w-full rounded-xl bg-[#160307]/85 border border-[var(--color-glass-border)] pl-8 pr-3 py-2 text-xs text-white placeholder:text-[var(--color-text-subtle)] focus:border-[var(--color-violet-hero)]"
+                />
+              </div>
             </div>
           </div>
 
           {/* Folder-Wise Demo Sections */}
           <div className="space-y-20">
-            {visibleSections.map((section) => (
+            {visibleSections.length === 0 ? (
+              <div className="glass-panel-strong rounded-3xl p-12 text-center">
+                <p className="text-sm text-[var(--color-text-muted)]">
+                  &ldquo;{searchQuery}&rdquo; নামে কোনো ডেমো পাওয়া যায়নি। অন্য কোনো কিওয়ার্ড দিয়ে খুঁজুন।
+                </p>
+              </div>
+            ) : null}
+            {visibleSections.map((section) => {
+              const showAllInSection =
+                selectedSection !== 'all' ||
+                Boolean(normalizedQuery) ||
+                Boolean(expandedSections[section.id]);
+              const displayedVideos = showAllInSection
+                ? section.videos
+                : section.videos.slice(0, 9);
+              const hiddenCount = section.videos.length - displayedVideos.length;
+
+              return (
               <section key={section.id} id={section.id} data-reveal-section className="scroll-mt-32">
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-5 border-b border-[var(--color-glass-border)]" data-reveal-heading>
                   <div>
@@ -204,7 +258,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
 
                 {/* Video Cards Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {section.videos.map((video) => (
+                  {displayedVideos.map((video) => (
                     <button
                       key={video.id}
                       type="button"
@@ -269,8 +323,24 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                     </button>
                   ))}
                 </div>
+
+                {hiddenCount > 0 ? (
+                  <div className="mt-8 text-center">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setExpandedSections((prev) => ({ ...prev, [section.id]: true }))
+                      }
+                      className="btn-nova-glass rounded-full px-7 py-3 text-xs md:text-sm font-semibold inline-flex items-center gap-2 cursor-pointer"
+                    >
+                      এই ফোল্ডারের আরও {hiddenCount}টি ভিডিও দেখুন
+                      <ArrowUpRight className="w-4 h-4 text-[var(--color-violet-hero)]" />
+                    </button>
+                  </div>
+                ) : null}
               </section>
-            ))}
+              );
+            })}
           </div>
 
           {/* Bottom Conversion Banner */}
