@@ -160,8 +160,8 @@ export default function CatalogSection() {
                   onClick={() => setFilter(f.id)}
                   className={`px-4 py-2 rounded-full text-xs font-bold transition-all cursor-pointer ${
                     active
-                      ? 'bg-[#120E1D] text-white shadow-sm'
-                      : 'bg-[var(--color-surface)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)]'
+                      ? 'btn-nova-primary'
+                      : 'bg-[var(--color-surface)] border border-[var(--color-glass-border)] text-[var(--color-text-muted)] hover:text-white'
                   }`}
                 >
                   {f.label}
@@ -177,7 +177,7 @@ export default function CatalogSection() {
             <article
               key={item.id}
               data-reveal-item
-              className="group rounded-[26px] bg-white border border-[var(--color-glass-border)] p-3.5 shadow-[var(--shadow-sm)] hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between"
+              className="group rounded-[26px] glass-panel-strong p-3.5 hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between"
             >
               <div>
                 {/* Top Visual Box */}
@@ -199,11 +199,11 @@ export default function CatalogSection() {
                     />
                   )}
 
-                  {/* Top-left Category Pill & Top-right Dark Badge (exact reference) */}
-                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-bold bg-white/92 text-[#140E24] shadow-xs">
+                  {/* Top-left Category Pill & Top-right Crimson Badge */}
+                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#140307]/85 text-white border border-white/15 backdrop-blur-md">
                     {item.categoryLabel}
                   </span>
-                  <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#120E1D] text-white">
+                  <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#FF1E3C] text-white shadow-sm">
                     {item.badge}
                   </span>
                 </div>
@@ -246,7 +246,7 @@ export default function CatalogSection() {
               <div className="px-2 pb-1 flex items-center gap-2">
                 <Link
                   href={item.demoHref}
-                  className="flex-1 rounded-full py-2.5 px-3 text-xs font-bold bg-[var(--color-surface)] hover:bg-[#E7E2F6] text-[var(--color-text-main)] inline-flex items-center justify-center gap-1.5 transition-colors"
+                  className="flex-1 rounded-full py-2.5 px-3 text-xs font-bold btn-nova-glass inline-flex items-center justify-center gap-1.5"
                 >
                   <Play className="w-3 h-3 text-[var(--color-violet-hero)]" />
                   {item.demoHref.startsWith('/demo') ? 'ডেমো দেখুন' : 'বিস্তারিত'}

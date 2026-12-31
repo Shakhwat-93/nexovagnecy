@@ -15,7 +15,7 @@ export default function FooterSection({ settings }: FooterSectionProps) {
   const messengerUrl = settings.messenger_url || 'https://m.me/nexova';
 
   return (
-    <footer className="mt-10 border-t border-[var(--color-glass-border)] bg-white">
+    <footer className="mt-10 border-t border-[var(--color-glass-border)] bg-[#160308]">
       <div className="max-w-6xl mx-auto px-5 md:px-10 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
         {/* Brand Column */}
         <div className="md:col-span-5">

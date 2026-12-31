@@ -387,7 +387,7 @@ export default function AdminDashboard() {
   return (
     <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-text-main)] flex flex-col lg:flex-row">
       {/* Sidebar */}
-      <aside className="w-full lg:w-72 shrink-0 border-b lg:border-b-0 lg:border-r border-[var(--color-glass-border)] bg-white p-5 flex flex-col justify-between">
+      <aside className="w-full lg:w-72 shrink-0 border-b lg:border-b-0 lg:border-r border-[var(--color-glass-border)] bg-[var(--color-surface)] p-5 flex flex-col justify-between">
         <div>
           <div className="flex items-center justify-between mb-6">
             <div>

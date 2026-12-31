@@ -19,12 +19,12 @@ export default function AboutBentoSection() {
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.24] text-[var(--color-text-main)]">
             একটি ক্রিয়েটিভ ডিজিটাল পার্টনার যা আপনার ব্র্যান্ডকে করে{' '}
-            <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#EDE9FE] text-[var(--color-violet-hero)] align-middle mx-1">
+            <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#FF1E3C]/20 border border-[#FF1E3C]/40 text-[#FF5C74] align-middle mx-1">
               <Sparkles className="w-4 h-4" />
             </span>{' '}
             আরও শক্তিশালী{' '}
             <span className="text-[var(--color-text-subtle)] font-semibold">এবং</span>{' '}
-            <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#7328E8] text-white align-middle mx-1">
+            <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#FF1E3C] text-white align-middle mx-1">
               <Zap className="w-4 h-4" />
             </span>{' '}
             <span className="text-gradient-nova">সুপারফাস্ট</span>
@@ -55,17 +55,17 @@ export default function AboutBentoSection() {
               <Link
                 href="/demo"
                 aria-label="ডেমো দেখুন"
-                className="w-9 h-9 rounded-full bg-white text-[#140E24] flex items-center justify-center hover:scale-105 transition-transform"
+                className="w-9 h-9 rounded-full bg-white text-[#1A0308] flex items-center justify-center hover:scale-105 transition-transform"
               >
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>
 
-            <div className="relative z-10 rounded-2xl bg-white/95 backdrop-blur-md p-5 text-[#140E24] shadow-md">
-              <p className="font-display text-3xl font-extrabold text-[var(--color-violet-hero)] leading-none mb-1.5">
+            <div className="relative z-10 rounded-2xl bg-[#1A0308]/88 border border-white/15 backdrop-blur-md p-5 text-white shadow-md">
+              <p className="font-display text-3xl font-extrabold text-[#FF4B64] leading-none mb-1.5">
                 ২৩৫+
               </p>
-              <p className="text-xs font-medium text-[var(--color-text-muted)] leading-relaxed">
+              <p className="text-xs font-medium text-white/80 leading-relaxed">
                 আসল মোশন গ্রাফিক্স, প্রোমো ভিডিও ও কমার্শিয়াল ডেমো — ৯টি আলাদা ইন্ডাস্ট্রি ক্যাটাগরিতে।
               </p>
             </div>
@@ -95,8 +95,8 @@ export default function AboutBentoSection() {
                     key={tag}
                     className={`w-9 h-9 rounded-full text-[10px] font-bold flex items-center justify-center border-2 border-[var(--color-surface)] ${
                       i % 2 === 0
-                        ? 'bg-[#140E24] text-white'
-                        : 'bg-[var(--color-violet-hero)] text-white'
+                        ? 'bg-[#330712] text-white'
+                        : 'bg-[#FF1E3C] text-white'
                     }`}
                   >
                     {tag}
@@ -120,7 +120,7 @@ export default function AboutBentoSection() {
                   <p className="text-xs font-semibold text-white/80">
                     অল-ইন-ওয়ান প্রোমো ভিডিও
                   </p>
-                  <Film className="w-4 h-4 text-[#E9D5FF]" />
+                  <Film className="w-4 h-4 text-[#FFD6DE]" />
                 </div>
                 <p className="font-display text-5xl font-extrabold tracking-tight text-white">
                   ৳৯৯৯
@@ -131,9 +131,9 @@ export default function AboutBentoSection() {
               </p>
             </div>
 
-            <div className="rounded-[22px] bg-[#120E1D] text-white px-6 py-5 flex items-center justify-between gap-3 shadow-sm">
+            <div className="rounded-[22px] bg-[#24050D] border border-[var(--color-glass-border)] text-white px-6 py-5 flex items-center justify-between gap-3 shadow-sm">
               <div>
-                <p className="text-[10px] font-bold uppercase tracking-widest text-[#C4B5FD]">
+                <p className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A8E]">
                   আধুনিক টেকনোলজি
                 </p>
                 <p className="text-xs text-white/75 mt-0.5">ওয়েব ও সাস স্ট্যাক</p>

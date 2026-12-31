@@ -112,10 +112,11 @@ export default function HeroSection({ settings }: HeroSectionProps) {
       <div
         className="relative max-w-[1440px] mx-auto rounded-[28px] md:rounded-[36px] overflow-hidden text-white"
         style={{
-          backgroundImage: `url('/media/hero-violet-sky.jpg')`,
+          backgroundImage: `url('/media/hero-crimson-studio.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           boxShadow: 'var(--shadow-lg)',
+          border: '1px solid rgba(255, 80, 108, 0.28)',
         }}
       >
         {/* Subtle readability scrim at top so white headline is razor-sharp */}
@@ -124,7 +125,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
           className="pointer-events-none absolute inset-0"
           style={{
             background:
-              'linear-gradient(180deg, rgba(48, 12, 118, 0.56) 0%, rgba(76, 20, 180, 0.22) 52%, rgba(255, 255, 255, 0.14) 100%)',
+              'linear-gradient(180deg, rgba(24, 3, 8, 0.62) 0%, rgba(110, 4, 24, 0.26) 52%, rgba(20, 3, 8, 0.56) 100%)',
           }}
         />
 
@@ -149,7 +150,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
           <div className="hidden lg:flex items-center gap-3">
             <a
               href="#contact"
-              className="rounded-full px-5 py-2.5 text-xs font-bold bg-[#E9D5FF] text-[#1E0A3C] hover:bg-white transition-colors inline-flex items-center gap-1.5 shadow-sm"
+              className="rounded-full px-5 py-2.5 text-xs font-bold bg-white text-[#1A0308] hover:bg-[#FFE4E8] transition-colors inline-flex items-center gap-1.5 shadow-sm"
             >
               {settings.hero_cta_primary || 'প্রজেক্ট শুরু করুন'}
               <ArrowUpRight className="w-3.5 h-3.5" />
@@ -168,7 +169,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
 
         {/* Mobile Menu Drawer */}
         {mobileOpen ? (
-          <div className="lg:hidden relative z-30 mx-4 mt-3 rounded-2xl bg-[#1A0938]/95 backdrop-blur-xl border border-white/15 p-5 space-y-2.5">
+          <div className="lg:hidden relative z-30 mx-4 mt-3 rounded-2xl bg-[#1A040A]/95 backdrop-blur-xl border border-white/15 p-5 space-y-2.5">
             {NAV_LINKS.map((item) => (
               <Link
                 key={item.href}
@@ -182,7 +183,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
             <a
               href="#contact"
               onClick={() => setMobileOpen(false)}
-              className="mt-2 w-full rounded-full py-3 text-xs font-bold bg-[#E9D5FF] text-[#1E0A3C] flex items-center justify-center gap-1.5"
+              className="mt-2 w-full rounded-full py-3 text-xs font-bold bg-white text-[#1A0308] flex items-center justify-center gap-1.5"
             >
               প্রজেক্ট শুরু করুন <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
@@ -191,8 +192,8 @@ export default function HeroSection({ settings }: HeroSectionProps) {
 
         {/* Centered Editorial Hero Headline + Subtitle + Dual Pills */}
         <div className="relative z-10 text-center max-w-3xl mx-auto px-5 pt-10 sm:pt-14 md:pt-16 pb-8">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/14 border border-white/20 backdrop-blur-md text-[11px] font-semibold text-white/95 mb-5">
-            <Sparkles className="w-3.5 h-3.5 text-[#E9D5FF]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/12 border border-white/20 backdrop-blur-md text-[11px] font-semibold text-white/95 mb-5">
+            <Sparkles className="w-3.5 h-3.5 text-[#FF7A8E]" />
             <span>{settings.hero_eyebrow || 'ক্রিয়েটিভ ডিজিটাল স্টুডিও · বাংলাদেশ ও বিশ্বব্যাপী'}</span>
           </div>
 
@@ -208,7 +209,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
           <div className="flex flex-wrap items-center justify-center gap-3.5">
             <Link
               href="/demo"
-              className="rounded-full px-6 py-3 text-xs sm:text-sm font-bold bg-[#140A29]/65 hover:bg-[#140A29]/85 border border-white/20 text-white backdrop-blur-md transition-all inline-flex items-center gap-2"
+              className="rounded-full px-6 py-3 text-xs sm:text-sm font-bold bg-[#1A0308]/75 hover:bg-[#1A0308]/95 border border-white/25 text-white backdrop-blur-md transition-all inline-flex items-center gap-2"
             >
               <Play className="w-3.5 h-3.5 fill-white" />
               ২৩৫+ ডেমো দেখুন
@@ -216,10 +217,10 @@ export default function HeroSection({ settings }: HeroSectionProps) {
 
             <a
               href="#contact"
-              className="rounded-full px-7 py-3 text-xs sm:text-sm font-bold bg-[#E9D5FF] hover:bg-white text-[#1E0A3C] transition-all inline-flex items-center gap-2 shadow-md"
+              className="rounded-full px-7 py-3 text-xs sm:text-sm font-bold bg-white hover:bg-[#FFE5E9] text-[#1A0308] transition-all inline-flex items-center gap-2 shadow-md"
             >
               প্রজেক্ট শুরু করুন
-              <span className="w-5 h-5 rounded-full bg-[#1E0A3C] text-white inline-flex items-center justify-center">
+              <span className="w-5 h-5 rounded-full bg-[#FF1E3C] text-white inline-flex items-center justify-center">
                 <ArrowUpRight className="w-3 h-3" />
               </span>
             </a>
@@ -234,7 +235,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
               type="button"
               onClick={() => shift(-1)}
               aria-label="আগের কার্ড"
-              className="absolute left-0 sm:left-2 z-30 w-10 h-10 rounded-full bg-[#140A29]/55 hover:bg-[#140A29]/85 border border-white/20 text-white flex items-center justify-center backdrop-blur-md cursor-pointer transition-colors"
+              className="absolute left-0 sm:left-2 z-30 w-10 h-10 rounded-full bg-[#1A0308]/70 hover:bg-[#FF1E3C] border border-white/20 text-white flex items-center justify-center backdrop-blur-md cursor-pointer transition-colors"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -271,10 +272,10 @@ export default function HeroSection({ settings }: HeroSectionProps) {
                         : abs === 1
                           ? 'hidden sm:block w-[180px] md:w-[205px] h-[205px] md:h-[225px] shadow-lg border-white/35'
                           : 'hidden lg:block w-[165px] h-[190px] shadow-md border-white/25'
-                    } ${card.dark ? 'bg-[#120E1D] text-white' : 'bg-white text-[#140E24]'}`}
+                    } ${card.dark ? 'bg-[#19040A] text-white' : 'bg-[#2C0711] text-white'}`}
                   >
                     {/* Card Visual */}
-                    <div className="relative w-full h-[64%] overflow-hidden bg-[#1D1236]">
+                    <div className="relative w-full h-[64%] overflow-hidden bg-[#120307]">
                       {card.isVideo && card.video && isCenter ? (
                         <ViewportVideo
                           src={card.video}
@@ -294,8 +295,8 @@ export default function HeroSection({ settings }: HeroSectionProps) {
                       <span
                         className={`absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold ${
                           card.dark
-                            ? 'bg-white/15 text-white backdrop-blur-md'
-                            : 'bg-[#140E24] text-white'
+                            ? 'bg-[#FF1E3C]/90 text-white backdrop-blur-md'
+                            : 'bg-[#120307]/85 text-white border border-white/15'
                         }`}
                       >
                         {card.badge}
@@ -304,14 +305,10 @@ export default function HeroSection({ settings }: HeroSectionProps) {
 
                     {/* Card Caption */}
                     <div className="p-3.5 flex flex-col justify-between h-[36%]">
-                      <p className="font-display font-bold text-sm leading-tight truncate">
+                      <p className="font-display font-bold text-sm leading-tight truncate text-white">
                         {card.title}
                       </p>
-                      <p
-                        className={`text-xs font-bold ${
-                          card.dark ? 'text-[#D8B4FE]' : 'text-[var(--color-violet-hero)]'
-                        }`}
-                      >
+                      <p className="text-xs font-bold text-[#FF7A8E]">
                         {card.price}
                       </p>
                     </div>
@@ -325,7 +322,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
               type="button"
               onClick={() => shift(1)}
               aria-label="পরের কার্ড"
-              className="absolute right-0 sm:right-2 z-30 w-10 h-10 rounded-full bg-[#140A29]/55 hover:bg-[#140A29]/85 border border-white/20 text-white flex items-center justify-center backdrop-blur-md cursor-pointer transition-colors"
+              className="absolute right-0 sm:right-2 z-30 w-10 h-10 rounded-full bg-[#1A0308]/70 hover:bg-[#FF1E3C] border border-white/20 text-white flex items-center justify-center backdrop-blur-md cursor-pointer transition-colors"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -341,12 +338,12 @@ export default function HeroSection({ settings }: HeroSectionProps) {
                   onClick={() => setActiveIndex(i)}
                   aria-label={c.title}
                   className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                    i === activeIndex ? 'w-6 bg-[#340B7E]' : 'w-1.5 bg-[#340B7E]/30'
+                    i === activeIndex ? 'w-6 bg-[#FF3352]' : 'w-1.5 bg-white/35'
                   }`}
                 />
               ))}
             </div>
-            <p className="text-[11px] font-semibold text-[#2E1065]/80">
+            <p className="text-[11px] font-semibold text-white/80">
               দেশি ও আন্তর্জাতিক ব্র্যান্ডের জন্য স্টুডিও-মানের প্রোডাকশন · Nexova Hub
             </p>
           </div>

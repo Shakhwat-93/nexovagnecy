@@ -44,7 +44,7 @@ export default function ProcessSection({ steps }: ProcessSectionProps) {
                       className={`w-10 h-10 rounded-full flex items-center justify-center ${
                         isAccent
                           ? 'bg-[var(--color-violet-hero)] text-white shadow-sm'
-                          : 'bg-white text-[var(--color-violet-hero)] border border-[var(--color-glass-border)]'
+                          : 'bg-[#2C0711] text-[var(--color-violet-hero)] border border-[var(--color-glass-border)]'
                       }`}
                     >
                       <Icon className="w-4 h-4" />

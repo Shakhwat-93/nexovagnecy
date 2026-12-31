@@ -16,8 +16,8 @@ export default function OpenGraphImage() {
           justifyContent: 'space-between',
           padding: '64px 72px',
           background:
-            'linear-gradient(135deg, #280B6A 0%, #5B1DD6 48%, #7B2FF2 100%)',
-          backgroundColor: '#3B0F8C',
+            'radial-gradient(circle at 80% 34%, rgba(255, 30, 60, 0.36) 0%, rgba(18, 3, 7, 1) 62%)',
+          backgroundColor: '#120307',
           fontFamily: 'system-ui, -apple-system, sans-serif',
         }}
       >
@@ -27,12 +27,12 @@ export default function OpenGraphImage() {
               width: '64px',
               height: '64px',
               borderRadius: '18px',
-              backgroundColor: '#FFFFFF',
-              border: '2px solid rgba(255,255,255,0.45)',
+              backgroundColor: '#120408',
+              border: '2px solid #FF1E3C',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#7328E8',
+              color: '#FF1E3C',
               fontSize: '36px',
               fontWeight: 800,
             }}
@@ -43,7 +43,7 @@ export default function OpenGraphImage() {
             <span style={{ fontSize: '32px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1 }}>
               Nexova Hub
             </span>
-            <span style={{ fontSize: '14px', fontWeight: 600, color: '#D8C7FF', marginTop: '6px', letterSpacing: '0.18em' }}>
+            <span style={{ fontSize: '14px', fontWeight: 600, color: '#FF5C74', marginTop: '6px', letterSpacing: '0.18em' }}>
               DIGITAL SERVICES · BANGLADESH &amp; WORLDWIDE
             </span>
           </div>
@@ -61,7 +61,7 @@ export default function OpenGraphImage() {
           >
             Motion Graphics, Website Development &amp; SaaS Studio
           </div>
-          <div style={{ fontSize: '26px', fontWeight: 500, color: '#EDE7FF', marginTop: '20px' }}>
+          <div style={{ fontSize: '26px', fontWeight: 500, color: '#EBCAD2', marginTop: '20px' }}>
             Promo Videos (৳999) · Next.js Websites (৳20,000) · Custom SaaS (৳30,000+)
           </div>
         </div>
@@ -71,11 +71,11 @@ export default function OpenGraphImage() {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            borderTop: '1px solid rgba(255, 255, 255, 0.25)',
+            borderTop: '1px solid rgba(255, 30, 60, 0.3)',
             paddingTop: '24px',
             fontSize: '20px',
             fontWeight: 600,
-            color: '#F3EEFF',
+            color: '#FF7085',
           }}
         >
           <span>235+ Live Video Demos at /demo</span>

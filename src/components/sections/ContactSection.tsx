@@ -89,26 +89,27 @@ export default function ContactSection({ settings }: ContactSectionProps) {
       <div
         className="relative max-w-6xl mx-auto rounded-[28px] md:rounded-[36px] overflow-hidden p-6 sm:p-10 md:p-12 text-white"
         style={{
-          backgroundImage: `url('/media/hero-violet-sky.jpg')`,
+          backgroundImage: `url('/media/hero-crimson-studio.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center top',
           boxShadow: 'var(--shadow-lg)',
+          border: '1px solid rgba(255, 80, 108, 0.3)',
         }}
       >
-        {/* Deep Royal Violet Atmospheric Overlay */}
+        {/* Deep Glossy Crimson Atmospheric Overlay */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0"
           style={{
             background:
-              'linear-gradient(135deg, rgba(44, 10, 108, 0.9) 0%, rgba(92, 26, 206, 0.82) 55%, rgba(62, 14, 146, 0.88) 100%)',
+              'linear-gradient(135deg, rgba(44, 3, 12, 0.9) 0%, rgba(140, 4, 28, 0.78) 55%, rgba(28, 3, 9, 0.92) 100%)',
           }}
         />
 
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Column: Editorial Headline + Translucent Summary Card */}
           <div className="lg:col-span-5" data-reveal-heading>
-            <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] text-[#E9D5FF] bg-white/12 px-3 py-1 rounded-full mb-5">
+            <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] text-[#FFD6DE] bg-white/12 px-3 py-1 rounded-full mb-5">
               দ্রুত কোটেশন · ২৪ ঘণ্টা রেসপন্স
             </span>
 
@@ -134,7 +135,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
               </div>
               <div className="flex items-center justify-between gap-2 pt-2 border-t border-white/15">
                 <span className="text-white/70">প্রাইস রেঞ্জ</span>
-                <span className="font-display text-sm font-extrabold text-[#E9D5FF]">
+                <span className="font-display text-sm font-extrabold text-[#FF7A8E]">
                   {selectedMeta.price}
                 </span>
               </div>
@@ -172,9 +173,9 @@ export default function ContactSection({ settings }: ContactSectionProps) {
             </div>
           </div>
 
-          {/* Right Column: Crisp Pure White Floating Form Card */}
+          {/* Right Column: Elevated Dark-Crimson Floating Form Card */}
           <div className="lg:col-span-7" data-reveal-item>
-            <div className="rounded-[24px] bg-white text-[var(--color-text-main)] p-6 sm:p-8 shadow-xl">
+            <div className="rounded-[24px] bg-[#1A040A]/95 border border-[var(--color-glass-border-strong)] text-[var(--color-text-main)] p-6 sm:p-8 shadow-2xl backdrop-blur-md">
               {submitted ? (
                 <div className="py-10 text-center space-y-4">
                   <div
@@ -221,7 +222,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="আপনার পূর্ণ নাম"
-                        className="w-full rounded-xl bg-[var(--color-surface)] border border-transparent focus:border-[var(--color-violet-hero)] focus:bg-white px-4 py-3 text-sm text-[var(--color-text-main)] transition-colors"
+                        className="w-full rounded-xl bg-[#2A0610] border border-[var(--color-glass-border)] focus:border-[var(--color-violet-hero)] px-4 py-3 text-sm text-white placeholder:text-[var(--color-text-subtle)] transition-colors"
                       />
                     </div>
                     <div>
@@ -235,7 +236,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="you@company.com"
-                        className="w-full rounded-xl bg-[var(--color-surface)] border border-transparent focus:border-[var(--color-violet-hero)] focus:bg-white px-4 py-3 text-sm text-[var(--color-text-main)] transition-colors"
+                        className="w-full rounded-xl bg-[#2A0610] border border-[var(--color-glass-border)] focus:border-[var(--color-violet-hero)] px-4 py-3 text-sm text-white placeholder:text-[var(--color-text-subtle)] transition-colors"
                       />
                     </div>
                   </div>
@@ -249,7 +250,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                         id="contact-service"
                         value={service}
                         onChange={(e) => setService(e.target.value)}
-                        className="w-full rounded-xl bg-[var(--color-surface)] border border-transparent focus:border-[var(--color-violet-hero)] focus:bg-white px-4 py-3 text-sm text-[var(--color-text-main)] transition-colors"
+                        className="w-full rounded-xl bg-[#2A0610] border border-[var(--color-glass-border)] focus:border-[var(--color-violet-hero)] px-4 py-3 text-sm text-white placeholder:text-[var(--color-text-subtle)] transition-colors"
                       >
                         {SERVICE_OPTIONS.map((opt) => (
                           <option key={opt.label} value={opt.label}>
@@ -267,7 +268,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                         id="contact-budget"
                         value={budget}
                         onChange={(e) => setBudget(e.target.value)}
-                        className="w-full rounded-xl bg-[var(--color-surface)] border border-transparent focus:border-[var(--color-violet-hero)] focus:bg-white px-4 py-3 text-sm text-[var(--color-text-main)] transition-colors"
+                        className="w-full rounded-xl bg-[#2A0610] border border-[var(--color-glass-border)] focus:border-[var(--color-violet-hero)] px-4 py-3 text-sm text-white placeholder:text-[var(--color-text-subtle)] transition-colors"
                       >
                         {BUDGET_OPTIONS.map((opt) => (
                           <option key={opt} value={opt}>
@@ -289,7 +290,7 @@ export default function ContactSection({ settings }: ContactSectionProps) {
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="আপনার আইডিয়া, টাইমলাইন বা পছন্দের ডেমো রেফারেন্স লিখুন…"
-                      className="w-full rounded-xl bg-[var(--color-surface)] border border-transparent focus:border-[var(--color-violet-hero)] focus:bg-white px-4 py-3 text-sm text-[var(--color-text-main)] transition-colors"
+                      className="w-full rounded-xl bg-[#2A0610] border border-[var(--color-glass-border)] focus:border-[var(--color-violet-hero)] px-4 py-3 text-sm text-white placeholder:text-[var(--color-text-subtle)] transition-colors"
                     />
                   </div>
 

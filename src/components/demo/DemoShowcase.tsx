@@ -394,7 +394,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-4xl max-h-[92svh] flex flex-col glass-panel-strong bg-white rounded-[24px] sm:rounded-[28px] overflow-hidden shadow-2xl"
+            className="w-full max-w-4xl max-h-[92svh] flex flex-col glass-panel-strong rounded-[24px] sm:rounded-[28px] overflow-hidden shadow-2xl"
           >
             {/* Modal Header */}
             <div className="px-4 sm:px-6 py-3.5 sm:py-4 border-b border-[var(--color-glass-border)] flex items-center justify-between gap-3 shrink-0">
