@@ -23,63 +23,43 @@ html {
   overflow-x: clip;
 }
 
-.cv-section {
-  content-visibility: auto;
-  contain-intrinsic-size: 1px 720px;
-}
-
 body {
   background-color: var(--color-bg-base);
   color: var(--color-text-main);
   font-family: var(--font-sans);
-  color-scheme: dark;
+  color-scheme: light;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
 }
 
-select option {
-  background-color: #140A0E;
-  color: #FAF7F8;
-}
-
-/* Signature Vibrant Crimson Text with Clean Seamless White Outer Stroke (Bengali-safe — zero internal matra cuts) */
+/* Signature Royal Violet Text */
 .text-gradient-nova {
-  color: #FF1F3D;
-  text-shadow:
-    -1.5px -1.5px 0 rgba(255, 255, 255, 0.96),
-     1.5px -1.5px 0 rgba(255, 255, 255, 0.96),
-    -1.5px  1.5px 0 rgba(255, 255, 255, 0.96),
-     1.5px  1.5px 0 rgba(255, 255, 255, 0.96),
-     0px   -1.5px 0 rgba(255, 255, 255, 0.96),
-     0px    1.5px 0 rgba(255, 255, 255, 0.96),
-    -1.5px  0px   0 rgba(255, 255, 255, 0.96),
-     1.5px  0px   0 rgba(255, 255, 255, 0.96),
-     0px    8px  24px rgba(24, 0, 6, 0.55);
+  background-image: var(--gradient-signature);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
-/* Frosted Liquid Glass Panel */
+/* Clean Editorial Cards */
 .glass-panel {
   background: var(--color-glass-bg);
-  backdrop-filter: blur(var(--glass-blur)) saturate(185%);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(185%);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
   border: 1px solid var(--color-glass-border);
-  box-shadow: var(--shadow-sm), var(--glass-inset-shine);
+  box-shadow: var(--shadow-xs);
 }
 
 .glass-panel-strong {
   background: var(--color-glass-bg-strong);
-  backdrop-filter: blur(var(--glass-blur)) saturate(195%);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(195%);
   border: 1px solid var(--color-glass-border);
-  box-shadow: var(--shadow-md), var(--glass-inset-shine);
+  box-shadow: var(--shadow-sm);
 }
 
-/* Primary Liquid-Glass Amethyst Button */
+/* Primary Royal Violet Button */
 .btn-nova-primary {
   background-image: var(--gradient-signature);
   color: var(--color-text-inverse);
-  border: 1px solid rgba(255, 255, 255, 0.28);
   box-shadow: var(--shadow-violet-glow);
   transition: transform var(--duration-micro) var(--ease-standard),
     box-shadow var(--duration-micro) var(--ease-standard),
@@ -88,120 +68,51 @@ select option {
 
 .btn-nova-primary:hover {
   transform: translateY(-2px);
-  filter: brightness(1.08);
-  box-shadow: 0 22px 48px -8px rgba(255, 30, 60, 0.58),
-    inset 0 1px 1px rgba(255, 195, 205, 0.6);
+  filter: brightness(1.06);
+  box-shadow: 0 18px 38px -8px rgba(115, 40, 232, 0.52);
 }
 
 .btn-nova-primary:active {
   transform: scale(0.97);
 }
 
-/* Secondary Frosted Glass Button */
+/* High-Contrast Dark Obsidian Button (matches reference card CTA) */
+.btn-nova-dark {
+  background-color: var(--color-obsidian);
+  color: #FFFFFF;
+  transition: transform var(--duration-micro) var(--ease-standard),
+    background-color var(--duration-micro) var(--ease-standard);
+}
+
+.btn-nova-dark:hover {
+  background-color: var(--color-violet-hero);
+  transform: translateY(-1px);
+}
+
+/* Secondary Light Surface Button */
 .btn-nova-glass {
-  background: var(--color-glass-bg-strong);
+  background: #FFFFFF;
   color: var(--color-text-main);
-  border: 1px solid var(--color-glass-border-strong);
-  backdrop-filter: blur(var(--glass-blur)) saturate(185%);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(185%);
-  box-shadow: var(--shadow-xs), var(--glass-inset-shine);
+  border: 1px solid rgba(20, 14, 36, 0.12);
+  box-shadow: var(--shadow-xs);
   transition: transform var(--duration-micro) var(--ease-standard),
     border-color var(--duration-micro) var(--ease-standard),
     box-shadow var(--duration-micro) var(--ease-standard);
 }
 
 .btn-nova-glass:hover {
-  transform: translateY(-2px);
+  transform: translateY(-1px);
   border-color: var(--color-violet-hero);
   box-shadow: var(--shadow-sm);
 }
 
-.btn-nova-glass:active {
-  transform: scale(0.97);
+/* Soft Surface Hide Scrollbar Utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
-
-/* Studio Fine Architectural Grid */
-.studio-grid-bg {
-  background-image:
-    linear-gradient(to right, var(--color-violet-grid) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--color-violet-grid) 1px, transparent 1px);
-  background-size: 72px 72px;
-}
-
-/* Slow GPU-Only Decorative Rotations */
-@keyframes nova-orbit-slow {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes nova-orbit-reverse {
-  from {
-    transform: rotate(360deg);
-  }
-  to {
-    transform: rotate(0deg);
-  }
-}
-
-@keyframes nova-float-gentle {
-  0%, 100% {
-    transform: translate3d(0, 0, 0);
-  }
-  50% {
-    transform: translate3d(0, -10px, 0);
-  }
-}
-
-@keyframes nova-marquee-left {
-  0% {
-    transform: translate3d(0, 0, 0);
-  }
-  100% {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
-@keyframes nova-marquee-right {
-  0% {
-    transform: translate3d(-50%, 0, 0);
-  }
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
-}
-
-.animate-marquee-left {
-  animation: nova-marquee-left 58s linear infinite;
-  will-change: transform;
-}
-
-.animate-marquee-right {
-  animation: nova-marquee-right 68s linear infinite;
-  will-change: transform;
-}
-
-.animate-marquee-left-slow {
-  animation: nova-marquee-left 76s linear infinite;
-  will-change: transform;
-}
-
-.animate-orbit-slow {
-  animation: nova-orbit-slow 90s linear infinite;
-  will-change: transform;
-}
-
-.animate-orbit-reverse {
-  animation: nova-orbit-reverse 120s linear infinite;
-  will-change: transform;
-}
-
-.animate-float-gentle {
-  animation: nova-float-gentle 7s ease-in-out infinite;
-  will-change: transform;
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* Keyboard Focus Visibility */
@@ -210,7 +121,6 @@ select option {
   outline-offset: 3px;
 }
 
-/* Reduced Motion Accessibility Compliance */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

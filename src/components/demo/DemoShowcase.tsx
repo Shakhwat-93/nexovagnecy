@@ -21,7 +21,6 @@ import {
   getDriveViewUrl,
   type DemoVideo,
 } from '@/lib/cms/demos';
-import StudioBackground from '@/components/ui/StudioBackground';
 import Navbar from '@/components/ui/Navbar';
 import CornerFrame from '@/components/ui/CornerFrame';
 import MagneticButton from '@/components/ui/MagneticButton';
@@ -118,11 +117,10 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
   return (
     <div className="relative min-h-screen bg-[var(--color-bg-base)] text-[var(--color-text-main)] selection:bg-[var(--color-violet-hero)] selection:text-white">
       <ScrollChoreographer containerSelector="main" />
-      <StudioBackground />
 
       <Navbar
         brandName={settings.brand_name || 'Nexova'}
-        ctaLabel={settings.hero_cta_primary || 'Start a Project'}
+        ctaLabel={settings.hero_cta_primary || 'প্রজেক্ট শুরু করুন'}
       />
 
       <main className="relative pt-28 md:pt-36 pb-20 px-5 md:px-10" style={{ zIndex: 'var(--z-content)' }}>
@@ -205,7 +203,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="ডেমো খুঁজুন…"
                   aria-label="ডেমো ভিডিও খুঁজুন"
-                  className="w-full rounded-xl bg-[#160307]/85 border border-[var(--color-glass-border)] pl-8 pr-3 py-2 text-xs text-white placeholder:text-[var(--color-text-subtle)] focus:border-[var(--color-violet-hero)]"
+                  className="w-full rounded-xl bg-[var(--color-surface)] border border-[var(--color-glass-border)] pl-8 pr-3 py-2 text-xs text-[var(--color-text-main)] placeholder:text-[var(--color-text-subtle)] focus:border-[var(--color-violet-hero)]"
                 />
               </div>
             </div>
@@ -396,7 +394,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-4xl max-h-[92svh] flex flex-col glass-panel-strong bg-[#18040A]/95 rounded-[24px] sm:rounded-[28px] overflow-hidden shadow-2xl"
+            className="w-full max-w-4xl max-h-[92svh] flex flex-col glass-panel-strong bg-white rounded-[24px] sm:rounded-[28px] overflow-hidden shadow-2xl"
           >
             {/* Modal Header */}
             <div className="px-4 sm:px-6 py-3.5 sm:py-4 border-b border-[var(--color-glass-border)] flex items-center justify-between gap-3 shrink-0">
@@ -404,7 +402,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                 <p className="text-[11px] font-bold text-[var(--color-violet-hero)] truncate">
                   {activeVideo.sectionTitle} · {activeVideo.video.aspect}
                 </p>
-                <h3 className="font-display text-base sm:text-xl font-bold text-white truncate">
+                <h3 className="font-display text-base sm:text-xl font-bold text-[var(--color-text-main)] truncate">
                   {activeVideo.video.title}
                 </h3>
               </div>
@@ -422,7 +420,7 @@ export default function DemoShowcase({ settings }: DemoShowcaseProps) {
                   type="button"
                   onClick={() => setActiveVideo(null)}
                   aria-label="ভিডিও প্লেয়ার বন্ধ করুন"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/10 hover:bg-[var(--color-violet-hero)] flex items-center justify-center text-white transition-colors cursor-pointer"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[var(--color-surface)] hover:bg-[var(--color-violet-hero)] hover:text-white flex items-center justify-center text-[var(--color-text-main)] transition-colors cursor-pointer"
                 >
                   <X className="w-5 h-5" />
                 </button>

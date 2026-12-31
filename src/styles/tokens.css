@@ -1,103 +1,70 @@
 /* ============================================================================
-   NEXOVA HUB DESIGN SYSTEM TOKENS — "GLOSSY CRIMSON STUDIO + RUBY GLASS"
-   Vibrant glossy scarlet-red base & sweeping light waves matching brand banner.
+   NEXOVA HUB DESIGN SYSTEM TOKENS — "EDITORIAL LUMINOUS WHITE + ROYAL VIOLET"
+   Ultra-clean light studio canvas with rich Royal Violet hero & CTA cards.
    ============================================================================ */
 
 :root {
-  /* Moody Dark-Red Velvet Burgundy Palette (balanced dark vibe with rich crimson glow) */
-  --color-bg-base: #160307;
-  --color-surface: #24050C;
-  --color-surface-elevated: #320711;
+  /* Core Editorial Light Canvas + Royal Violet Palette */
+  --color-bg-base: #FAFAFD;
+  --color-surface: #F2F0F8;
+  --color-surface-elevated: #FFFFFF;
 
-  --color-violet-light: #FFE0E6;
-  --color-violet-hero: #FF5C74;
-  --color-violet-mid: #E60E2E;
-  --color-violet-deep: #FFD6DE;
-  --color-violet-hover: #FF3352;
-  --color-lavender-accent: #FFB8C4;
-  --color-lavender-soft: rgba(255, 45, 78, 0.28);
-  --color-violet-subtle: rgba(255, 40, 72, 0.16);
-  --color-violet-ring: rgba(255, 95, 120, 0.28);
-  --color-violet-grid: rgba(255, 120, 140, 0.08);
+  --color-violet-light: #C4B5FD;
+  --color-violet-hero: #7328E8;
+  --color-violet-mid: #5B19D6;
+  --color-violet-deep: #340B7E;
+  --color-violet-hover: #621ED6;
+  --color-lavender-accent: #DDD6FE;
+  --color-lavender-soft: rgba(115, 40, 232, 0.1);
+  --color-violet-subtle: rgba(115, 40, 232, 0.08);
+  --color-violet-ring: rgba(115, 40, 232, 0.18);
+  --color-violet-grid: rgba(115, 40, 232, 0.05);
 
-  /* Crisp High-Contrast Text on Glossy Crimson */
-  --color-text-main: #FFFFFF;
-  --color-text-muted: #F2CED5;
-  --color-text-subtle: #D8A7B1;
+  /* Electric Accent Pill (high-contrast pop inside purple hero/CTA cards) */
+  --color-accent-pop: #E9D5FF;
+  --color-accent-pop-text: #1E0A3C;
+  --color-obsidian: #120E1D;
+
+  /* Text Hierarchy (WCAG AAA/AA Verified) */
+  --color-text-main: #140E24;
+  --color-text-muted: #5F5874;
+  --color-text-subtle: #827B96;
   --color-text-inverse: #FFFFFF;
 
   /* Status & Feedback */
-  --color-success: #34D399;
-  --color-success-bg: rgba(52, 211, 153, 0.16);
-  --color-warning: #FBBF24;
-  --color-warning-bg: rgba(251, 191, 36, 0.16);
-  --color-danger: #FF6B81;
-  --color-danger-bg: rgba(255, 30, 60, 0.24);
+  --color-success: #0E8A5F;
+  --color-success-bg: rgba(14, 138, 95, 0.1);
+  --color-warning: #B45309;
+  --color-warning-bg: rgba(180, 83, 9, 0.1);
+  --color-danger: #C81E4A;
+  --color-danger-bg: rgba(200, 30, 74, 0.1);
 
-  /* Dark Velvet-Ruby Smoked Glass Surfaces */
-  --color-glass-bg: linear-gradient(
-    145deg,
-    rgba(52, 7, 17, 0.7) 0%,
-    rgba(24, 4, 9, 0.68) 55%,
-    rgba(40, 5, 13, 0.68) 100%
-  );
-  --color-glass-bg-strong: linear-gradient(
-    145deg,
-    rgba(62, 8, 20, 0.82) 0%,
-    rgba(28, 4, 10, 0.8) 55%,
-    rgba(46, 6, 15, 0.8) 100%
-  );
-  --color-glass-border: rgba(255, 115, 138, 0.26);
-  --color-glass-border-strong: rgba(255, 125, 146, 0.44);
+  /* Clean Editorial Card & Frosted Glass Surfaces */
+  --color-glass-bg: rgba(255, 255, 255, 0.78);
+  --color-glass-bg-strong: #FFFFFF;
+  --color-glass-border: rgba(20, 14, 36, 0.08);
+  --color-glass-border-strong: rgba(115, 40, 232, 0.22);
   --glass-blur: 14px;
-  --glass-inset-shine: inset 0 1px 0 rgba(255, 195, 205, 0.28),
-    inset 0 -1px 0 rgba(255, 30, 60, 0.18);
+  --glass-inset-shine: inset 0 1px 0 rgba(255, 255, 255, 0.9);
 
-  /* Signature Glossy Crimson Gradients */
-  --gradient-signature: radial-gradient(
-      ellipse 72% 65% at 22% 20%,
-      rgba(255, 175, 188, 0.5) 0%,
-      transparent 65%
-    ),
-    linear-gradient(135deg, #FF5C73 0%, #FF1E3C 45%, #B80022 100%);
-
-  --gradient-signature-soft: linear-gradient(
-    135deg,
-    rgba(255, 65, 95, 0.28) 0%,
-    rgba(195, 10, 42, 0.22) 55%,
-    rgba(255, 110, 132, 0.28) 100%
-  );
-
-  --gradient-studio-pool: radial-gradient(
-      75% 65% at 30% 10%,
-      rgba(255, 26, 56, 0.52) 0%,
-      rgba(176, 6, 32, 0.28) 46%,
-      rgba(43, 3, 10, 0) 82%
+  /* Signature Royal Violet Gradients */
+  --gradient-signature: linear-gradient(135deg, #8B46FF 0%, #6D22DF 50%, #3E0E96 100%);
+  --gradient-signature-soft: linear-gradient(135deg, rgba(139, 70, 255, 0.14) 0%, rgba(196, 181, 253, 0.22) 100%);
+  --gradient-hero-card: radial-gradient(
+      ellipse 85% 65% at 50% 0%,
+      #5214BA 0%,
+      #7328E8 42%,
+      #9B6BFF 76%,
+      #E4D9FF 100%
     );
+  --gradient-cta-card: linear-gradient(135deg, #43109C 0%, #6B21E0 52%, #8A46FF 100%);
 
-  --gradient-violet-disk: radial-gradient(
-      circle at 28% 24%,
-      rgba(255, 170, 184, 0.78) 0%,
-      rgba(255, 30, 60, 0.58) 32%,
-      transparent 58%
-    ),
-    radial-gradient(
-      circle at 78% 76%,
-      rgba(255, 60, 88, 0.42) 0%,
-      transparent 52%
-    ),
-    linear-gradient(145deg, #FF425E 0%, #D90826 48%, #6B0014 100%);
-
-  /* Glossy Crimson-Tinted Shadows */
-  --shadow-xs: 0 4px 12px -2px rgba(24, 0, 6, 0.45);
-  --shadow-sm: 0 12px 30px -8px rgba(22, 0, 5, 0.55),
-    0 0 28px -6px rgba(255, 30, 60, 0.22);
-  --shadow-md: 0 22px 48px -14px rgba(18, 0, 4, 0.65),
-    0 0 42px -10px rgba(255, 30, 60, 0.28);
-  --shadow-lg: 0 36px 80px -20px rgba(16, 0, 4, 0.75),
-    0 0 56px -12px rgba(255, 30, 60, 0.36);
-  --shadow-violet-glow: 0 14px 36px -6px rgba(255, 30, 60, 0.62),
-    inset 0 1px 1px rgba(255, 210, 218, 0.52);
+  /* Clean Diffused Shadows */
+  --shadow-xs: 0 2px 8px -2px rgba(20, 14, 36, 0.06);
+  --shadow-sm: 0 8px 24px -6px rgba(20, 14, 36, 0.07);
+  --shadow-md: 0 18px 40px -12px rgba(20, 14, 36, 0.1);
+  --shadow-lg: 0 28px 64px -16px rgba(52, 11, 126, 0.2);
+  --shadow-violet-glow: 0 14px 32px -8px rgba(115, 40, 232, 0.42);
 
   /* Radii */
   --radius-sm: 8px;

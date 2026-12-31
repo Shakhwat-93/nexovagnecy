@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
       'Nexova Hub (নেক্সোভা হাব) — Motion Designer, Promo Video Production, Website Development & Custom SaaS Agency in Bangladesh.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#070508',
-    theme_color: '#FF1E3C',
+    background_color: '#FAFAFD',
+    theme_color: '#7328E8',
     icons: [
       {
         src: '/icon-48.png',
